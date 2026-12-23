@@ -42,6 +42,9 @@ Course notes, structured review and peer-teaching archives.
 - [[Metabolism and Enzymology#^biochem303-recitation-archive|Washington State MBioS 303 Recitation and Metabolism Archive]] · Tier A · Level 3
 - [[Medicinal Chemistry#^zeanium-medicinal-chemistry|Zeanium Medicinal Chemistry Course]] · Tier A · Level 3–5
 - [[Pathology and Pathophysiology#^ksu-biol3317-pathophysiology|BIOL 3317 Pathophysiology Notes]] · Tier B · Level 3–5
+- [[Pathology and Pathophysiology#^semmelweis-pathology-lectures|Semmelweis University English Pathology Lectures]] · Tier A · Level 5–6
+- [[Clinical Medicine#^toronto-fitzgerald-osce|Toronto FitzGerald Academy Year 1 OSCE Notes]] · Tier A · Level 5
+- [[Clinical Medicine#^toronto-mam-osce|Toronto MAM 2T6 OSCE Review PDF]] · Tier B · Level 5
 - [[MCAT#^mcat-openreview-biochem|MCAT OpenReview Biology and Biochemical Systems]] · Tier B · Level 4
 - [[Preclinical Medicine#^omar-toronto|Omar Elbardisy’s Introduction to Medicine Notes]] · Tier B · Level 4–5
 - [[COMLEX#^omm-goat|OMM GOAT free guides and practice]] · Tier B · Level 5–6

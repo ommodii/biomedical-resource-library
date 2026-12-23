@@ -19,6 +19,7 @@ Keys and worked reasoning are identified on each entry.
 - [[Biochemistry#^kahn-umd-exams|Jason Kahn’s Maryland Chemistry and Biochemistry Exam Archive]] · Tier A · Level 3–7
 - [[PharmD Resources#^kenyatta-pharmacy-papers|Kenyatta University BPharm Examination Archive]] · Tier A · Level 5–6
 - [[Neuroscience#^lesions|Lesions: Clinical Neuroanatomy Cases]] · Tier A · Level 5–7
+- [[Organ Systems#^loyola-lumen-pulmonary|Loyola LUMEN Pulmonary Medicine Lessons]] · Tier A · Level 5–6
 - [[Biostatistics and Epidemiology#^york-bland-applied-biostats|Martin Bland’s Applied Biostatistics]] · Tier A · Level 3–7
 - [[Metabolism and Enzymology#^krantz-mcb102-metabolism|MCB 102 Metabolism, Krantz Laboratory]] · Tier A · Level 3
 - [[PLAB and UKMLA#^msc-mla-akt-papers|Medical Schools Council MLA AKT practice exam]] · Tier A · Level 6

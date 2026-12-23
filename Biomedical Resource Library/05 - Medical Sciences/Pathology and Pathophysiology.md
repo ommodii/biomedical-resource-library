@@ -4,6 +4,22 @@
 
 ## Verified resources
 
+### Semmelweis University English Pathology Lectures
+
+- **Tier A · Level 5–6** · Two-semester university slide archive
+- **Creator** · Semmelweis University 2nd Department of Pathology · Hungary
+- **Subjects** · General and organ-system pathology, hematopathology, cardiovascular pathology
+- **Contents** · Dozens of public lecture links spanning cell injury, inflammation, neoplasia and organ systems across two semesters.
+- **Answers** · Explanatory lecture slides; no public assessment key was confirmed.
+- **Alignment** · The department's English-language pathology teaching archive.
+- **Access** · Public lecture index and sampled Google Drive PDFs. The department places current materials on Moodle.
+- **Limitations** · Archived 2021–23 slides may differ from the current curriculum. Individual Drive links may change.
+- **Verified** · 2026-12-22. Opened the official index and read sample pages in the 112-slide myocardial infarction lecture and 22-page anaemia lecture.
+- **Links** · [Lecture index](<https://semmelweis.hu/patologia2/en/lectures/>) · [Myocardial infarction lecture](<https://drive.google.com/file/d/1_32j9eObWPJWH3fgJZTYw0z-6-g6aXiy/view>) · [Anaemia lecture](<https://drive.google.com/file/d/19S3JNv2WgySg39ZvCr_WjDfr7Q4vlj1u/view>)
+- #pathology-and-pathophysiology #courses #notes
+
+^semmelweis-pathology-lectures
+
 ### NUS Pathweb
 
 - **Tier S · Level 5–7** · Systematic pathology curriculum

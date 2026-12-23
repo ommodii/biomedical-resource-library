@@ -1,5 +1,13 @@
 # Search Log
 
+## Pending-lead follow-up, 2026-12-22
+
+- Followed the Toronto student guide into two signed-out clinical skills files. Read the FitzGerald system checklists and two pages of the MAM PDF, then added each as a distinct resource. The related Notion OSCE sections were readable, but authorship was not confirmed; the Bhadra anatomy package had a download control without card-level verification.
+- Followed Loyola's original pulmonary course index into pulmonary embolism and COPD question frames. Opened linked feedback on sampled questions and promoted the pulmonary teaching collection as one dated university course entry. Some other legacy modules were less reliable.
+- Rechecked the SeKA-restricted Semmelweis pathophysiology lead, then found a separate official pathology lecture index. Opened a 112-slide myocardial infarction file and a 22-page anaemia file signed out; added the public pathology archive with its distinction from the gated course.
+- Revisited advertised banks and cloud leads. AMSA, UMMSS and Prisma still required eligibility or sign-in. Cyrus and PharmTutor exposed previews or course descriptions without the promised full bank signed out. KNUST Box, CU Boulder ZIPs, FIU slides and the temporarily shut-down UNSW Embryology site did not yield independently readable teaching files during the sampled access. See [[Pending Investigation]] for each disposition.
+
+
 2026-12-22. This log records paths and outcomes. Exact representative checks are in each registry entry.
 
 | Method | Selected paths and outcomes |

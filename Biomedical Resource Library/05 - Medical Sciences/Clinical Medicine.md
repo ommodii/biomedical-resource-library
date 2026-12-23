@@ -4,6 +4,38 @@
 
 ## Verified resources
 
+### Toronto FitzGerald Academy Year 1 OSCE Notes
+
+- **Tier A · Level 5** · Student-compiled clinical skills guide
+- **Creator** · FitzGerald Academy students, University of Toronto · Canada
+- **Subjects** · Clinical history, physical examination, OSCE
+- **Contents** · System-based checklists for vital signs, respiratory, cardiac, peripheral vascular and abdominal history and examination.
+- **Answers** · Checklists and practice scripts, with no scored stations observed.
+- **Alignment** · First-year Toronto clinical skills review.
+- **Access** · Public Google Doc, opened signed out.
+- **Limitations** · Student-authored and cohort-specific. Confirm current clinical guidance and station requirements separately.
+- **Verified** · 2026-12-22. Followed the original student guide and read the document outline and respiratory and abdominal sections.
+- **Links** · [Main resource](<https://docs.google.com/document/d/1HYCXAM1eANXvuInuyt6IPhU1AFFmX0-cP8YQrB6mz3g/edit>) · [Student guide provenance](<https://welcomeuoftmed.ca/academics.html>)
+- #clinical-medicine #notes
+
+^toronto-fitzgerald-osce
+
+### Toronto MAM 2T6 OSCE Review PDF
+
+- **Tier B · Level 5** · Student-compiled OSCE checklist
+- **Creator** · 2T6 MAM students, University of Toronto · Canada
+- **Subjects** · History taking, physical examination, cardiovascular findings, OSCE
+- **Contents** · Nineteen pages with sample history language, examination reminders and a murmur description table.
+- **Answers** · Rehearsal prompts without a scored key.
+- **Alignment** · Toronto MAM cohort clinical skills review.
+- **Access** · Public PDF, opened signed out.
+- **Limitations** · Cohort-specific; use current examination and clinical references alongside it.
+- **Verified** · 2026-12-22. Read page 1 on history and page 10 on vascular and murmur examination.
+- **Links** · [Main resource](<https://drive.google.com/file/d/1rCouV2Ic3WZZWTVJ22M9RUHOSXIXUa2l/view>) · [Student guide provenance](<https://welcomeuoftmed.ca/academics.html>)
+- #clinical-medicine #notes
+
+^toronto-mam-osce
+
 ### Auckland MBChB Clinical Scenarios
 
 - **Tier S · Level 5–6** · Open clinical case library and interactive question bank

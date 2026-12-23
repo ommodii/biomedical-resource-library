@@ -2,6 +2,8 @@
 
 **Snapshot:** 2026-12-22, end of primary discovery. Examples include resources cross-listed from related subjects.
 
+**Follow-up:** Toronto student OSCE guides, Loyola pulmonary cases with linked answers and Semmelweis's two-semester public pathology slide index were added after this snapshot. The thinner subjects and examinations identified below remain the current priority; see [[Checkpoint]].
+
 | Area | Verified coverage and thinner areas |
 | --- | --- |
 | MCAT | Kentucky M-CATS peer seminars, MCAT Study's live all-section bank and a 465-page author-shared OpenReview book. Six Bio/Biochem passages appeared in the selector. The app credits AI authorship. OpenReview's separate online bank remains unverified. |

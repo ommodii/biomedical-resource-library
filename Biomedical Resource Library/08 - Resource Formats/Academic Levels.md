@@ -92,6 +92,11 @@ Use the levels shown on each entry to choose a starting point. Resources spannin
 
 ## Level 5
 
+- [[Clinical Medicine#^toronto-fitzgerald-osce|Toronto FitzGerald Academy Year 1 OSCE Notes]] · Tier A · Level 5
+- [[Clinical Medicine#^toronto-mam-osce|Toronto MAM 2T6 OSCE Review PDF]] · Tier B · Level 5
+- [[Organ Systems#^loyola-lumen-pulmonary|Loyola LUMEN Pulmonary Medicine Lessons]] · Tier A · Level 5–6
+- [[Pathology and Pathophysiology#^semmelweis-pathology-lectures|Semmelweis University English Pathology Lectures]] · Tier A · Level 5–6
+
 - [[Clinical Medicine#^auckland-mbchb-scenarios|Auckland MBChB Clinical Scenarios]] · Tier S · Level 5–6
 - [[Immunology#^immunopaedia-core-immunology|Immunopaedia Core Immunology and Case Studies]] · Tier S · Level 3–6
 - [[Preclinical Medicine#^jlim-toronto|JLim’s Med School Notes]] · Tier S · Level 5–6
@@ -152,6 +157,9 @@ Use the levels shown on each entry to choose a starting point. Resources spannin
 - [[Developmental Biology#^saturn-embryology|Saturn Medic Embryology Public Practice]] · Tier B · Level 4–5
 
 ## Level 6
+
+- [[Organ Systems#^loyola-lumen-pulmonary|Loyola LUMEN Pulmonary Medicine Lessons]] · Tier A · Level 5–6
+- [[Pathology and Pathophysiology#^semmelweis-pathology-lectures|Semmelweis University English Pathology Lectures]] · Tier A · Level 5–6
 
 - [[Clinical Medicine#^auckland-mbchb-scenarios|Auckland MBChB Clinical Scenarios]] · Tier S · Level 5–6
 - [[Immunology#^immunopaedia-core-immunology|Immunopaedia Core Immunology and Case Studies]] · Tier S · Level 3–6

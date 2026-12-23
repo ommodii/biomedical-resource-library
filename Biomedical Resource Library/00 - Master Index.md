@@ -1,6 +1,6 @@
 # Biomedical Resource Library
 
-**86 verified resources** · 8 Tier S · 65 Tier A · 13 Tier B  
+**90 verified resources** · 8 Tier S · 68 Tier A · 14 Tier B  
 [[01 - Start Here|Start Here]] · [[12 - Hidden Gems|Hidden Gems]] · [[Checkpoint|Search status and audit]]
 
 ## Strong starting points
@@ -12,6 +12,7 @@
 | Pharmacology and PK | [[Pharmacology#^leiden-trc\|Leiden TRC]] · [[Pharmacokinetics#^e-pharmacokinetics\|E-Pharmacokinetics]] · [[Pharmaceutical Calculations#^rxmath-lab\|RxMath Lab]] |
 | Pharmacy school materials | [[PharmD Resources#^alberta-pharmily-2019\|Alberta APSA cohort notes]] · [[PharmD Resources#^osse-pharmd-past-papers\|Osmania past papers]] |
 | Clinical case practice | [[Clinical Medicine#^auckland-mbchb-scenarios\|Auckland MBChB scenarios]] · [[Pathology and Pathophysiology#^webpath-utah\|Utah WebPath]] |
+| Pulmonary cases and pathology slides | [[Organ Systems#^loyola-lumen-pulmonary\|Loyola pulmonary cases]] · [[Pathology and Pathophysiology#^semmelweis-pathology-lectures\|Semmelweis lectures]] |
 | Student archives and recordings | [[Preclinical Medicine#^sheffield-pts\|Sheffield Peer Teaching Society]] · [[Preclinical Medicine#^jlim-toronto\|JLim's Toronto notes]] · [[Preclinical Medicine#^unsw-medsoc-tutorials\|UNSW student tutorials]] |
 
 ## Subjects and examinations

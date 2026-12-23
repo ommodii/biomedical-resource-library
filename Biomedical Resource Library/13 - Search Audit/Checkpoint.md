@@ -1,12 +1,26 @@
 # Checkpoint
 
-**Status:** COMPLETE  
+**Status:** Primary discovery complete; pending-lead follow-up active  
 **Updated:** 2026-12-22  
-**Phase:** Phase 10 complete. The primary gate audit below preceded library assembly and supplementary research.
+**Phase:** Phase 10 complete. The primary gate audit below preceded library assembly and supplementary research. A further lead review is in progress.
+
+## Pending-lead follow-up audit
+
+**Current verified unique count:** 90 resources, comprising **8 Tier S, 68 Tier A and 14 Tier B**. Tier S/A combined: **76**. The former 86-resource count below records the completed primary phase. Four later additions are Toronto FitzGerald OSCE notes, Toronto MAM OSCE review, Loyola LUMEN pulmonary lessons and Semmelweis English pathology lectures. All four were opened at representative content, use distinct original sources and are recorded in the follow-up registry. Twenty-four interactive question collections and four legitimately downloadable lecture collections remain unchanged. University course and exam archives increase to 34; the Toronto checklists are not counted as course archives.
+
+| Follow-up requirement | Current evidence and remaining work |
+| --- | --- |
+| Major subjects and examinations | [[Coverage Matrix]] still covers every original subject and named exam. The Toronto OSCE guides improve clinical skills, Loyola adds pulmonary cases and Semmelweis adds organ-system pathology. Dedicated immunometabolism, standalone virology foundations, Canadian longitudinal therapeutics, public COMLEX Level 2/3 mocks, independent PEBC OSCEs and full NAPLEX rationales remain thinner. |
+| Discovery strategies attempted | Revisited the 20 recorded branches through original student-guide links, signed-out cloud documents, official university course menus, case feedback links, successor domains, sample previews, campus-access notices and alternate department archives. No gated content was counted. |
+| Mandatory obscure-resource second pass | Complete in the primary phase, as documented below. This follow-up is an extra pass through unresolved indirect leads, not a substitute for that completed work. |
+| Remaining promising indirect leads | Toronto's downloadable anatomy deck needs card-level verification. The public Notion OSCE workspace needs creator attribution. CU Boulder MCDB ZIPs, FIU lecture files, KNUST case packages and the UNSW Embryology server need working, publisher-authorized access. Malleus has a visible card sample but its full-deck use remains to be checked. |
+| Underrepresented platforms | Original Anki package contents, Notion and OneDrive provenance, public Dropbox archives and some older university ZIP servers remain unconfirmed. GitHub Pages and institutional collections are well represented. |
+
+The available library is published at [Biomedical Resource Library](https://ommodii.github.io/biomedical-resource-library/). New verified findings will be included in later site builds.
 
 ## Anti-premature-completion audit
 
-The prior audit recorded 63 verified resources and 55 Tier S/A. The dedicated second pass added 23 entries. Current count: **86 verified unique resources, 8 Tier S, 65 Tier A, 13 Tier B. Tier S/A combined: 73.** Normalized URLs, IDs and names have no duplicates after removing the duplicate WebPath entry. Verification was representative, with evidence recorded per resource.
+The prior audit recorded 63 verified resources and 55 Tier S/A. The dedicated second pass added 23 entries. At this primary-phase audit the count was **86 verified unique resources, 8 Tier S, 65 Tier A, 13 Tier B. Tier S/A combined: 73.** Normalized URLs, IDs and names had no duplicates after removing the duplicate WebPath entry. Verification was representative, with evidence recorded per resource.
 
 | Requirement | Evidence and status |
 | --- | --- |
@@ -37,11 +51,11 @@ The prior audit recorded 63 verified resources and 55 Tier S/A. The dedicated se
 The three parallel tracks encountered usage limits after saving registry entries. Main-session discovery continued and completed the second pass.
 ## Final quality audit
 
-**Final scope:** 86 unique canonical entries. 8 Tier S, 65 Tier A, 13 Tier B. **73 Tier S/A**. The counted collection includes 24 interactive question collections, 13 substantial Tier S/A student-led or co-created resources, 32 university-affiliated course and examination archives, and four legitimately downloadable lecture collections. The interactive format page also links three courses with embedded checks. These counts describe overlapping formats, and the canonical total is deduplicated. The 20 unresolved or conditional branches in [[Pending Investigation]] are outside the canonical count.
+**Primary-phase scope:** 86 unique canonical entries. 8 Tier S, 65 Tier A, 13 Tier B. **73 Tier S/A**. The counted collection included 24 interactive question collections, 13 substantial Tier S/A student-led or co-created resources, 32 university-affiliated course and examination archives, and four legitimately downloadable lecture collections. The interactive format page also links three courses with embedded checks. These counts describe overlapping formats, and the canonical total was deduplicated. [[Pending Investigation]] now distinguishes later verified additions from the remaining conditional branches.
 
 - **Evidence and priority:** Public content was checked at representative internal destinations. Sources include released exam papers, locally written cases, scored apps, institutional notes, public cloud samples and actual recording-file controls. Populated collections from original creators and student societies account for much of the best material.
 - **Verification:** One canonical entry per registry ID. Exact normalized resource URLs and names are unique. The full library passes a structural check of every wikilink, block reference, registry ID, level, tier and URL format. External destinations were sampled per entry and recorded with the verification method and known limitations. Dated medical teaching and limited-access content are labelled at the entry.
 - **Organization:** Master Index and Start Here provide subject, level, format and repository views. Nine learning sequences, an educational figure-reading collection and research-specific DOI pages are included. The Galectin-3 page documents that the search did not verify a full matched four-condition comparison.
 - **Stopping decision:** The minimum and primary discovery gates were met. Known residual coverage gaps and access constraints remain visible in the coverage matrix and pending-leads record. The discovery outcome is satisfactory at sampled public access and scope.
 
-**Final structural check:** 81 Markdown notes, 936 wikilinks, 86 canonical resource anchors and 15 unique DOI links.
+**Primary-phase structural check:** 81 Markdown notes, 936 wikilinks, 86 canonical resource anchors and 15 unique DOI links. The follow-up build rechecks all local links and anchors.

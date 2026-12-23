@@ -11,6 +11,7 @@
 - [[Genetics#^gwcbi-statgen|George Washington Statistical Genetics]] · Tier A · Level 7
 - [[Anatomy and Histology#^ou-histology-course|Histology, Microscopy, Anatomy and Disease]] · Tier A · Level 2–4
 - [[Biochemistry#^kahn-umd-exams|Jason Kahn’s Maryland Chemistry and Biochemistry Exam Archive]] · Tier A · Level 3–7
+- [[Organ Systems#^loyola-lumen-pulmonary|Loyola LUMEN Pulmonary Medicine Lessons]] · Tier A · Level 5–6
 - [[PharmD Resources#^kenyatta-pharmacy-papers|Kenyatta University BPharm Examination Archive]] · Tier A · Level 5–6
 - [[Biostatistics and Epidemiology#^york-bland-applied-biostats|Martin Bland’s Applied Biostatistics]] · Tier A · Level 3–7
 - [[Metabolism and Enzymology#^krantz-mcb102-metabolism|MCB 102 Metabolism, Krantz Laboratory]] · Tier A · Level 3
@@ -23,6 +24,7 @@
 - [[Cell and Molecular Biology#^ou-cell-signalling|Open University Cell Signalling]] · Tier A · Level 3–4
 - [[PharmD Resources#^osse-pharmd-past-papers|Osmania University PharmD Past Papers at GPRCP]] · Tier A · Level 5–6
 - [[Neuroscience#^sereno-systems-neuro|Sereno Systems Neuroscience]] · Tier A · Level 3–7
+- [[Pathology and Pathophysiology#^semmelweis-pathology-lectures|Semmelweis University English Pathology Lectures]] · Tier A · Level 5–6
 - [[PharmD Resources#^svkm-pharmacy-exam-archive|SVKM School of Pharmacy and Technology Management Exam Archive]] · Tier A · Level 3–5
 - [[PharmD Resources#^tnmgrmu-pharmacy-archive|Tamil Nadu Dr. M.G.R. Medical University Pharmacy E-Questions]] · Tier A · Level 3–6
 - [[Pathology and Pathophysiology#^uab-iplab|UAB Interactive Pathology Laboratory]] · Tier A · Level 5–6

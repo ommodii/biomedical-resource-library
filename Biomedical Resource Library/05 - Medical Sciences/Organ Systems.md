@@ -4,6 +4,22 @@
 
 ## Verified resources
 
+### Loyola LUMEN Pulmonary Medicine Lessons
+
+- **Tier A · Level 5–6** · University respiratory medicine course and case archive
+- **Creator** · Arcot J. Chandrasekhar and Loyola University Chicago medical faculty · United States
+- **Subjects** · Respiratory medicine, pulmonary function, clinical reasoning, physical diagnosis
+- **Contents** · Course index with anatomy, pathology, physiology, physical examination and linked pulmonary cases. The sampled pulmonary embolism and COPD cases pose sequential interpretation questions.
+- **Answers** · Linked instructor discussions explained sampled case prompts, including a COPD pulmonary-function calculation.
+- **Alignment** · Historic junior medicine and pulmonary teaching at Loyola.
+- **Access** · Public course index and sampled case discussions.
+- **Limitations** · Legacy pages and medical guidance may be dated. Some framed navigation is fragile; question text and linked feedback worked in sampled cases.
+- **Verified** · 2026-12-22. Opened the official index, pulmonary embolism and COPD case frames, and read linked answers to sampled questions.
+- **Links** · [Course index](<https://www.lumen.luc.edu/lumen/meded/medicine/pulmonar/pulmon.htm>) · [Pulmonary embolism case](<https://www.lumen.luc.edu/lumen/meded/medicine/pulmonar/mdl/em_f.htm>) · [COPD case](<https://www.lumen.luc.edu/lumen/meded/medicine/pulmonar/mdl/cop_f.htm>) · [Pulmonary physical diagnosis self-evaluation](<https://www.meddean.luc.edu/lumen/meded/medicine/pulmonar/apd/apdsel.htm>)
+- #organ-systems #courses #static
+
+^loyola-lumen-pulmonary
+
 ### Calgary Guide to Understanding Disease
 
 - **Tier A · Level 4–6** · Student-authored pathophysiology atlas

@@ -13,6 +13,7 @@ Includes full courses and sequenced modules. Each entry describes its actual cov
 - [[Genetics#^gwcbi-statgen|George Washington Statistical Genetics]] · Tier A · Level 7
 - [[Anatomy and Histology#^ou-histology-course|Histology, Microscopy, Anatomy and Disease]] · Tier A · Level 2–4
 - [[Biostatistics and Epidemiology#^york-bland-applied-biostats|Martin Bland’s Applied Biostatistics]] · Tier A · Level 3–7
+- [[Organ Systems#^loyola-lumen-pulmonary|Loyola LUMEN Pulmonary Medicine Lessons]] · Tier A · Level 5–6
 - [[Metabolism and Enzymology#^krantz-mcb102-metabolism|MCB 102 Metabolism, Krantz Laboratory]] · Tier A · Level 3
 - [[Neuroscience#^neurologic-exam-utah|NeuroLogic Exam and Neuroanatomy Video Lab]] · Tier A · Level 4–6
 - [[Biochemistry#^nptel-biochem1-kharagpur|NPTEL Biochemistry I, IIT Kharagpur]] · Tier A · Level 3–4
@@ -22,6 +23,7 @@ Includes full courses and sequenced modules. Each entry describes its actual cov
 - [[Cell and Molecular Biology#^ou-cell-signalling|Open University Cell Signalling]] · Tier A · Level 3–4
 - [[Genetics#^sorensen-quant-genetics|Quantitative Genetics Practicals]] · Tier A · Level 3–7
 - [[Neuroscience#^sereno-systems-neuro|Sereno Systems Neuroscience]] · Tier A · Level 3–7
+- [[Pathology and Pathophysiology#^semmelweis-pathology-lectures|Semmelweis University English Pathology Lectures]] · Tier A · Level 5–6
 - [[Pathology and Pathophysiology#^uab-iplab|UAB Interactive Pathology Laboratory]] · Tier A · Level 5–6
 - [[Pharmaceutics and Therapeutics#^ucdavis-toxmsdt|UC Davis ToxMSDT Applied Systems Toxicology]] · Tier A · Level 3–4
 - [[Research Methods#^bimm143-bioinformatics|UC San Diego BIMM 143 Bioinformatics]] · Tier A · Level 3–4
