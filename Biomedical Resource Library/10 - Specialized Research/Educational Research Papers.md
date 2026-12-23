@@ -1,0 +1,14 @@
+# Educational Research Papers
+
+For each figure, identify the comparison, outcome, units and controls before reading the authors’ interpretation.
+
+| Paper | Subject and level | Read and practice | Access |
+| --- | --- | --- | --- |
+| Papamichos-Chronakis, Gligoris and Tzamarias (2004), *The Snf1 kinase controls glucose repression in yeast by modulating interactions between the Mig1 repressor and the Cyc8–Tup1 co-repressor* | Transcription and glucose signalling · Levels 3–4 | Figure 2 compares promoter occupancy and GAL1 expression. Explain the ACT1 normalization and compare the effects of glucose and deletion on the two outcomes. | [DOI 10.1038/sj.embor.7400120](https://doi.org/10.1038/sj.embor.7400120) · [Publisher full-text PDF](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1038/sj.embor.7400120) |
+| SPRINT Research Group (2015), *A Randomized Trial of Intensive versus Standard Blood-Pressure Control* | Clinical trials and epidemiology · Levels 4–5 | Figure 2 plots achieved systolic pressure. Figure 3 plots cumulative hazards. Use both to distinguish intervention delivery, outcome frequency and relative effects. | [DOI 10.1056/NEJMoa1511939](https://doi.org/10.1056/NEJMoa1511939) · [Publisher PDF](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1511939) |
+| Bruhn et al. (2021), *Effect of exercise training on skeletal muscle protein expression in relation to insulin sensitivity: Per-protocol analysis of a randomized controlled trial (GO-ACTIWE)* | Human metabolic physiology · Levels 4–5 | Section 3.7 and Figure 3. Interpret intervals around associations and distinguish the cross-time protein association from effects estimated by comparing randomized arms. | [DOI 10.14814/phy2.14850](https://doi.org/10.14814/phy2.14850) · [Open publisher full text](https://physoc.onlinelibrary.wiley.com/doi/10.14814/phy2.14850) |
+| Tannahill et al. (2013), *Succinate is an inflammatory signal that induces IL-1β through HIF-1α* | Host-cell immunometabolism · Levels 5–7 | Focus on Figure 2’s host signalling readouts. Compare the measured outcomes and ask which panels support an association versus dependence on HIF-1α. | [DOI 10.1038/nature11986](https://doi.org/10.1038/nature11986) · [University-hosted full text](https://pediatrics.ucsd.edu/_files/pdfs/lab-nizet-pdfs/Succinate.pdf) |
+| Grant et al. (2014), *Presentation, presentation, presentation! Molecular-level insight into linker effects on glycan array screening data* | Glycan array measurement and control selection · Levels 5–7 | Read the discussion of false negative signals and use the linked glycan presentations to generate alternative explanations for a weak signal. | [DOI 10.1093/glycob/cwt083](https://doi.org/10.1093/glycob/cwt083) · [Open full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC3854501/) |
+
+[[Passage-Based Biomedical Reasoning]] · [[Galectin-3 and Glycobiology]] · [[Immunometabolism]]
+

@@ -1,0 +1,43 @@
+# USMLE Step 1
+
+[[00 - Master Index|Master Index]]
+
+## Verified resources
+
+### Cohort Open USMLE Step 1 Bank
+
+- **Tier A · Level 5–6** · Open-source exam practice application
+- **Creator** · MD3/Cohort contributors · Independent
+- **Subjects** · USMLE Step 1, NBME-style vignettes, Clinical reasoning
+- **Contents** · Live dashboard showed 479 practice questions, a baseline quiz, daily sessions, confidence ratings and domain coverage.
+- **Answers** · The sampled question returned grading, an explanation and a linked primary clinical reference with a source and licence trail.
+- **Alignment** · Unofficial Step 1 practice. The bank also includes clinical-management items.
+- **Access** · Public practice. Sign-in offered for persistent progress.
+- **Limitations** · Live count differs from repository copy. Baseline session showed 10 items while the dashboard displayed progress out of 25.
+- **Verified** · 2026-12-22. Followed README to /usmle, started the baseline, submitted the first endocrine item and checked the response and NIDDK citation.
+- **Links** · [Main resource](<https://cohort.md/usmle/step1>) · [Source and corpus licence](<https://github.com/todd866/cohort>)
+- #usmle-step-1 #interactive
+
+^cohort-step1
+
+### USMLE Step 1 and Step 2 CK official question sets
+
+- **Tier A · Level 5–6** · Official static and computer-interface sample assessment materials
+- **Creator** · FSMB and NBME USMLE program · United States
+- **Subjects** · Integrated biomedical sciences, Clinical reasoning, Biostatistics
+- **Contents** · 119 Step 1 questions and 120 Step 2 CK questions in the linked PDFs. The USMLE sample pages also link to separate interactive testing experiences.
+- **Answers** · PDFs include a letter key by block. Brief illustrative worked examples appear on the sample pages.
+- **Alignment** · USMLE Step 1 and Step 2 CK
+- **Access** · Public
+- **Limitations** · The sample sets are for item-format familiarization. The keys do not supply item-by-item rationales. Interactive shells reached, but a browser test session was not undertaken.
+- **Verified** · 2026-12-22; Opened both official sample pages, retrieved their 57- and 65-page booklets and checked block counts and end keys.
+- **Links** · [Main resource](<https://www.usmle.org/exam-resources/step-1-materials/step-1-sample-test-questions>) · [Step 1 booklet](<https://www.usmle.org/sites/default/files/2021-10/Step_1_Sample_Items.pdf>) · [Step 2 CK preparation page](<https://www.usmle.org/exam-resources/step-2-ck-materials/step-2-ck-sample-test-questions>) · [Step 2 CK booklet](<https://www.usmle.org/sites/default/files/2021-10/Step2_CK_Sample_Questions.pdf>)
+- #usmle-step-1 #exams #static
+
+^usmle-public-samples
+
+## Related verified resources
+
+- [[Pathology and Pathophysiology#^webpath-utah|WebPath Internet Pathology Laboratory]] · Tier S · Level 5–6
+- [[Preclinical Medicine#^tanner-pearson-md|Tanner Pearson’s Medical School Study Library]] · Tier A · Level 5–6
+- [[COMLEX#^tenderpoints-hub|Tenderpoints Hub]] · Tier A · Level 5–6

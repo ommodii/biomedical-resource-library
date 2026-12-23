@@ -1,0 +1,47 @@
+# Checkpoint
+
+**Status:** COMPLETE  
+**Updated:** 2026-12-22  
+**Phase:** Phase 10 complete. The primary gate audit below preceded library assembly and supplementary research.
+
+## Anti-premature-completion audit
+
+The prior audit recorded 63 verified resources and 55 Tier S/A. The dedicated second pass added 23 entries. Current count: **86 verified unique resources, 8 Tier S, 65 Tier A, 13 Tier B. Tier S/A combined: 73.** Normalized URLs, IDs and names have no duplicates after removing the duplicate WebPath entry. Verification was representative, with evidence recorded per resource.
+
+| Requirement | Evidence and status |
+| --- | --- |
+| At least 50 verified Tier S/A | Met at 73. Depth, reliable access and independent study value guided retention. |
+| All major subjects and examinations | Each investigated. [[Coverage Matrix]] records coverage by exam component and major subject, including thinner areas. |
+| Primary phases 1–7 | Complete. Broad, format, university and student society discovery, recursive follow-through, obscure platforms, gap work and verification are represented in [[Search Log]]. |
+| Discovery strategies | Subject-first, exam-owner, format-first, institution-first, course-code, platform/domain, terminology variation, reverse creator/community tracing, legacy successor discovery and focused gap work. |
+| Mandatory obscure-resource second pass | Complete. Followed GitHub READMEs into live practice, student societies into original cloud collections, academic archives into actual exam scans, community posts into current apps, and university references into new or migrated collections. |
+| Indirect leads pursued | UNSW society successor → signed-out Sheet → slides and two actual MP4 files. Alberta pharmacy society → cohort blog → public pharmacy PDFs. Edinburgh PathCAL → Pathologia. Cohort README → live scored quiz. UniSZA link hub → rendered OneDrive and Drive listings with unresolved publication rights. |
+| Distinct platforms and creators | Institutions, professional bodies, student educators, societies and independent developers across institution servers, GitHub Pages, Google Drive/Sites/Sheets, WordPress, professional exam sites and independent apps. Investigated public Notion, OneDrive, Dropbox, Box and Telegram. |
+| Pre-completion challenge | The second pass materially improved pharmacy curricula and past papers, Step 1 and Step 2 practice, Auckland clinical cases, foundational signalling and developmental material, and recordings. Recent gap searches in thin areas primarily yielded login gates, unlicensed or unconfirmed material, paid previews, duplicates or closed legacy systems. See unresolved leads below. |
+
+## Remaining indirect leads and underrepresentation
+
+- **Platforms:** Additional public Notion and OneDrive teaching content has incomplete provenance or card verification. No substantial authorized Dropbox archive was confirmed. UniSZA OneDrive is reachable but the public provenance of individual items is unclear. Malleus documentation points to a current deck with a separate account and sync workflow.
+- **Subjects:** Comprehensive Canada-specific pharmacy notes remain concentrated in one cohort. Dedicated immunometabolism, virology foundations, molecular developmental practice, drug development and pharmacotherapy depth are lighter.
+- **Exams:** Public COMLEX Level 2/3 mocks, independent PEBC OSCEs and NAPLEX mocks with full public rationales remain thin. PEBC identifies October 2026 as the last Evaluating Examination. Its verified content remains available for academic practice and historical alignment. [PEBC](https://pebc.ca/pharmacists/pharmacist-evaluating-examination/about-examination/)
+- **Other unresolved leads:** University of Toronto's extra Notion/Anki files, legacy course archives and registration-only banks are documented with their scope or access blockers. [[Pending Investigation]]
+
+## Five actions recorded at the primary gate
+
+1. Assemble one canonical entry per verified resource and cross-index subjects, formats, exams, levels and student repositories.
+2. Construct the nine requested learning sequences from the verified registry.
+3. Check full texts, DOIs and figure utility for the educational paper collection.
+4. Verify Galectin-3 array papers and related methods and record the limits of the two-modification comparison.
+5. Check navigation, metadata and counts and perform the final quality audit.
+
+The three parallel tracks encountered usage limits after saving registry entries. Main-session discovery continued and completed the second pass.
+## Final quality audit
+
+**Final scope:** 86 unique canonical entries. 8 Tier S, 65 Tier A, 13 Tier B. **73 Tier S/A**. The counted collection includes 24 interactive question collections, 13 substantial Tier S/A student-led or co-created resources, 32 university-affiliated course and examination archives, and four legitimately downloadable lecture collections. The interactive format page also links three courses with embedded checks. These counts describe overlapping formats, and the canonical total is deduplicated. The 20 unresolved or conditional branches in [[Pending Investigation]] are outside the canonical count.
+
+- **Evidence and priority:** Public content was checked at representative internal destinations. Sources include released exam papers, locally written cases, scored apps, institutional notes, public cloud samples and actual recording-file controls. Populated collections from original creators and student societies account for much of the best material.
+- **Verification:** One canonical entry per registry ID. Exact normalized resource URLs and names are unique. The full library passes a structural check of every wikilink, block reference, registry ID, level, tier and URL format. External destinations were sampled per entry and recorded with the verification method and known limitations. Dated medical teaching and limited-access content are labelled at the entry.
+- **Organization:** Master Index and Start Here provide subject, level, format and repository views. Nine learning sequences, an educational figure-reading collection and research-specific DOI pages are included. The Galectin-3 page documents that the search did not verify a full matched four-condition comparison.
+- **Stopping decision:** The minimum and primary discovery gates were met. Known residual coverage gaps and access constraints remain visible in the coverage matrix and pending-leads record. The discovery outcome is satisfactory at sampled public access and scope.
+
+**Final structural check:** 81 Markdown notes, 936 wikilinks, 86 canonical resource anchors and 15 unique DOI links.

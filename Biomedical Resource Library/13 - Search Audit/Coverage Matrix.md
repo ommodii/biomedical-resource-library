@@ -1,0 +1,34 @@
+# Coverage Matrix
+
+**Snapshot:** 2026-12-22, end of primary discovery. Examples include resources cross-listed from related subjects.
+
+| Area | Verified coverage and thinner areas |
+| --- | --- |
+| MCAT | Kentucky M-CATS peer seminars, MCAT Study's live all-section bank and a 465-page author-shared OpenReview book. Six Bio/Biochem passages appeared in the selector. The app credits AI authorship. OpenReview's separate online bank remains unverified. |
+| USMLE Step 1 and NBME-style | Cohort's 479-item live dashboard and cited rationale, official practice, Tanner Pearson, WebPath and Tenderpoints. |
+| USMLE Step 2 CK | Critical's dedicated vignette bank, official samples, PedsCases and Tenderpoints. Independently reviewed scored mocks remain less common. |
+| COMLEX-USA | Three independent resources, strongest in osteopathic principles, OMM and Level 1. Comprehensive public Level 2/3 mocks remain thin. |
+| PEBC Evaluating | Official two 50-question sets, blueprint and independent OpenExamPrep questions. The last sitting was October 2026. [PEBC](https://pebc.ca/pharmacists/pharmacist-evaluating-examination/about-examination/) |
+| PEBC Qualifying I and II | Official 60 MCQs and five stations, publicly sampled independent MCQs and six original public OSCE Test cases. Scheduled demo repeats the public official questions. [PEBC](https://pebc.ca/pharmacists/qualifying-examination/preparing-for-the-examination/part-i/sample-exam/) |
+| NAPLEX | OpenExamPrep, two RxBoardPrep public mocks, RxMath Lab and quantitative PK. Complete access to both mock rationales was not established. |
+| PLAB and UKMLA | GMC samples, MSC AKT papers, Mess Med, UKMedPractice public subset, Bond stations and Auckland's PLAB-derived topic filters. |
+| Other examinations | MBBS, BPharm and PharmD papers from India, Pakistan and Kenya and course-code exams in chemistry, biochemistry and systems neuroscience. |
+| General, cell and molecular biology | Biology Problems OER, Baylor, Boston and FAU materials, Open University Cell Signalling and UCSD bioinformatics. |
+| Genetics | Quantitative and statistical genetics plus interactive general biology. Standalone clinical genetics is less extensive. |
+| Biochemistry, metabolism, enzymology and proteins | Strong full courses, recitations, multiple exam archives, feedback exercises, spectroscopy and an IIT MP4 course. |
+| Immunology and immunometabolism | Immunopaedia, BSI, Pathologia and peer-taught preclinical material. Dedicated immunometabolism courses remain thin. |
+| Microbiology, virology and infectious disease | Emory diagnostic vignettes, Auckland, NUS Pathweb and WebPath. Standalone virology foundations have lighter coverage. |
+| Anatomy, physiology, histology and developmental biology | Michigan visual self-test, Utah neuroanatomy, OU and SIU histology, Monash physiology, UNSW peer slides and recordings, and public Saturn embryology previews. |
+| Neuroscience, neurobiology and neurology | Sereno systems neuroscience, Utah and Lesions localization, PedsCases and Auckland clinical scenarios. |
+| Pharmacology, PK and PD | Leiden, NPTEL, E-Pharmacokinetics, BU, UF, Lonsdale and SPIKES. Strong quantitative models, graph interpretation and case practice. |
+| PharmD, calculations and drug metabolism | Alberta pharmacy cohort, four India/Pakistan pharmacy archives, Kenyatta BPharm papers, RxMath Lab, Carewell and quantitative PK resources. |
+| Medicinal chemistry, pharmaceutics and therapeutics | NPTEL, Zeanium and Leiden. Independent therapeutics cases and longitudinal Canadian practice curricula are thinner. |
+| Clinical pharmacology, pharmacotherapy, interactions, development, toxicology and pharmacogenomics | Leiden and Alberta, clinical and board-style cases, medicinal chemistry and drug-delivery courses, ToxMSDT safety assessment and PharmGenEd. Drug development coverage is concentrated in early discovery and safety evaluation. |
+| Preclinical medicine, pathology, pathophysiology and clinical skills | Sheffield, Toronto, Utah, NUS, UAB, Edinburgh, Bond, Tanner Pearson and Auckland. |
+| Organ-system medicine | Calgary, Auckland, NUS and case archives cover cardiovascular, respiratory, GI, endocrine, renal, neurological, hematological and oncological presentations. |
+| Supporting chemistry | Solved organic exams and advanced spectroscopy. Biomedical physical chemistry appears in receptor modelling and quantitative PK. |
+| Biostatistics, epidemiology, design and data interpretation | Bland, Epiville, quantitative genetics and UCSD BIMM 143. Board-style cases and pharmacy papers provide additional data practice. |
+| Specialized glycobiology and immunometabolism | Secondary phase follows this discovery audit. |
+| Geography | North America, Great Britain, continental Europe, Oceania, South and Southeast Asia, West Asia and Africa are represented. |
+| Platforms | Strong institutional, GitHub/GitHub Pages and public Google-hosted collection coverage. Notion, OneDrive, Dropbox and card-level Anki verification remain thinner. Telegram is documented separately. |
+

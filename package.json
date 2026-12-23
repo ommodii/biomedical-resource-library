@@ -1,0 +1,11 @@
+{
+  "name": "biomedical-resource-library-site",
+  "private": true,
+  "scripts": {
+    "build": "node site/build.mjs"
+  },
+  "dependencies": {
+    "markdown-it": "^14.1.0"
+  }
+}
+
