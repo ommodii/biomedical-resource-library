@@ -10,4 +10,6 @@
 - [[Clinical Medicine#^toronto-fitzgerald-osce|Toronto FitzGerald Academy Year 1 OSCE Notes]] · Tier A · Level 5
 - [[Clinical Medicine#^toronto-mam-osce|Toronto MAM 2T6 OSCE Review PDF]] · Tier B · Level 5
 
+- [[Pharmacology#^ubc-pharmacology-student-association-problem-sets|UBC Pharmacology Student Association Problem Sets]] · Tier S · Level 3–4
+
 [[00 - Master Index|Master Index]]

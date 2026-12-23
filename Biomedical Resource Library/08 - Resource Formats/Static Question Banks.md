@@ -83,4 +83,14 @@ Keys and worked reasoning are identified on each entry.
 
 - [[Pharmacology#^basrah-medical-pharmacology-problems|University of Basrah Problems in Medical Pharmacology]] · Tier B · Level 4
 
+- [[Physiology#^kuwait-renal-physiology-tutorial|Kuwait University Renal Physiology Tutorial]] · Tier A · Level 3–5
+
+- [[Genetics#^lehigh-bios115-genetics|Lehigh BIOS 115 Genetics Course Archive]] · Tier A · Level 2–3
+
+- [[Neuroscience#^ucsd-cogs17-neurobiology|UCSD COGS 17 Neurobiology of Cognition Archive]] · Tier A · Level 2–3
+
+- [[Genetics#^mit-703-genetics-department-archive|MIT Biology 7.03 Genetics Exam and Problem Archive]] · Tier S · Level 3–4
+
+- [[Pharmacology#^ubc-pharmacology-student-association-problem-sets|UBC Pharmacology Student Association Problem Sets]] · Tier S · Level 3–4
+
 [[00 - Master Index|Master Index]]

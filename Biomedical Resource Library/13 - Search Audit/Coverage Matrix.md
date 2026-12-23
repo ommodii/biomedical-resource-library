@@ -36,3 +36,7 @@
 | Geography | North America, Great Britain, continental Europe, Oceania, South and Southeast Asia, West Asia and Africa are represented. |
 | Platforms | Strong institutional, GitHub/GitHub Pages and public Google-hosted collection coverage. Notion, OneDrive, Dropbox and card-level Anki verification remain thinner. Telegram is documented separately. |
 
+
+## Phase II second batch (2026-12-23)
+
+The latest verified additions improve renal physiology (Kuwait), genetics with substantial solved practice (MIT 7.03 and Lehigh), neuroscience (UCSD), pharmacology student practice (UBC), and emergency/organ-system teaching (Ghana–Michigan). These are distinct ecosystems and course archives. PEBC, NAPLEX, COMLEX Levels 2/3, dedicated immunometabolism, medicinal chemistry practice and public interactive pharmacy questions remain thinner. Phase II currently adds 31 resources, including four Tier S; the 50–100 resource, five S and 20 interactive targets remain open.

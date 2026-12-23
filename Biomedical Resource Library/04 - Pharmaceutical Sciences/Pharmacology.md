@@ -4,6 +4,23 @@
 
 ## Verified resources
 
+### UBC Pharmacology Student Association Problem Sets
+
+- **Tier S · Level 3–4** · Student-written course problem sets with answer keys
+- **Creator** · University of British Columbia Pharmacology Student Association · Canada
+- **Subjects** · Pharmacology, Pharmacodynamics, Therapeutics, Toxicology
+- **Contents** · Three original association problem-set volumes for PCTH 201, 301 and 303, totaling 103 pages. Course-coded prompts cover general drug action, CNS pharmacology, autonomic drugs, cardiovascular therapeutics, renal agents, antibiotics, chemotherapy and more. Covers the 2025–26 cohort and explicitly credits student question writers.
+- **Answers** · Each sampled volume includes a substantial answer section; PCTH 303 repeats questions with worked prose answers in its latter half, and PCTH 201 labels an answer key.
+- **Alignment** · UBC pharmacology PCTH 201, 301 and 303; separate student association from UBC Medicine SLG
+- **Access** · Public via Google Docs or Drive export
+- **Limitations** · Course-specific and student-written; clinical details should be checked against current references. Google preview can show a sign-in shell, but the linked documents are publicly exportable as PDFs.
+- **Verified** · 2026-12-23. Followed association Linktree to all three originals, exported PDFs without sign-in, read opening and mid/late pages: PCTH 303 52 pages, 301 24 pages and 201 27 pages. Confirmed named authors and answer content.
+- **Links** · [Main resource](<https://linktr.ee/ubc.pharmacology>) · [PCTH 303 problem set and answers](<https://docs.google.com/document/d/17EKdfbqaz_SXQw30z16uIyxauxDQVPb_gBdy_Q6P46w/edit?usp=drivesdk>) · [PCTH 301 problem set and answers](<https://drive.google.com/file/d/1bVa-WOcH7T27ZjXEgQa6NfGfc_Nq7DIv/view?usp=drive_link>) · [PCTH 201 problem set and answers](<https://drive.google.com/file/d/1y4WL-vthOXh47RPaRXZUidHu8TtBgGaS/view?usp=drive_link>)
+- #pharmacology #static #exams
+
+^ubc-pharmacology-student-association-problem-sets
+
+
 ### MIT 20.201 Mechanisms of Drug Actions
 
 - **Tier S · Level 5** · Graduate course with worked assessments

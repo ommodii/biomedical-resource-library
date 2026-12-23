@@ -4,6 +4,23 @@
 
 ## Verified resources
 
+### Ghana Emergency Medicine Collaborative Open Curriculum
+
+- **Tier A · Level 5–7** · Open medical, nursing and residency lecture archive
+- **Creator** · KNUST, Komfo Anokye Teaching Hospital, University of Michigan and Ghana emergency-care partners · Ghana
+- **Subjects** · Emergency medicine, Cardiovascular medicine, Renal medicine, Endocrine and metabolic medicine, Toxicology, Pharmacology
+- **Contents** · Joint training curriculum with five medical-student trauma lectures, a nursing emergency-care series, resident cases and a broad residency lecture archive spanning cardiovascular, endocrine/metabolic, renal, neurologic, infectious, pulmonary and toxicology topics.
+- **Answers** · Resident case-based materials appear in the archive; this is principally a lecture collection, not a scored question bank.
+- **Alignment** · Original Ghana emergency medicine student, nursing and residency teaching materials; released 2011–15.
+- **Access** · Public Open Michigan index and original downloadable PDF lectures.
+- **Limitations** · Historical clinical content; verify current practice separately. Some legacy alternate links are uneven, but sampled original PDF downloads work.
+- **Verified** · 2026-12-23. Read official course syllabus and lecture table; opened the 79-page nursing fluid/electrolyte PDF and 122-page resident fever lecture PDF, each showing named author and original open-license notice.
+- **Links** · [Main resource](<https://open.umich.edu/find/open-educational-resources/global-health/african-health-oer-network-ghana-emergency-medicine-collaborative>) · [Nursing fluid and electrolyte lecture](<https://open.umich.edu/sites/default/files/downloads/gemc-nursing-2012-henry-fluid_and_electrolyte_imbalances_in_emergency_nursing-oer.pdf>) · [Resident fever lecture](<https://open.umich.edu/sites/default/files/downloads/2013-gemc-res-lex-adult_patient_with_fever-1-edited.pdf>)
+- #clinical-medicine #courses #notes
+
+^ghana-emergency-medicine-collaborative
+
+
 ### AMSA Med Ed Public OSCE Stations
 
 - **Tier B · Level 5–6** · Student-developed public OSCE station collection

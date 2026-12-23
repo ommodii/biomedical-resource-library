@@ -6,13 +6,13 @@
 
 ## Phase II checkpoint
 
-**Current verified unique count:** 115, comprising **10 Tier S, 87 Tier A and 18 Tier B**. Tier S/A combined: **97**. The baseline was 86; the pending-lead follow-up added four, and Phase II has added 25. The two new Tier S entries are [[Preclinical Medicine#^open-michigan-medical-curriculum|Open Michigan M1/M2]] and [[Pharmacology#^mit-20201-mechanisms-drug-actions|MIT 20.201]]. This is an active checkpoint. The Phase II investigation targets of 50–100 additional substantial resources, five additional exceptional Tier S candidates and 20 additional interactive question collections are **not yet met**, and none has been lowered to fill a quota.
+**Current verified unique count:** 121, comprising **12 Tier S, 91 Tier A and 18 Tier B**. Tier S/A combined: **103**. The baseline was 86; the pending-lead follow-up added four, and Phase II has added 31. The four new Tier S entries are [[Preclinical Medicine#^open-michigan-medical-curriculum|Open Michigan M1/M2]], [[Pharmacology#^mit-20201-mechanisms-drug-actions|MIT 20.201]], [[Pharmacology#^ubc-pharmacology-student-association-problem-sets|UBC Pharmacology Student Association]] and [[Genetics#^mit-703-genetics-department-archive|MIT 7.03]]. This is an active checkpoint. The Phase II investigation targets of 50–100 additional substantial resources, five additional exceptional Tier S candidates and 20 additional interactive question collections are **not yet met**, and none has been lowered to fill a quota.
 
 | Audit point | Current state |
 | --- | --- |
-| Major subjects and examinations | [[Coverage Matrix]] still covers every original subject and exam. Phase II strengthens MCAT B/B, COMLEX, Step 1, biochemistry, metabolism, immunology, physiology, pharmacy exams and calculations. PEBC, NAPLEX, COMLEX Levels 2/3, longitudinal Canadian pharmacy therapeutics and dedicated immunometabolism remain thin. |
+| Major subjects and examinations | [[Coverage Matrix]] still covers every original subject and exam. Phase II strengthens MCAT B/B, COMLEX, Step 1, genetics, renal physiology, neuroscience, biochemistry, metabolism, immunology, physiology, pharmacology, pharmacy exams and calculations. PEBC, NAPLEX, COMLEX Levels 2/3, longitudinal Canadian pharmacy therapeutics and dedicated immunometabolism remain thin. |
 | Discovery strategies attempted | Revisited original indirect leads; inspected student associations in Australia, New Zealand and South Africa; traced independent GitHub Pages apps and original repositories; followed international university course indexes and official video-file listings; sampled French and Indian exam archives; verified site and file interiors. Phase II search notes record paths and rejects. |
-| Obscure-resource pass | The original mandatory second pass is complete. Phase II has begun a distinct obscure pass through GitHub Pages, independent student question banks, society pages and old university course releases. Additional regional and creator-linked passes remain warranted. |
+| Obscure-resource pass | The original mandatory second pass is complete. Phase II has begun a distinct obscure pass through GitHub Pages, independent student question banks, society pages and old university course releases. Additional regional and creator-linked passes remain warranted. A further pass followed UBC pharmacy student social links into three original problem sets and university course links into genetics, renal, neuroscience and Ghana emergency teaching archives. |
 | Remaining promising leads | Toronto's 311 MB Anki archive lacks card preview; Malleus requires a user-created free AnkiCollab account; UNSW Pharmacy Society folders need original-file verification; JCUMSA Neobloc requires a JCU email; Wits PhysSoc block pages need a scoring and section audit; older CU Boulder, KNUST and FIU links need legitimate working originals. [[Pending Investigation]] |
 | Underrepresented platforms | Public Notion and OneDrive collections with clear author provenance, directly readable Anki decks, public Dropbox collections and reliable older university ZIP archives remain uncommon. |
 
@@ -24,7 +24,7 @@ The next five investigation actions are:
 4. Continue the international course and student ecosystem pass, prioritizing source-authored interactive collections and downloadable lecture series.
 5. Reaudit Tier S candidates and interactive counts, then rebuild and validate the GitHub Pages site after the next verified batch.
 
-[[12 - Phase II Discoveries|Phase II Discoveries]] ranks the 15 strongest additions and lists all 25. The [public site](https://ommodii.github.io/biomedical-resource-library/) can lag this local checkpoint until the next publish.
+[[12 - Phase II Discoveries|Phase II Discoveries]] ranks the 15 strongest additions and lists all 31. The [public site](https://ommodii.github.io/biomedical-resource-library/) can lag this local checkpoint until the next publish.
 
 ## Pending-lead follow-up audit
 

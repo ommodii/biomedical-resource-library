@@ -4,6 +4,23 @@
 
 ## Verified resources
 
+### Kuwait University Renal Physiology Tutorial
+
+- **Tier A · Level 3–5** · Medical school renal physiology course outline collection
+- **Creator** · Mario Barac-Nieto, Kuwait University Faculty of Medicine · Kuwait
+- **Subjects** · Renal physiology, Glomerular filtration, Tubular transport, Fluid balance, Acid-base balance
+- **Contents** · Thirteen detailed course outlines spanning functional anatomy, hemodynamics, filtration, tubules, countercurrent system, water and sodium regulation, potassium, bicarbonate, and acid-base disorders.
+- **Answers** · No answer keys on the site. An external practice exam is linked but its grading was restricted to students.
+- **Alignment** · Kuwait University Faculty of Medicine renal physiology teaching syllabus.
+- **Access** · Public HTML pages; browser may warn about an outdated HTTPS certificate.
+- **Limitations** · Legacy pages and some historic quantitative values should be cross-checked against current teaching. No local assessments or downloadable video.
+- **Verified** · 2026-12-22. Opened the index and four actual course outlines: anatomy (about 5,600 text characters), glomerular filtration (about 4,900), loop of Henle (about 4,600), and acid-base imbalance (about 8,000). The HTTPS certificate needed verification bypass in the command-line fetch.
+- **Links** · [Main resource](<https://www.hsc.edu.kw/student/materials/course_notes/renal/index.htm>) · [Glomerular filtration outline](<https://www.hsc.edu.kw/student/materials/course_notes/renal/OutGlom.htm>) · [Acid-base imbalance outline](<https://www.hsc.edu.kw/student/materials/course_notes/renal/OutAcidImb.htm>)
+- #physiology #courses #notes #static
+
+^kuwait-renal-physiology-tutorial
+
+
 ### NPTEL Human Physiology, IISER Pune
 
 - **Tier A · Level 3–5** · Downloadable physiology lecture course

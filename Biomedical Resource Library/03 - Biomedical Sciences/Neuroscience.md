@@ -4,6 +4,23 @@
 
 ## Verified resources
 
+### UCSD COGS 17 Neurobiology of Cognition Archive
+
+- **Tier A · Level 2–3** · University lecture slide and homework archive
+- **Creator** · Mary E. T. Boyle, University of California San Diego · United States
+- **Subjects** · Neuroanatomy, Neural signaling, Sensory systems, Hypothalamus, Sleep and metabolism
+- **Contents** · Organized course page with about fourteen PDF lecture sets, section handouts, study guides, and multipart homework covering anatomy through sleep, vision, auditory systems, and motor control.
+- **Answers** · Study guides and homework questions are public; no comprehensive answer keys located.
+- **Alignment** · UCSD COGS 17 Neurobiology of Cognition.
+- **Access** · Public index and downloadable PDF files. Grades link requires TritonEd access.
+- **Limitations** · Slides can be terse without the corresponding lecture. One large PDF failed in the web renderer but a direct download returned PDF successfully.
+- **Verified** · 2026-12-22. Opened the course index, the 54-page Sleep and Metabolism lecture PDF, two three-page homework PDFs, and confirmed direct HTTP 200 application/pdf for the 19 MB Neuroanatomy 1 lecture.
+- **Links** · [Main resource](<https://pages.ucsd.edu/~mboyle/COGS17/>) · [Sleep and metabolism lecture](<https://pages.ucsd.edu/~mboyle/COGS17/pdf-files/SU19-COGS17-14-Sleep%20and%20metabolism.pdf>) · [Vision homework](<https://pages.ucsd.edu/~mboyle/COGS17/pdf-files/SU19-COGS17-02-Handout-Homework2-PartA.pdf>)
+- #neuroscience #courses #notes #static #exams
+
+^ucsd-cogs17-neurobiology
+
+
 ### Lesions: Clinical Neuroanatomy Cases
 
 - **Tier A · Level 5–7** · Clinical localization case archive

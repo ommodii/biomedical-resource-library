@@ -13,9 +13,9 @@ rows = [json.loads(line) for file in files for line in file.read_text().splitlin
 old = [json.loads(line) for line in SOURCE.read_text().splitlines() if line.strip()]
 seen = {row['id'] for row in old}
 assert len(rows) == len({row['id'] for row in rows})
-assert all(row['id'] not in seen for row in rows) or all(row['id'] in seen for row in rows)
 assert all(urlsplit(row['url']).scheme == 'https' for row in rows)
-assert len({(urlsplit(row['url']).netloc.lower(), urlsplit(row['url']).path.rstrip('/')) for row in old + rows}) == len(old + rows) or all(row['id'] in seen for row in rows)
+new = [row for row in rows if row['id'] not in seen]
+assert len({(urlsplit(row['url']).netloc.lower(), urlsplit(row['url']).path.rstrip('/')) for row in old + new}) == len(old + new)
 
 paths = {p.stem: p for p in ROOT.rglob('*.md')}
 def link(row):
@@ -77,7 +77,7 @@ for level in range(2,8):
     if additions: txt=txt.replace(marker,marker+'\n'+additions,1)
 p.write_text(txt)
 
-combined=old+[row for row in rows if row['id'] not in seen]
+combined=old+new
 SOURCE.write_text(''.join(json.dumps(row,ensure_ascii=False)+'\n' for row in combined))
 count=Counter(row['tier'] for row in combined)
 summary=json.loads((AUDIT/'Library Counts.json').read_text())
@@ -89,7 +89,7 @@ if '[[12 - Phase II Discoveries|Phase II Discoveries]]' not in txt:
     txt=txt.replace('[[12 - Hidden Gems|Hidden Gems]]', '[[12 - Hidden Gems|Hidden Gems]] · [[12 - Phase II Discoveries|Phase II Discoveries]]',1)
 p.write_text(txt)
 
-rank=['open-michigan-medical-curriculum','mit-20201-mechanisms-drug-actions','physio-mcq-physiotherapy','lucan-med-sba','mockdocs-arcom','medschoolatlas-georgetown-notes','nptel-iiser-human-physiology','nptel-iitm-biochemistry','nptel-kharagpur-immunology','pharmaceutical-calculations-hub','studystore-mcat-practice','medshake-french-pharmacy-internat','abeerlearns-step1','cmu-rule-biochem-03231','lyon1-pharmacy-exam-annals']
+rank=['open-michigan-medical-curriculum','mit-20201-mechanisms-drug-actions','ubc-pharmacology-student-association-problem-sets','mit-703-genetics-department-archive','physio-mcq-physiotherapy','lucan-med-sba','mockdocs-arcom','medschoolatlas-georgetown-notes','nptel-iiser-human-physiology','nptel-iitm-biochemistry','nptel-kharagpur-immunology','ghana-emergency-medicine-collaborative','pharmaceutical-calculations-hub','studystore-mcat-practice','medshake-french-pharmacy-internat']
 by_id={row['id']:row for row in rows}
 rank=[x for x in rank if x in by_id]
 out=['# Phase II Discoveries','','[[00 - Master Index|Master Index]]','','These entries were discovered after the original 86-resource investigation. They were added to the existing subject pages and the canonical registry. Rankings reflect observed depth and independent learning value, with access limits stated on each entry.','','## Fifteen strongest additions','']

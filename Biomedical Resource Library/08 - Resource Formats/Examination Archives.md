@@ -47,4 +47,11 @@ Includes institution-released past papers and official exam sample collections.
 
 - [[Pharmacology#^tsmu-pharmacy-pharmacology-test-bank|Tbilisi State Medical University Pharmacy Pharmacology Test Bank]] · Tier A · Level 4
 
+
+- [[Neuroscience#^ucsd-cogs17-neurobiology|UCSD COGS 17 Neurobiology of Cognition Archive]] · Tier A · Level 2–3
+
+- [[Genetics#^mit-703-genetics-department-archive|MIT Biology 7.03 Genetics Exam and Problem Archive]] · Tier S · Level 3–4
+
+- [[Pharmacology#^ubc-pharmacology-student-association-problem-sets|UBC Pharmacology Student Association Problem Sets]] · Tier S · Level 3–4
+
 [[00 - Master Index|Master Index]]

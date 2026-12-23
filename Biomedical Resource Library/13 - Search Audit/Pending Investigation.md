@@ -30,3 +30,9 @@ Observed 2026-12-22. This is a follow-up ledger. Its verified additions are now 
 | WiZmed UCT hub | Student-made Notion, Drive and Anki collections are advertised for UCT, but the publisher states that UCT student status is needed for access. [Hub](https://wizmed.co.za/students) |
 | UNSW Pharmacy Society collections | Society-linked Drive folders need representative, original-file inspection and provenance confirmation. [[Phase II Pharmacy Search]] |
 
+
+## Phase II second-batch follow-through
+
+- UBC Pharmacology Student Association documents are now verified as three publicly exportable, original problem-set volumes and counted once as an ecosystem. The UNSW pharmacy society folders still need file-level provenance and inspection.
+- Ghana–Michigan Emergency Medicine Collaborative original lectures opened and are counted as one dated course archive. The related University of Michigan Professional Skill Builder live app returned 404 and is uncounted.
+- The exam-focused third pass found only login or pay gates for RxReady and StudyRadar; neither is counted. Continue seeking original PEBC, NAPLEX and COMLEX full practice through societies and universities.

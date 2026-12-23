@@ -61,4 +61,14 @@
 
 - [[Pharmacology#^tsmu-pharmacy-pharmacology-test-bank|Tbilisi State Medical University Pharmacy Pharmacology Test Bank]] · Tier A · Level 4
 
+- [[Physiology#^kuwait-renal-physiology-tutorial|Kuwait University Renal Physiology Tutorial]] · Tier A · Level 3–5
+
+- [[Genetics#^lehigh-bios115-genetics|Lehigh BIOS 115 Genetics Course Archive]] · Tier A · Level 2–3
+
+- [[Neuroscience#^ucsd-cogs17-neurobiology|UCSD COGS 17 Neurobiology of Cognition Archive]] · Tier A · Level 2–3
+
+- [[Genetics#^mit-703-genetics-department-archive|MIT Biology 7.03 Genetics Exam and Problem Archive]] · Tier S · Level 3–4
+
+- [[Clinical Medicine#^ghana-emergency-medicine-collaborative|Ghana Emergency Medicine Collaborative Open Curriculum]] · Tier A · Level 5–7
+
 [[00 - Master Index|Master Index]]

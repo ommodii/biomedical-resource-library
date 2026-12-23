@@ -40,4 +40,10 @@
 
 - [[Pharmacology#^mit-20201-mechanisms-drug-actions|MIT 20.201 Mechanisms of Drug Actions]] · Tier S · Level 5
 
+- [[Genetics#^lehigh-bios115-genetics|Lehigh BIOS 115 Genetics Course Archive]] · Tier A · Level 2–3
+
+- [[Neuroscience#^ucsd-cogs17-neurobiology|UCSD COGS 17 Neurobiology of Cognition Archive]] · Tier A · Level 2–3
+
+- [[Genetics#^mit-703-genetics-department-archive|MIT Biology 7.03 Genetics Exam and Problem Archive]] · Tier S · Level 3–4
+
 [[00 - Master Index|Master Index]]

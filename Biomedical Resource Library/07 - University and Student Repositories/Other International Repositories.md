@@ -22,4 +22,8 @@
 
 - [[Pharmacology#^basrah-medical-pharmacology-problems|University of Basrah Problems in Medical Pharmacology]] · Tier B · Level 4
 
+- [[Physiology#^kuwait-renal-physiology-tutorial|Kuwait University Renal Physiology Tutorial]] · Tier A · Level 3–5
+
+- [[Clinical Medicine#^ghana-emergency-medicine-collaborative|Ghana Emergency Medicine Collaborative Open Curriculum]] · Tier A · Level 5–7
+
 [[00 - Master Index|Master Index]]
