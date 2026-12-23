@@ -22,7 +22,7 @@ The next five investigation actions are:
 2. Follow UNSW Pharmacy Society's original folder links and inspect representative files only if signed-out provenance and access are clear.
 3. Search PEBC and NAPLEX through university and student-society archives for independently released practice, while recording registration boundaries.
 4. Continue the international course and student ecosystem pass, prioritizing source-authored interactive collections and downloadable lecture series.
-5. Reaudit Tier S candidates and interactive counts, then rebuild and validate the GitHub Pages site after the next verified batch.
+5. Inspect ZNU Med Recall guest question content and provenance, then test Rxpid successor condition quizzes; reaudit interactive counts after any verified addition.
 
 [[12 - Phase II Discoveries|Phase II Discoveries]] ranks the 15 strongest additions and lists all 31. The [public site](https://ommodii.github.io/biomedical-resource-library/) can lag this local checkpoint until the next publish.
 

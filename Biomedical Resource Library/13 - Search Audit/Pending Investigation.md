@@ -36,3 +36,6 @@ Observed 2026-12-22. This is a follow-up ledger. Its verified additions are now 
 - UBC Pharmacology Student Association documents are now verified as three publicly exportable, original problem-set volumes and counted once as an ecosystem. The UNSW pharmacy society folders still need file-level provenance and inspection.
 - Ghana–Michigan Emergency Medicine Collaborative original lectures opened and are counted as one dated course archive. The related University of Michigan Professional Skill Builder live app returned 404 and is uncounted.
 - The exam-focused third pass found only login or pay gates for RxReady and StudyRadar; neither is counted. Continue seeking original PEBC, NAPLEX and COMLEX full practice through societies and universities.
+
+- ZNU Med Recall GitHub Pages bank is a new indirect lead: its public repository describes guest practice across cardiopulmonary, GI, CNS and endocrine modules, but it also advertises “last year” exam variants. Inspect question provenance and live scoring before any inclusion; do not count confidential or unauthorized past papers. [Repository](https://github.com/znu-med/Dept-Q-Bank)
+- Rxpid Resources successor advertises student-made condition guides and quizzes; inspect actual condition pages and question functionality before inclusion. [Student site](https://sites.google.com/view/rxpidresources/home)
