@@ -24,4 +24,6 @@
 
 - [[PharmD Resources#^recnotes-pharmd-question-banks|RecNotes PharmD Subject Question Banks]] · Tier B · Level 4
 
+- [[Microbiology#^calicut-bsc-medical-microbiology-exams|University of Calicut BSc Medical Microbiology Exam Scans]] · Tier B · Level 3–4
+
 [[00 - Master Index|Master Index]]

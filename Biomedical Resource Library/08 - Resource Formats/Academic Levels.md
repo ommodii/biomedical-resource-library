@@ -4,6 +4,12 @@ Use the levels shown on each entry to choose a starting point. Resources spannin
 
 ## Level 2
 
+- [[Organic Chemistry#^udel-sametz-organic-chem321-exams|Delaware CHE 321 Organic Chemistry Exam Archive]] · Tier A · Level 2–4
+- [[Physics#^ccbc-baum-algebra-physics-exams|CCBC Baum Algebra-Based Physics Practice Examinations]] · Tier S · Level 2–3
+- [[Physics#^syracuse-phy211-practice-exams|Syracuse PHY 211 Introductory Physics I Practice Exams]] · Tier A · Level 2–3
+
+- [[Biomedical Chemistry#^tamu-keeney-chem101102-exams|Texas A&M CHEM 101/102 Keeney-Kennicutt Exam Archive]] · Tier S · Level 2–3
+
 - [[Organic Chemistry#^wvu-chem233234-organic-exams|WVU CHEM 233/234 Organic Chemistry Past Examinations]] · Tier S · Level 2–3
 - [[Organic Chemistry#^brooklyn-horowitz-organic-exams|Brooklyn College Horowitz Organic Chemistry Exam and Problem Archive]] · Tier A · Level 2–3
 - [[Organic Chemistry#^towson-sweeting-organic-old-exams|Towson Sweeting Organic Chemistry Old Examinations]] · Tier A · Level 2–3
@@ -22,6 +28,14 @@ Use the levels shown on each entry to choose a starting point. Resources spannin
 - [[Anatomy and Histology#^siu-histology-saq|SIU Histology Self-Assessment Questions]] · Tier A · Level 2–5
 
 ## Level 3
+
+- [[Organic Chemistry#^udel-sametz-organic-chem321-exams|Delaware CHE 321 Organic Chemistry Exam Archive]] · Tier A · Level 2–4
+- [[Microbiology#^calicut-bsc-medical-microbiology-exams|University of Calicut BSc Medical Microbiology Exam Scans]] · Tier B · Level 3–4
+- [[Physics#^ccbc-baum-algebra-physics-exams|CCBC Baum Algebra-Based Physics Practice Examinations]] · Tier S · Level 2–3
+- [[Physics#^syracuse-phy211-practice-exams|Syracuse PHY 211 Introductory Physics I Practice Exams]] · Tier A · Level 2–3
+
+- [[USMLE Step 1#^choicehub-preclinical-foundations|ChoiceHub Medical-School Foundations Practice]] · Tier A · Level 3–6
+- [[Biomedical Chemistry#^tamu-keeney-chem101102-exams|Texas A&M CHEM 101/102 Keeney-Kennicutt Exam Archive]] · Tier S · Level 2–3
 
 - [[Biochemistry#^uwec-chem352-biochemistry-exams|UW–Eau Claire CHEM 352 Biochemistry Exam and Quiz Archive]] · Tier S · Level 3–4
 - [[Organic Chemistry#^wvu-chem233234-organic-exams|WVU CHEM 233/234 Organic Chemistry Past Examinations]] · Tier S · Level 2–3
@@ -82,6 +96,11 @@ Use the levels shown on each entry to choose a starting point. Resources spannin
 - [[Pharmacokinetics#^lonsdale-pk-r|Pharmacokinetic Parameter Estimations Using R]] · Tier B · Level 3–5
 
 ## Level 4
+
+- [[Organic Chemistry#^udel-sametz-organic-chem321-exams|Delaware CHE 321 Organic Chemistry Exam Archive]] · Tier A · Level 2–4
+- [[Microbiology#^calicut-bsc-medical-microbiology-exams|University of Calicut BSc Medical Microbiology Exam Scans]] · Tier B · Level 3–4
+
+- [[USMLE Step 1#^choicehub-preclinical-foundations|ChoiceHub Medical-School Foundations Practice]] · Tier A · Level 3–6
 
 - [[Biochemistry#^uwec-chem352-biochemistry-exams|UW–Eau Claire CHEM 352 Biochemistry Exam and Quiz Archive]] · Tier S · Level 3–4
 
@@ -147,6 +166,8 @@ Use the levels shown on each entry to choose a starting point. Resources spannin
 - [[Developmental Biology#^saturn-embryology|Saturn Medic Embryology Public Practice]] · Tier B · Level 4–5
 
 ## Level 5
+
+- [[USMLE Step 1#^choicehub-preclinical-foundations|ChoiceHub Medical-School Foundations Practice]] · Tier A · Level 3–6
 
 - [[MCAT#^openmcat-github-question-banks|OpenMCAT GitHub Question Banks]] · Tier A · Level 5
 
@@ -235,6 +256,8 @@ Use the levels shown on each entry to choose a starting point. Resources spannin
 - [[Developmental Biology#^saturn-embryology|Saturn Medic Embryology Public Practice]] · Tier B · Level 4–5
 
 ## Level 6
+
+- [[USMLE Step 1#^choicehub-preclinical-foundations|ChoiceHub Medical-School Foundations Practice]] · Tier A · Level 3–6
 
 - [[COMLEX#^medlearnity-qlearn-comlex-free|QLearn COMLEX and OMM Free Vignettes]] · Tier A · Level 6–7
 

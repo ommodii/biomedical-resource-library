@@ -44,3 +44,5 @@ The latest verified additions improve renal physiology (Kuwait), genetics with s
 ## Intensive examination-practice phase (2026-12-23)
 
 New verified practice: 2 MCAT banks (1,202 item slots, 30 OpenMCAT passages), 3 Step 1/COMLEX collections (90 exact QLearn items plus a larger Makar archive with first page of 98 labels), and 6 undergraduate university assessment ecosystems (UW PBIO 375–376, UW–Eau Claire biochemistry, WVU organic I–II, Brooklyn organic, Towson organic, UT Austin general chemistry). Organic chemistry and physiology improved most. MCAT P/S, public full-length exam simulators, immunology/microbiology practice, PEBC and NAPLEX remain thin. The question-bank expansion targets remain open.
+
+The fourth focused pass adds Texas A&M 101/102 general chemistry (32 indexed forms with keys), CCBC algebra-based physics (11 exam/solution pairs), Syracuse PHY 211 mechanics (five exams with solutions), Delaware Organic I (seven old exams plus practice packets) and a small University of Calicut medical microbiology past-paper archive. MCAT C/P prerequisite coverage improves; public MCAT passage and full-length coverage remains notably thinner.

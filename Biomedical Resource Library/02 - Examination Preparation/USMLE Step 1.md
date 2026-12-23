@@ -4,6 +4,23 @@
 
 ## Verified resources
 
+### ChoiceHub Medical-School Foundations Practice
+
+- **Tier A · Level 3–6** · Student-written preclinical MCQ collection
+- **Creator** · ChoiceHub student question contributors · Australia
+- **Subjects** · Physiology, Anatomy, Histology, Basic sciences, Mechanisms of disease
+- **Contents** · The medical-school track labels 67 Foundations questions and 26 Mechanisms-of-Disease questions, 93 relevant items total. Public individual question pages expose full five-option stems, with 5/10/20-question practice-set controls and a timer. The larger 824-question clinical-rotation and 486-question pre-internship sets are outside this entry.
+- **Answers** · The site advertises an explanation after each question, but the answer-reveal control could not be tested in the research browser. Do not rely on its advertised explanation quality without a live UI check.
+- **Alignment** · Australian medical-school foundations and disease mechanisms, transferable to preclinical exams; not explicitly USMLE-specific.
+- **Access** · Public question pages and practice interface without sign-in; sign-in is offered to preserve progress.
+- **Limitations** · Only 93 relevant preclinical items are counted. Sampled questions vary from basic histology recall to applied physiology and clinical vignette. In-app scoring and explanations were not independently verified.
+- **Verified** · 2026-12-23. Opened Foundations and Mechanisms practice pages showing 67 and 26 item counts; read complete five-choice stems and separate public Year 1 question pages with student contributor labels.
+- **Links** · [Main resource](<https://www.choicehub.co/practice?stage=foundations&track=medschool>) · [Mechanisms of disease practice](<https://www.choicehub.co/practice?stage=mechanisms&track=medschool>) · [Public Year 1 question list](<https://www.choicehub.co/questions/c/11>) · [Sample histology question](<https://www.choicehub.co/questions/124>)
+- #usmle-step-1 #static #interactive
+
+^choicehub-preclinical-foundations
+
+
 ### QLearn Step 1 Free Vignettes
 
 - **Tier A · Level 6** · Browser-based mechanism vignette collection

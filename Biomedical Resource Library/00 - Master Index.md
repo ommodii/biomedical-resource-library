@@ -1,6 +1,6 @@
 # Biomedical Resource Library
 
-**132 verified resources** · 14 Tier S · 100 Tier A · 18 Tier B
+**138 verified resources** · 16 Tier S · 103 Tier A · 19 Tier B
 [[01 - Start Here|Start Here]] · [[12 - Hidden Gems|Hidden Gems]] · [[12 - Phase II Discoveries|Phase II Discoveries]] · [[14 - Examination Practice Index|Examination Practice Index]] · [[15 - Top 25 Examination Practice Resources|Top 25 Practice]] · [[16 - Undergraduate to MCAT to Step 1 — Practice Progression|Practice Progression]] · [[Checkpoint|Search status and audit]]
 
 ## Strong starting points
@@ -23,7 +23,7 @@
 | Biomedical sciences | [[Biology]], [[Cell and Molecular Biology]], [[Genetics]], [[Biochemistry]], [[Metabolism and Enzymology]], [[Immunology]], [[Microbiology]], [[Physiology]], [[Anatomy and Histology]], [[Neuroscience]], [[Developmental Biology]] |
 | Pharmaceutical sciences | [[PharmD Resources]], [[Pharmacology]], [[Pharmacokinetics]], [[Pharmacodynamics]], [[Medicinal Chemistry]], [[Pharmaceutical Calculations]], [[Pharmaceutics and Therapeutics]], [[Pharmacogenomics]] |
 | Medical sciences | [[Preclinical Medicine]], [[Pathology and Pathophysiology]], [[Organ Systems]], [[Clinical Medicine]] |
-| Supporting sciences | [[Organic Chemistry]], [[Biomedical Chemistry]], [[Biostatistics and Epidemiology]], [[Research Methods]] |
+| Supporting sciences | [[Organic Chemistry]], [[Biomedical Chemistry]], [[Physics]], [[Biostatistics and Epidemiology]], [[Research Methods]] |
 
 ## Formats and repositories
 

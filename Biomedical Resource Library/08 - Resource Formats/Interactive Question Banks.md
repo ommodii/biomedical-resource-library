@@ -47,6 +47,8 @@ Includes selectable, reveal-answer and generated problem collections. The final 
 
 - [[COMLEX#^medlearnity-qlearn-comlex-free|QLearn COMLEX and OMM Free Vignettes]] · Tier A · Level 6–7
 
+- [[USMLE Step 1#^choicehub-preclinical-foundations|ChoiceHub Medical-School Foundations Practice]] · Tier A · Level 3–6
+
 ## Interactive lessons with checkpoints
 
 - [[Anatomy and Histology#^ou-histology-course|Histology, Microscopy, Anatomy and Disease]] · Tier A · Level 2–4

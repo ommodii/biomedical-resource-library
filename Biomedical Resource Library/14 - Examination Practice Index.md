@@ -17,6 +17,8 @@ These are crosslinks to verified canonical entries. Categories overlap; they do 
 - [[MCAT#^tebscribe-mcat-practice|TebScribe MCAT Practice Simulator]] · Tier A
 - [[MCAT#^openmcat-github-question-banks|OpenMCAT GitHub Question Banks]] · Tier A
 - [[Organic Chemistry#^wvu-chem233234-organic-exams|WVU CHEM 233/234 Organic Chemistry Past Examinations]] · Tier S
+- [[Organic Chemistry#^udel-sametz-organic-chem321-exams|Delaware CHE 321 Organic Chemistry Exam Archive]] · Tier A
+- [[Physics#^ccbc-baum-algebra-physics-exams|CCBC Baum Algebra-Based Physics Practice Examinations]] · Tier S
 - [[Biomedical Chemistry#^utaustin-laude-ch302-practice|UT Austin Laude CH302 Practice Exams and Quizzes]] · Tier A
 - [[Organic Chemistry#^calgary-chem351353-past-papers|Calgary CHEM 351/353 Examination Papers and Solutions]] · Tier A
 
@@ -35,6 +37,7 @@ These are crosslinks to verified canonical entries. Categories overlap; they do 
 ## USMLE Step 1
 
 - [[USMLE Step 1#^medlearnity-qlearn-step1-free|QLearn Step 1 Free Vignettes]] · Tier A
+- [[USMLE Step 1#^choicehub-preclinical-foundations|ChoiceHub Medical-School Foundations Practice]] · Tier A
 - [[USMLE Step 1#^medical-usmle-makar-step1|Dr Ray Makar Step 1 Practice Archive]] · Tier A
 - [[USMLE Step 1#^abeerlearns-step1|abeerlearns USMLE Step 1 question bank]] · Tier A
 - [[USMLE Step 1#^cohort-step1|Cohort Open USMLE Step 1 Bank]] · Tier A
@@ -62,6 +65,7 @@ These are crosslinks to verified canonical entries. Categories overlap; they do 
 
 ## Undergraduate Chemistry
 
+- [[Biomedical Chemistry#^tamu-keeney-chem101102-exams|Texas A&M CHEM 101/102 Keeney-Kennicutt Exam Archive]] · Tier S
 - [[Biomedical Chemistry#^utaustin-laude-ch302-practice|UT Austin Laude CH302 Practice Exams and Quizzes]] · Tier A
 - [[Biochemistry#^kahn-umd-exams|Jason Kahn’s Maryland Chemistry and Biochemistry Exam Archive]] · Tier A
 
@@ -69,6 +73,7 @@ These are crosslinks to verified canonical entries. Categories overlap; they do 
 
 - [[Organic Chemistry#^wvu-chem233234-organic-exams|WVU CHEM 233/234 Organic Chemistry Past Examinations]] · Tier S
 - [[Organic Chemistry#^brooklyn-horowitz-organic-exams|Brooklyn College Horowitz Organic Chemistry Exam and Problem Archive]] · Tier A
+- [[Organic Chemistry#^udel-sametz-organic-chem321-exams|Delaware CHE 321 Organic Chemistry Exam Archive]] · Tier A
 - [[Organic Chemistry#^towson-sweeting-organic-old-exams|Towson Sweeting Organic Chemistry Old Examinations]] · Tier A
 - [[Organic Chemistry#^calgary-chem351353-past-papers|Calgary CHEM 351/353 Examination Papers and Solutions]] · Tier A
 
@@ -86,11 +91,14 @@ These are crosslinks to verified canonical entries. Categories overlap; they do 
 ## Undergraduate Immunology and Microbiology
 
 - [[Immunology#^davidson-immunology-exams|Davidson College Immunology Past Examinations]] · Tier A
+- [[Microbiology#^calicut-bsc-medical-microbiology-exams|University of Calicut BSc Medical Microbiology Exam Scans]] · Tier B
 - [[Immunology#^immunopaedia-core-immunology|Immunopaedia Core Immunology and Case Studies]] · Tier S
 - [[Microbiology#^emory-clinical-micro-cases|Emory EPeP Clinical Bacteriology Cases]] · Tier A
 
 ## Undergraduate Physics and Statistics
 
+- [[Physics#^ccbc-baum-algebra-physics-exams|CCBC Baum Algebra-Based Physics Practice Examinations]] · Tier S
+- [[Physics#^syracuse-phy211-practice-exams|Syracuse PHY 211 Introductory Physics I Practice Exams]] · Tier A
 - [[Biostatistics and Epidemiology#^york-bland-applied-biostats|Martin Bland’s Applied Biostatistics]] · Tier A
 
 ## Pharmacy Examination Practice
@@ -107,6 +115,7 @@ These are crosslinks to verified canonical entries. Categories overlap; they do 
 - [[MCAT#^openmcat-github-question-banks|OpenMCAT GitHub Question Banks]] · Tier A
 - [[USMLE Step 1#^medlearnity-qlearn-step1-free|QLearn Step 1 Free Vignettes]] · Tier A
 - [[COMLEX#^medlearnity-qlearn-comlex-free|QLearn COMLEX and OMM Free Vignettes]] · Tier A
+- [[USMLE Step 1#^choicehub-preclinical-foundations|ChoiceHub Medical-School Foundations Practice]] · Tier A
 - [[Physiology#^physio-mcq-physiotherapy|Physio MCQ physiotherapy question bank]] · Tier A
 
 ## Experimental and Passage-Based Reasoning
@@ -120,6 +129,7 @@ These are crosslinks to verified canonical entries. Categories overlap; they do 
 
 - [[USMLE Step 1#^medlearnity-qlearn-step1-free|QLearn Step 1 Free Vignettes]] · Tier A
 - [[COMLEX#^medlearnity-qlearn-comlex-free|QLearn COMLEX and OMM Free Vignettes]] · Tier A
+- [[USMLE Step 1#^choicehub-preclinical-foundations|ChoiceHub Medical-School Foundations Practice]] · Tier A
 - [[Pathology and Pathophysiology#^webpath-utah|WebPath Internet Pathology Laboratory]] · Tier S
 - [[COMLEX#^mockdocs-arcom|MockDocs osteopathic student question bank]] · Tier A
 
@@ -128,5 +138,8 @@ These are crosslinks to verified canonical entries. Categories overlap; they do 
 - [[Physiology#^uw-pbio376-physiology-exams|University of Washington PBIO 375–376 Physiology Past Exams]] · Tier A
 - [[Organic Chemistry#^wvu-chem233234-organic-exams|WVU CHEM 233/234 Organic Chemistry Past Examinations]] · Tier S
 - [[Biochemistry#^uwec-chem352-biochemistry-exams|UW–Eau Claire CHEM 352 Biochemistry Exam and Quiz Archive]] · Tier S
+- [[Biomedical Chemistry#^tamu-keeney-chem101102-exams|Texas A&M CHEM 101/102 Keeney-Kennicutt Exam Archive]] · Tier S
 - [[Genetics#^mit-703-genetics-department-archive|MIT Biology 7.03 Genetics Exam and Problem Archive]] · Tier S
 - [[Organic Chemistry#^brooklyn-horowitz-organic-exams|Brooklyn College Horowitz Organic Chemistry Exam and Problem Archive]] · Tier A
+- [[Organic Chemistry#^udel-sametz-organic-chem321-exams|Delaware CHE 321 Organic Chemistry Exam Archive]] · Tier A
+- [[Microbiology#^calicut-bsc-medical-microbiology-exams|University of Calicut BSc Medical Microbiology Exam Scans]] · Tier B

@@ -19,3 +19,18 @@ Checked 2026-12-23. Five distinct original university assessment collections are
 - [Excelsior official practice exam](https://www.excelsior.edu/wp-content/uploads/2018/04/Exam_Content_Guide_Anatomy_and_Physiology_I.pdf): enrollment in credit-bearing exam required.
 
 Question styles in retained set: conceptual application and quantitative problem solving in biochemistry/general chemistry; mechanism and structural reasoning in organic chemistry. None is interactive.
+
+## Third pass: general chemistry and biomedical prerequisites
+
+- [Texas A&M Keeney-Kennicutt CHEM 101/102](https://www.chem.tamu.edu/class/fyp/wkk-chem.html): faculty homepage expressly releases old exams to anyone. Two course indexes each link 16 exam-form PDFs and paired keys (32 indexed forms total, with possible overlap between A–D variants). Opened CHEM 101 Exam 1A and Final A, plus CHEM 102 Exam 1A and Final A and sample keys. Each sample has 18–19 actual questions for Exam 1; no collection-wide unique-question total claimed. Retained one S ecosystem.
+- UCSD BIPN 100 Human Physiology syllabus says practice exams exist but also forbids posting exams online; no public authorized question archive identified, not counted.
+
+## Fourth pass: biology, physics and statistics
+
+- [CCBC Baum algebra-based physics](https://cwoer.ccbcmd.edu/science/physics/Baum/PHYS251F21/cpexam.htm): one original public OER page includes eleven exam/solution pairs over mechanics, electricity, magnetism, optics, waves and optional thermodynamics. Opened the full 2,000-line page and read actual quantitative and MCQ items. Publisher states some exams overlap; eleven is an exact form count, not a unique-question count. Retained S as broad MCAT C/P prerequisite practice.
+- [Syracuse PHY 211](https://jwlaiho.expressions.syr.edu/practice-exams/): five practice exams and paired solution PDFs. Exam 1 and solutions each opened as five-page original files. Retained A.
+- [University of Illinois PHYS 221](https://courses.physics.illinois.edu/phys221/sp2026/) lists three practice exams and multiple problem sets, but sampled exam PDFs reside in a `secure` path and did not open; not counted.
+- [University of Scranton BIOL 141/142](https://www.scranton.edu/faculty/carey/pages/exams.html) index lists exam PDFs, but sampled BIOL 141 and 142 links failed web and direct requests; not counted.
+- [George Mason BIOL 103](https://mason.gmu.edu/~alaemmer/bio103/main.html) has three fully published 2026 exams with answers (sample Exam I has 50 questions). Direct PDFs work, but sampled questions are mainly low-level factual recall; held out pending evidence that the complete set offers enough biomedical reasoning value for this curated library.
+- [Michigan State/UConn Microbiology 229 interactive archive](https://s10.lite.msu.edu/res/msu/botonl/b_online/library/micro229/terry/229sp00/exam_page.html) is indexed with three scored practice exams but timed out through both reader and direct fetch, so no live question or scoring verification; not counted.
+- MIT OCW biology and physics exam pages were identified but excluded by existing project-wide mainstream-resource exclusions.

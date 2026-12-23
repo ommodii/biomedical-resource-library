@@ -46,3 +46,6 @@ Observed 2026-12-22. This is a follow-up ledger. Its verified additions are now 
 - [FlashTrack MCAT](https://flashtrackmed.com/questions/mcat) and [IvyMed MCAT](https://ivymed.net/mcat-practice-questions) advertise large banks; only small public samples were inspected, and full signed-out access remains unverified.
 - [Just Another Exam](https://www.justanotherexam.com/mcat) advertises three free full-length MCAT simulations but no actual exam session was verified. [WozPrep](https://www.wozprep.org/mcat/practice) exposes sample passages; broader depth is unknown.
 - Purdue organic exam archive has a live index but the sampled exam file returned 404. Colby was 403 and one CMU Word file timed out. Do not count unavailable files as exam practice.
+
+- [Pagine MCAT](https://www.pagineapp.com/mcat) advertises eight 230-question full exams. A direct audit of its eight public data files found 1,840 slots but only 877 distinct stems, mostly elementary standalone science. Excluded for question quality and duplication.
+- AIIMS Kalyani NDLI MBBS archive lists papers but sampled PDF.js did not expose full paper text; KUHS host timed out. They remain uncounted.

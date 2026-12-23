@@ -83,4 +83,14 @@
 
 - [[Biomedical Chemistry#^utaustin-laude-ch302-practice|UT Austin Laude CH302 Practice Exams and Quizzes]] · Tier A · Level 2–3
 
+- [[Biomedical Chemistry#^tamu-keeney-chem101102-exams|Texas A&M CHEM 101/102 Keeney-Kennicutt Exam Archive]] · Tier S · Level 2–3
+
+- [[Organic Chemistry#^udel-sametz-organic-chem321-exams|Delaware CHE 321 Organic Chemistry Exam Archive]] · Tier A · Level 2–4
+
+- [[Microbiology#^calicut-bsc-medical-microbiology-exams|University of Calicut BSc Medical Microbiology Exam Scans]] · Tier B · Level 3–4
+
+- [[Physics#^ccbc-baum-algebra-physics-exams|CCBC Baum Algebra-Based Physics Practice Examinations]] · Tier S · Level 2–3
+
+- [[Physics#^syracuse-phy211-practice-exams|Syracuse PHY 211 Introductory Physics I Practice Exams]] · Tier A · Level 2–3
+
 [[00 - Master Index|Master Index]]

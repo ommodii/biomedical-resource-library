@@ -4,6 +4,23 @@
 
 ## Verified resources
 
+### Delaware CHE 321 Organic Chemistry Exam Archive
+
+- **Tier A · Level 2–4** · Original Organic Chemistry I examination and worked-practice collection
+- **Creator** · Sametz and Schneider, University of Delaware Department of Chemistry · United States
+- **Subjects** · Organic chemistry, Reaction mechanisms, Stereochemistry, Synthesis, MCAT C/P prerequisite
+- **Contents** · Seven older instructor-linked CHE 321 exams from 2007–08, answer keys to three 2009 exams in two sittings, and two original multi-page chapter problem packets with separate answers. Exam 1, 2, 3 and 4 from 2007 plus Exam 1, 2 and 3 from 2008 are linked.
+- **Answers** · Old exam PDFs include handwritten marked keys; sampled 2007 Exam 1 first and final pages visually. Separate answers are linked for practice packets.
+- **Alignment** · University of Delaware Organic Chemistry CHE 321, relevant to MCAT C/P prerequisite mechanism and structure practice.
+- **Access** · Public faculty course page and PDF files; no sign-in required.
+- **Limitations** · Historical material and some image-only PDFs; questions follow university exams rather than MCAT passage format. Exact unique question count not established.
+- **Verified** · 2026-12-23. Opened official 2009 CHE 321 course index; counted seven 2007–08 old exam links and sampled 2007 Exam 1 (4 pages), Exam 2 (6 pages), 4-page chapter practice packet; visually inspected first and marked-answer pages of Exam 1.
+- **Links** · [Main resource](<https://www1.udel.edu/chem/sametz/321Fall09/321-09.html>) · [2007 Exam 1 with key](<https://www1.udel.edu/chem/sametz/321Fall09/chem321_exam1%252B%2520key_2007.pdf>) · [2007 Exam 2 with key](<https://www1.udel.edu/chem/sametz/321Fall09/chem321_exam2%2520%252B%2520key_2007.pdf>) · [Practice packet](<https://www1.udel.edu/chem/sametz/321Fall09/samplee3probs.pdf>)
+- #organic-chemistry #exams #static
+
+^udel-sametz-organic-chem321-exams
+
+
 ### WVU CHEM 233/234 Organic Chemistry Past Examinations
 
 - **Tier S · Level 2–3** · Instructor-released organic chemistry examination archive

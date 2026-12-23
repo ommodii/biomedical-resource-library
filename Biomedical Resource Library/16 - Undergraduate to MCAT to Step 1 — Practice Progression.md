@@ -6,8 +6,10 @@ A sequence of practice difficulty, using canonical question collections. Move on
 
 ## 1. Undergraduate foundations
 
+- [[Biomedical Chemistry#^tamu-keeney-chem101102-exams|Texas A&M CHEM 101/102 Keeney-Kennicutt Exam Archive]]
 - [[Biomedical Chemistry#^utaustin-laude-ch302-practice|UT Austin Laude CH302 Practice Exams and Quizzes]]
 - [[Organic Chemistry#^wvu-chem233234-organic-exams|WVU CHEM 233/234 Organic Chemistry Past Examinations]]
+- [[Physics#^ccbc-baum-algebra-physics-exams|CCBC Baum Algebra-Based Physics Practice Examinations]]
 - [[Biochemistry#^uwec-chem352-biochemistry-exams|UW–Eau Claire CHEM 352 Biochemistry Exam and Quiz Archive]]
 - [[Genetics#^mit-703-genetics-department-archive|MIT Biology 7.03 Genetics Exam and Problem Archive]]
 - [[Physiology#^uw-pbio376-physiology-exams|University of Washington PBIO 375–376 Physiology Past Exams]]
@@ -25,6 +27,7 @@ A sequence of practice difficulty, using canonical question collections. Move on
 - [[USMLE Step 1#^cohort-step1|Cohort Open USMLE Step 1 Bank]]
 - [[USMLE Step 1#^abeerlearns-step1|abeerlearns USMLE Step 1 question bank]]
 - [[USMLE Step 1#^medlearnity-qlearn-step1-free|QLearn Step 1 Free Vignettes]]
+- [[USMLE Step 1#^choicehub-preclinical-foundations|ChoiceHub Medical-School Foundations Practice]]
 - [[USMLE Step 1#^medical-usmle-makar-step1|Dr Ray Makar Step 1 Practice Archive]]
 - [[COMLEX#^medlearnity-qlearn-comlex-free|QLearn COMLEX and OMM Free Vignettes]]
 
