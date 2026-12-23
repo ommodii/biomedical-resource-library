@@ -4,6 +4,11 @@ Use the levels shown on each entry to choose a starting point. Resources spannin
 
 ## Level 2
 
+- [[Organic Chemistry#^wvu-chem233234-organic-exams|WVU CHEM 233/234 Organic Chemistry Past Examinations]] · Tier S · Level 2–3
+- [[Organic Chemistry#^brooklyn-horowitz-organic-exams|Brooklyn College Horowitz Organic Chemistry Exam and Problem Archive]] · Tier A · Level 2–3
+- [[Organic Chemistry#^towson-sweeting-organic-old-exams|Towson Sweeting Organic Chemistry Old Examinations]] · Tier A · Level 2–3
+- [[Biomedical Chemistry#^utaustin-laude-ch302-practice|UT Austin Laude CH302 Practice Exams and Quizzes]] · Tier A · Level 2–3
+
 - [[Genetics#^lehigh-bios115-genetics|Lehigh BIOS 115 Genetics Course Archive]] · Tier A · Level 2–3
 - [[Neuroscience#^ucsd-cogs17-neurobiology|UCSD COGS 17 Neurobiology of Cognition Archive]] · Tier A · Level 2–3
 
@@ -17,6 +22,14 @@ Use the levels shown on each entry to choose a starting point. Resources spannin
 - [[Anatomy and Histology#^siu-histology-saq|SIU Histology Self-Assessment Questions]] · Tier A · Level 2–5
 
 ## Level 3
+
+- [[Biochemistry#^uwec-chem352-biochemistry-exams|UW–Eau Claire CHEM 352 Biochemistry Exam and Quiz Archive]] · Tier S · Level 3–4
+- [[Organic Chemistry#^wvu-chem233234-organic-exams|WVU CHEM 233/234 Organic Chemistry Past Examinations]] · Tier S · Level 2–3
+- [[Organic Chemistry#^brooklyn-horowitz-organic-exams|Brooklyn College Horowitz Organic Chemistry Exam and Problem Archive]] · Tier A · Level 2–3
+- [[Organic Chemistry#^towson-sweeting-organic-old-exams|Towson Sweeting Organic Chemistry Old Examinations]] · Tier A · Level 2–3
+- [[Biomedical Chemistry#^utaustin-laude-ch302-practice|UT Austin Laude CH302 Practice Exams and Quizzes]] · Tier A · Level 2–3
+
+- [[Physiology#^uw-pbio376-physiology-exams|University of Washington PBIO 375–376 Physiology Past Exams]] · Tier A · Level 3–5
 
 - [[Physiology#^kuwait-renal-physiology-tutorial|Kuwait University Renal Physiology Tutorial]] · Tier A · Level 3–5
 - [[Genetics#^lehigh-bios115-genetics|Lehigh BIOS 115 Genetics Course Archive]] · Tier A · Level 2–3
@@ -69,6 +82,10 @@ Use the levels shown on each entry to choose a starting point. Resources spannin
 - [[Pharmacokinetics#^lonsdale-pk-r|Pharmacokinetic Parameter Estimations Using R]] · Tier B · Level 3–5
 
 ## Level 4
+
+- [[Biochemistry#^uwec-chem352-biochemistry-exams|UW–Eau Claire CHEM 352 Biochemistry Exam and Quiz Archive]] · Tier S · Level 3–4
+
+- [[Physiology#^uw-pbio376-physiology-exams|University of Washington PBIO 375–376 Physiology Past Exams]] · Tier A · Level 3–5
 
 - [[Physiology#^kuwait-renal-physiology-tutorial|Kuwait University Renal Physiology Tutorial]] · Tier A · Level 3–5
 - [[Genetics#^mit-703-genetics-department-archive|MIT Biology 7.03 Genetics Exam and Problem Archive]] · Tier S · Level 3–4
@@ -130,6 +147,11 @@ Use the levels shown on each entry to choose a starting point. Resources spannin
 - [[Developmental Biology#^saturn-embryology|Saturn Medic Embryology Public Practice]] · Tier B · Level 4–5
 
 ## Level 5
+
+- [[MCAT#^openmcat-github-question-banks|OpenMCAT GitHub Question Banks]] · Tier A · Level 5
+
+- [[MCAT#^tebscribe-mcat-practice|TebScribe MCAT Practice Simulator]] · Tier A · Level 5
+- [[Physiology#^uw-pbio376-physiology-exams|University of Washington PBIO 375–376 Physiology Past Exams]] · Tier A · Level 3–5
 
 - [[Physiology#^kuwait-renal-physiology-tutorial|Kuwait University Renal Physiology Tutorial]] · Tier A · Level 3–5
 - [[Clinical Medicine#^ghana-emergency-medicine-collaborative|Ghana Emergency Medicine Collaborative Open Curriculum]] · Tier A · Level 5–7
@@ -214,6 +236,11 @@ Use the levels shown on each entry to choose a starting point. Resources spannin
 
 ## Level 6
 
+- [[COMLEX#^medlearnity-qlearn-comlex-free|QLearn COMLEX and OMM Free Vignettes]] · Tier A · Level 6–7
+
+- [[USMLE Step 1#^medlearnity-qlearn-step1-free|QLearn Step 1 Free Vignettes]] · Tier A · Level 6
+- [[USMLE Step 1#^medical-usmle-makar-step1|Dr Ray Makar Step 1 Practice Archive]] · Tier A · Level 6
+
 - [[Clinical Medicine#^ghana-emergency-medicine-collaborative|Ghana Emergency Medicine Collaborative Open Curriculum]] · Tier A · Level 5–7
 
 - [[Other Examination Resources#^lucan-med-sba|Lucan medical SBA bank]] · Tier A · Level 5–6
@@ -274,6 +301,8 @@ Use the levels shown on each entry to choose a starting point. Resources spannin
 - [[PLAB and UKMLA#^ukmedpractice-public-plab|UKMedPractice public PLAB 1 topics]] · Tier B · Level 6
 
 ## Level 7
+
+- [[COMLEX#^medlearnity-qlearn-comlex-free|QLearn COMLEX and OMM Free Vignettes]] · Tier A · Level 6–7
 
 - [[Clinical Medicine#^ghana-emergency-medicine-collaborative|Ghana Emergency Medicine Collaborative Open Curriculum]] · Tier A · Level 5–7
 

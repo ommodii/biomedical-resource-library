@@ -40,3 +40,7 @@
 ## Phase II second batch (2026-12-23)
 
 The latest verified additions improve renal physiology (Kuwait), genetics with substantial solved practice (MIT 7.03 and Lehigh), neuroscience (UCSD), pharmacology student practice (UBC), and emergency/organ-system teaching (Ghana–Michigan). These are distinct ecosystems and course archives. PEBC, NAPLEX, COMLEX Levels 2/3, dedicated immunometabolism, medicinal chemistry practice and public interactive pharmacy questions remain thinner. Phase II currently adds 31 resources, including four Tier S; the 50–100 resource, five S and 20 interactive targets remain open.
+
+## Intensive examination-practice phase (2026-12-23)
+
+New verified practice: 2 MCAT banks (1,202 item slots, 30 OpenMCAT passages), 3 Step 1/COMLEX collections (90 exact QLearn items plus a larger Makar archive with first page of 98 labels), and 6 undergraduate university assessment ecosystems (UW PBIO 375–376, UW–Eau Claire biochemistry, WVU organic I–II, Brooklyn organic, Towson organic, UT Austin general chemistry). Organic chemistry and physiology improved most. MCAT P/S, public full-length exam simulators, immunology/microbiology practice, PEBC and NAPLEX remain thin. The question-bank expansion targets remain open.

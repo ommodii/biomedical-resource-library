@@ -4,6 +4,23 @@
 
 ## Verified resources
 
+### University of Washington PBIO 375–376 Physiology Past Exams
+
+- **Tier A · Level 3–5** · Original university human physiology exam archive
+- **Creator** · University of Washington Department of Physiology and Biophysics · United States
+- **Subjects** · Cardiovascular physiology, Respiratory physiology, Digestive physiology, Metabolism, Endocrinology
+- **Contents** · Exactly 18 publicly released PBIO 375 and 376 exams: two midterms and one final in each of three years for each course (375: 2021–23; 376: 2022–24), paired with 18 marked keys. Sampled 375 and 376 first exams and finals range 7–12 pages; questions include figure interpretation, physiological mechanisms and system integration. Total unique question count not yet audited.
+- **Answers** · Separate marked key is linked for each of the 18 papers; sampled first-exam and final keys from both courses opened. Keys chiefly indicate correct choices or responses, with limited worked explanation.
+- **Alignment** · UW PBIO 375–376 undergraduate physiology sequence: membrane transport, neuro, muscle, kidney, cardiovascular, respiratory, digestive, metabolism and endocrine. Transferable to MCAT B/B and preclinical physiology but not presented as MCAT exams.
+- **Access** · Public university course page and PDF exam/key files; no account.
+- **Limitations** · Course curriculum and historical years differ; some figures require visual reading. Total question count and across-year duplication have not been quantified.
+- **Verified** · 2026-12-23. Opened both official archives, 2023 PBIO 375 first exam/final and matching keys, 2024 PBIO 376 first exam/final and matching keys; checked course indexes and curriculum.
+- **Links** · [Main resource](<https://courses.washington.edu/pbio376/info/old-exams-page-376.html>) · [2024 PBIO 376 first exam](<https://courses.washington.edu/pbio376/documents/exams/2024/pbio376-exam1-2024.pdf>) · [2024 first exam key](<https://courses.washington.edu/pbio376/documents/exams/2024/pbio376-exam1-2024-key.pdf>) · [2024 final](<https://courses.washington.edu/pbio376/documents/exams/2024/pbio376-final-2024.pdf>) · [2024 final key](<https://courses.washington.edu/pbio376/documents/exams/2024/pbio376-final-2024-key.pdf>) · [PBIO 375 archive](<https://courses.washington.edu/pbio375/info/old-exams-page.html>)
+- #physiology #exams #static
+
+^uw-pbio376-physiology-exams
+
+
 ### Kuwait University Renal Physiology Tutorial
 
 - **Tier A · Level 3–5** · Medical school renal physiology course outline collection

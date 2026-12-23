@@ -37,6 +37,16 @@ Includes selectable, reveal-answer and generated problem collections. The final 
 - [[Pharmaceutical Calculations#^pharmaceutical-calculations-hub|Pharmaceutical Calculations Hub]] · Tier A · Level 4
 - [[Other Examination Resources#^medshake-french-pharmacy-internat|MedShake French Pharmacy Internat Annales]] · Tier A · Level 5
 
+- [[MCAT#^tebscribe-mcat-practice|TebScribe MCAT Practice Simulator]] · Tier A · Level 5
+
+- [[USMLE Step 1#^medlearnity-qlearn-step1-free|QLearn Step 1 Free Vignettes]] · Tier A · Level 6
+
+- [[USMLE Step 1#^medical-usmle-makar-step1|Dr Ray Makar Step 1 Practice Archive]] · Tier A · Level 6
+
+- [[MCAT#^openmcat-github-question-banks|OpenMCAT GitHub Question Banks]] · Tier A · Level 5
+
+- [[COMLEX#^medlearnity-qlearn-comlex-free|QLearn COMLEX and OMM Free Vignettes]] · Tier A · Level 6–7
+
 ## Interactive lessons with checkpoints
 
 - [[Anatomy and Histology#^ou-histology-course|Histology, Microscopy, Anatomy and Disease]] · Tier A · Level 2–4

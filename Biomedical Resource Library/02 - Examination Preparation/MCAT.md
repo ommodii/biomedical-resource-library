@@ -6,6 +6,40 @@ Use verified sources for review and experimental practice. Kentucky M-CATS has p
 
 ## Verified resources
 
+### OpenMCAT GitHub Question Banks
+
+- **Tier A · Level 5** · Open-source MCAT practice app with bundled original banks
+- **Creator** · Zushah, independent open-source developer · Other
+- **Subjects** · MCAT B/B, MCAT C/P, MCAT P/S, Experimental reasoning
+- **Contents** · Three public source banks contain exactly 300 questions and 30 passages: 100 questions and 10 passages each for B/B, C/P and P/S. The browser app supports practice sessions, highlighting, flags, answer review and local analytics.
+- **Answers** · Each directly sampled original question has a keyed choice and explanation; B/B includes peptide-charge and C/P includes work-on-ramp application questions.
+- **Alignment** · MCAT content categories; independent practice.
+- **Access** · Public GitHub Pages app and openly retrievable JSON source; no account required per publisher.
+- **Limitations** · No CARS bank. Question generation involves AI, and representative quality was sampled, not expert-audited. Live app returned HTML 200 but its scoring flow was not exercised in this pass.
+- **Verified** · 2026-12-23. Opened official GitHub README and source tree; fetched all three JSON banks from the owner repository and counted 100 questions and ten passages in each, inspecting representative B/B and C/P stems, choices and explanations; GitHub Pages returned HTTP 200.
+- **Links** · [Main resource](<https://zushah.github.io/OpenMCAT/>) · [Original source repository](<https://github.com/Zushah/OpenMCAT>) · [B/B bank](<https://github.com/Zushah/OpenMCAT/blob/main/src/data/bank/bb.json>) · [C/P bank](<https://github.com/Zushah/OpenMCAT/blob/main/src/data/bank/cp.json>)
+- #mcat #interactive #static
+
+^openmcat-github-question-banks
+
+
+### TebScribe MCAT Practice Simulator
+
+- **Tier A · Level 5** · Original browser-based MCAT passage bank and exam simulator
+- **Creator** · TebScribe independent educational project · United States
+- **Subjects** · MCAT B/B, MCAT C/P, MCAT CARS, MCAT P/S, Experimental interpretation
+- **Contents** · Exactly 902 original questions in 38 publicly retrievable data files: 236 B/B, 234 C/P, 198 CARS and 234 P/S. Includes passage sets, four-section timed simulation, section and custom modes, CARS trainer, explanations and local progress tracking.
+- **Answers** · Each sampled question has a keyed answer and explanation fields; opening B/B and C/P files contain 26 questions and four passages each.
+- **Alignment** · MCAT four-section format and content outline, independent practice rather than official score prediction.
+- **Access** · Public and no login; site says progress is saved locally and works offline after first visit. Data files and representative questions were retrieved signed out.
+- **Limitations** · Questions were drafted with AI assistance and second-reviewed, but the publisher says they have not been reviewed by a content expert. Treat as supplemental practice and verify questionable explanations. No validated scaled score.
+- **Verified** · 2026-12-23. Opened practice site and public data manifest; verified 38 files sum to 902 questions by section; directly opened B/B, C/P and CARS JSON files and inspected full passage text, original stems, distractors, answer keys and explanations. Browser scoring flow described by publisher but not independently exercised.
+- **Links** · [Main resource](<https://tebscribe.com/mcat/>) · [Question data manifest](<https://tebscribe.com/mcat/data/manifest.json>) · [B/B sample file](<https://tebscribe.com/mcat/data/mcat-bb-1.json>) · [C/P sample file](<https://tebscribe.com/mcat/data/mcat-cp-1.json>)
+- #mcat #interactive #exams
+
+^tebscribe-mcat-practice
+
+
 ### Premier MCAT Prep free question bank
 
 - **Tier A · Level 4** · Free registration MCAT passage and discrete question bank

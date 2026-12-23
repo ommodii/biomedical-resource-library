@@ -1,30 +1,30 @@
 # Checkpoint
 
-**Status:** Phase II discovery active  
-**Updated:** 2026-12-23  
-**Phase:** The original investigation and its gate audit remain preserved below. Phase II adds distinct, verified resources to the same library.
+**Status:** Phase II intensive examination discovery active
+**Updated:** 2026-12-23
 
-## Phase II checkpoint
+## Anti-premature-completion audit for the current phase
 
-**Current verified unique count:** 121, comprising **12 Tier S, 91 Tier A and 18 Tier B**. Tier S/A combined: **103**. The baseline was 86; the pending-lead follow-up added four, and Phase II has added 31. The four new Tier S entries are [[Preclinical Medicine#^open-michigan-medical-curriculum|Open Michigan M1/M2]], [[Pharmacology#^mit-20201-mechanisms-drug-actions|MIT 20.201]], [[Pharmacology#^ubc-pharmacology-student-association-problem-sets|UBC Pharmacology Student Association]] and [[Genetics#^mit-703-genetics-department-archive|MIT 7.03]]. This is an active checkpoint. The Phase II investigation targets of 50–100 additional substantial resources, five additional exceptional Tier S candidates and 20 additional interactive question collections are **not yet met**, and none has been lowered to fill a quota.
+**Current verified unique resources:** 132: **14 Tier S, 100 Tier A, 18 Tier B**; **114 Tier S/A**. The original 86 and four pending-lead follow-ups are preserved. Extended Phase II has added 42; this examination-focused phase has added **11** (2 Tier S, 9 Tier A). The new intensive-phase targets of 60–100 practice resources, 25 interactive collections, 15 MCAT-relevant, 15 Step 1/COMLEX-relevant, 20 undergraduate archives and five new Tier S candidates remain **open**. No target has been treated as an inclusion quota. The earlier broad Phase II target of 50–100 additions also remains open at 42; its five-S target is met at six.
 
-| Audit point | Current state |
+| Audit point | Verified state |
 | --- | --- |
-| Major subjects and examinations | [[Coverage Matrix]] still covers every original subject and exam. Phase II strengthens MCAT B/B, COMLEX, Step 1, genetics, renal physiology, neuroscience, biochemistry, metabolism, immunology, physiology, pharmacology, pharmacy exams and calculations. PEBC, NAPLEX, COMLEX Levels 2/3, longitudinal Canadian pharmacy therapeutics and dedicated immunometabolism remain thin. |
-| Discovery strategies attempted | Revisited original indirect leads; inspected student associations in Australia, New Zealand and South Africa; traced independent GitHub Pages apps and original repositories; followed international university course indexes and official video-file listings; sampled French and Indian exam archives; verified site and file interiors. Phase II search notes record paths and rejects. |
-| Obscure-resource pass | The original mandatory second pass is complete. Phase II has begun a distinct obscure pass through GitHub Pages, independent student question banks, society pages and old university course releases. Additional regional and creator-linked passes remain warranted. A further pass followed UBC pharmacy student social links into three original problem sets and university course links into genetics, renal, neuroscience and Ghana emergency teaching archives. |
-| Remaining promising leads | Toronto's 311 MB Anki archive lacks card preview; Malleus requires a user-created free AnkiCollab account; UNSW Pharmacy Society folders need original-file verification; JCUMSA Neobloc requires a JCU email; Wits PhysSoc block pages need a scoring and section audit; older CU Boulder, KNUST and FIU links need legitimate working originals. [[Pending Investigation]] |
-| Underrepresented platforms | Public Notion and OneDrive collections with clear author provenance, directly readable Anki decks, public Dropbox collections and reliable older university ZIP archives remain uncommon. |
+| Coverage across subjects and exams | All named areas have been investigated. This pass improves MCAT B/B and C/P, Step 1, COMLEX/OMM, biochemistry, organic and general chemistry, and human physiology. MCAT P/S and full-length public exams, foundational microbiology/immunology practice, PEBC and NAPLEX remain thin. [[Coverage Matrix]] |
+| Discovery strategies attempted | Direct exam searches; course-code university archives; original GitHub datasets and deployed apps; student society links; international and historical course pages; adjacent-course recursion from UW PBIO 376 to PBIO 375. Full stems/keys were sampled for retained entries. [[Phase II Intensive MCAT Search]], [[Phase II Intensive Step1 Search]], [[Phase II Intensive Undergrad Search]], [[Phase II Intensive Root Search]] |
+| Mandatory obscure-resource second pass | Completed for the original investigation. The current phase also completed a distinct GitHub/student/legacy pass, with additional possible leads still open. |
+| Promising indirect leads | ZNU Med Recall exposes 1,139 distinct exact texts but authorship of exam-style items is unclear; FMU quiz exposes 3,112 distinct texts yet its past-paper permissions are unresolved; FlashTrack and IvyMed advertise larger MCAT banks behind unverified access; Rxpid quizzes lack a surfaced question page; Just Another Exam and WozPrep need full practice verification. [[Pending Investigation]] |
+| Underrepresented platforms | Legitimate public cloud question sets, openly licensed interactive datasets, direct mobile question apps and university archive file stability. |
+| Practice volume | Exact source-audited item slots: TebScribe 902, OpenMCAT 300, QLearn Step 1 48 and QLearn COMLEX 42. UW PBIO has 18 exams/keys, WVU organic 28 indexed exam forms, and UW–Eau Claire biochemistry 13 old plus three current exams. Cross-site question overlap and other unique totals are not audited. [[15 - Top 25 Examination Practice Resources]] |
 
-The next five investigation actions are:
+The next five search actions are:
 
-1. Test the public Wits block quizzes in a browser and check whether each named block actually has distinct questions and feedback.
-2. Follow UNSW Pharmacy Society's original folder links and inspect representative files only if signed-out provenance and access are clear.
-3. Search PEBC and NAPLEX through university and student-society archives for independently released practice, while recording registration boundaries.
-4. Continue the international course and student ecosystem pass, prioritizing source-authored interactive collections and downloadable lecture series.
-5. Inspect ZNU Med Recall guest question content and provenance, then test Rxpid successor condition quizzes; reaudit interactive counts after any verified addition.
+1. Verify MCAT full-length exam sessions at Just Another Exam and FlashTrack without assuming the advertised bank is open.
+2. Audit MCAT P/S and experimental passage sources through premedical societies and original GitHub datasets.
+3. Seek additional university microbiology, immunology, cell biology and general chemistry exam archives, opening actual files and keys.
+4. Trace Step 1 and COMLEX formative assessments through medical student societies and official school sites; record item counts and access gates.
+5. Investigate pharmacy calculations, PEBC and NAPLEX original practice collections, and recheck the provenance-limited ZNU/FMU leads only through lawful publisher evidence.
 
-[[12 - Phase II Discoveries|Phase II Discoveries]] ranks the 15 strongest additions and lists all 31. The [public site](https://ommodii.github.io/biomedical-resource-library/) can lag this local checkpoint until the next publish.
+[[14 - Examination Practice Index|Examination Practice Index]], [[15 - Top 25 Examination Practice Resources|Top 25 Examination Practice Resources]] and [[16 - Undergraduate to MCAT to Step 1 — Practice Progression|Practice Progression]] are available as working views. They do not close the discovery phase.
 
 ## Pending-lead follow-up audit
 

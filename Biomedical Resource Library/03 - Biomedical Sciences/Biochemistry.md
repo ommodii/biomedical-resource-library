@@ -4,6 +4,23 @@
 
 ## Verified resources
 
+### UW–Eau Claire CHEM 352 Biochemistry Exam and Quiz Archive
+
+- **Tier S · Level 3–4** · Instructor-released biochemistry past exams and quizzes
+- **Creator** · Warren Gallagher, University of Wisconsin–Eau Claire · United States
+- **Subjects** · Biochemistry, Metabolism, Enzymology, Amino acids, Biomolecules
+- **Contents** · The 2018 course study-guide index lists 13 older exams (four Exam I, four Exam II, four Exam III, one Exam IV) and more than a dozen old quiz PDFs, plus separate 2018 Exam I–III blank papers and keys, chapter problem assignments and some old-exam keys.
+- **Answers** · 2018 exams I–III have separate answer keys; several older exam and quiz forms also have keys. Not every old paper has a key.
+- **Alignment** · Undergraduate CHEM 352 biochemistry; strong MCAT B/B transfer.
+- **Access** · Public original university PDFs.
+- **Limitations** · Course-specific 2018 release; some old quiz index labels are inconsistent. No timed interface or verified total unique-question count.
+- **Verified** · 2026-12-23. Read official course, study-guide and answer-key indexes; opened Spring 2018 Exam I (5 pages), Exam II (4), Exam III (5), and Fall 2018 Exam I key (4), confirming actual original questions.
+- **Links** · [Main resource](<https://www.chem.uwec.edu/Chem352_F18/pages/study_guides.html>) · [2018 exam keys](<https://www.chem.uwec.edu/Chem352_F18/pages/answer_keys/answer_keys-exams.html>) · [Sample old Exam I](<https://www.chem.uwec.edu/Chem352_F18/pages/study_guides/exams_and_quizzes_s18/Chem352-Exam_I.pdf>)
+- #biochemistry #exams #static
+
+^uwec-chem352-biochemistry-exams
+
+
 ### CMU 03-231 Biochemistry I Archive
 
 - **Tier A · Level 3** · Course, practice questions and past examinations

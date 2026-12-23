@@ -4,6 +4,23 @@
 
 ## Verified resources
 
+### UT Austin Laude CH302 Practice Exams and Quizzes
+
+- **Tier A · Level 2–3** · Instructor-released general chemistry assessments
+- **Creator** · David Laude, University of Texas at Austin · United States
+- **Subjects** · General chemistry, Thermodynamics, Equilibrium, Acids and bases, Phase changes
+- **Contents** · Spring 2010 course page publishes three practice exams and six practice quizzes, each with separate answer key; sample Exam 1 is five pages and Exam 3 six pages.
+- **Answers** · Separate PDF key for every listed practice exam and quiz.
+- **Alignment** · Undergraduate general chemistry prerequisite and MCAT C/P.
+- **Access** · Public faculty-hosted PDFs.
+- **Limitations** · Historical course release. A larger Quest question system is account-restricted and not counted.
+- **Verified** · 2026-12-23. Opened faculty index, Practice Exam 1 and key (5 and 7 pages) and Practice Exam 3 (6 pages), confirming original quantitative and conceptual questions.
+- **Links** · [Main resource](<https://laude.cm.utexas.edu/courses/ch302/answers10.html>) · [Practice Exam 1](<https://laude.cm.utexas.edu/courses/ch302/answer/e1ps10.pdf>) · [Practice Exam 1 key](<https://laude.cm.utexas.edu/courses/ch302/answer/e1ps10key.pdf>)
+- #biomedical-chemistry #exams #static
+
+^utaustin-laude-ch302-practice
+
+
 ### CHEM 203 Organic Spectroscopy Exam Problems
 
 - **Tier A · Level 3–7** · University examination problem archive

@@ -39,3 +39,10 @@ Observed 2026-12-22. This is a follow-up ledger. Its verified additions are now 
 
 - ZNU Med Recall GitHub Pages bank is a new indirect lead: its public repository describes guest practice across cardiopulmonary, GI, CNS and endocrine modules, but it also advertises “last year” exam variants. Inspect question provenance and live scoring before any inclusion; do not count confidential or unauthorized past papers. [Repository](https://github.com/znu-med/Dept-Q-Bank)
 - Rxpid Resources successor advertises student-made condition guides and quizzes; inspect actual condition pages and question functionality before inclusion. [Student site](https://sites.google.com/view/rxpidresources/home)
+
+## Intensive examination leads
+
+- [FMU Quiz](https://fmu-quiz.netlify.app/) has 3,112 distinct question texts in public source data and claims topic-based paraphrases, but its per-paper sets refer to batch professional exam PDFs. No publisher authorization for those papers was found. Excluded pending provenance.
+- [FlashTrack MCAT](https://flashtrackmed.com/questions/mcat) and [IvyMed MCAT](https://ivymed.net/mcat-practice-questions) advertise large banks; only small public samples were inspected, and full signed-out access remains unverified.
+- [Just Another Exam](https://www.justanotherexam.com/mcat) advertises three free full-length MCAT simulations but no actual exam session was verified. [WozPrep](https://www.wozprep.org/mcat/practice) exposes sample passages; broader depth is unknown.
+- Purdue organic exam archive has a live index but the sampled exam file returned 404. Colby was 403 and one CMU Word file timed out. Do not count unavailable files as exam practice.

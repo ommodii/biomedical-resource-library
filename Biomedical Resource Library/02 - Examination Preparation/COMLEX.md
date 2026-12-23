@@ -4,6 +4,23 @@
 
 ## Verified resources
 
+### QLearn COMLEX and OMM Free Vignettes
+
+- **Tier A · Level 6–7** · Browser-based osteopathic vignette collection
+- **Creator** · Medlearnity QLearn · United States
+- **Subjects** · Osteopathic principles, Viscerosomatics, Biomechanics, OMT, Clinical integration
+- **Contents** · Exactly 42 public clinical/osteopathic vignettes in 14 domains (three per domain). Topics include viscerosomatic mapping, Chapman points, Fryette mechanics, sacrum, cranial osteopathy, rib motion and OMT safety. Four overview examples repeat domain questions; count 42, not 46.
+- **Answers** · Full rationales, distractor breakdowns and cited osteopathic references appear on sampled domain questions.
+- **Alignment** · COMLEX-USA Level 1 OMM content, with some questions also described as relevant to Level 2-CE and OMM COMAT.
+- **Access** · Public domain pages without login. The separate QLearn app redirects to login and its larger catalogue is not counted.
+- **Limitations** · Only 42 openly visible questions; some content reaches clinical Level 2 rather than pure Level 1. No timer or progress record on the sampled public pages.
+- **Verified** · 2026-12-23. Opened overview listing 14 domains and three questions each; read complete viscerosomatics/autonomics domain questions and their answer explanations.
+- **Links** · [Main resource](<https://www.medlearnity.com/qlearn-comlex/>) · [Viscerosomatics sample](<https://www.medlearnity.com/qlearn-comlex/viscerosomatics-autonomics/>)
+- #comlex #interactive
+
+^medlearnity-qlearn-comlex-free
+
+
 ### MockDocs osteopathic student question bank
 
 - **Tier A · Level 5** · Student question bank and exam archive

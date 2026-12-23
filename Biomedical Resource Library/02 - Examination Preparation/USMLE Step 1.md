@@ -4,6 +4,39 @@
 
 ## Verified resources
 
+### QLearn Step 1 Free Vignettes
+
+- **Tier A · Level 6** · Browser-based mechanism vignette collection
+- **Creator** · Medlearnity QLearn · United States
+- **Subjects** · Biochemistry, Genetics, Physiology, Pathology, Pharmacology, Microbiology, Immunology, Biostatistics
+- **Contents** · Exactly 48 public vignettes across 16 Step 1 domains (three per domain), with five-option clinical stems, instant answer checking on the public topic pages, distractor breakdowns and references. Four examples are repeated on the overview page; count 48 unique published domain items, not 52.
+- **Answers** · Full rationales and option-by-option discussion on sampled biochemistry/genetics, cardiovascular and renal questions.
+- **Alignment** · USMLE Step 1 and NBME CBSE mechanism reasoning.
+- **Access** · Public question pages without account. The separate QLearn app redirects to a login page and is not counted in the 48.
+- **Limitations** · Only 48 freely visible questions; free daily app and paid Pro breadth were not inspected. Many questions may be better for teaching than exam simulation.
+- **Verified** · 2026-12-23. Opened Step 1 landing and actual biochemistry/genetics domain page; saw all three complete stems, five choices, answers and rationales. Overview includes four representative full questions.
+- **Links** · [Main resource](<https://www.medlearnity.com/qlearn-step-1/>) · [Biochemistry and genetics questions](<https://www.medlearnity.com/qlearn-step-1/biochemistry-genetics/>)
+- #usmle-step-1 #interactive
+
+^medlearnity-qlearn-step1-free
+
+### Dr Ray Makar Step 1 Practice Archive
+
+- **Tier A · Level 6** · Physician-authored open Step 1 question archive
+- **Creator** · Ray Makar, MD · United States
+- **Subjects** · Pharmacology, Pathology, Immunology, Endocrinology, Physiology, Biochemistry
+- **Contents** · Six index pages of topic-organized Step 1 question posts. The current first archive page labels 98 questions across ten articles; full-archive question total is unverified and should not be extrapolated. Questions combine clinical stems and mechanistic drug/action prompts.
+- **Answers** · Each sampled item gives a correct answer, explanation and distractor notes; the individual article presents answer-reveal controls.
+- **Alignment** · USMLE Step 1 foundational mechanisms, with some overlap in pharmacy pharmacology review.
+- **Access** · Free public articles, no login to read or reveal answers. Optional paid books are separate and not counted.
+- **Limitations** · The site title says “Repeated USMLE Questions,” but the author states he writes the questions; no confidential exam source was evident in sampled items. Some posts are relatively short and drug-fact focused. Another domain, qbankusmle.com, appears to be by the same author and should not be counted separately without a unique-item comparison.
+- **Verified** · 2026-12-23. Opened the six-page Step 1 category index, checked ten post summaries totaling 98 labelled questions on page one, and read a full eight-question reproductive pharmacology article with answers and distractor explanations.
+- **Links** · [Main resource](<https://medical-usmle.com/category/usmle-step-1/>) · [Sample eight-question article](<https://medical-usmle.com/reproductive-prostate-drugs-usmle-questions/>)
+- #usmle-step-1 #static #interactive
+
+^medical-usmle-makar-step1
+
+
 ### abeerlearns USMLE Step 1 question bank
 
 - **Tier A · Level 5** · Interactive exam bank with short clinical lessons

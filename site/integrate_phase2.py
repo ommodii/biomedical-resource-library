@@ -89,7 +89,7 @@ if '[[12 - Phase II Discoveries|Phase II Discoveries]]' not in txt:
     txt=txt.replace('[[12 - Hidden Gems|Hidden Gems]]', '[[12 - Hidden Gems|Hidden Gems]] · [[12 - Phase II Discoveries|Phase II Discoveries]]',1)
 p.write_text(txt)
 
-rank=['open-michigan-medical-curriculum','mit-20201-mechanisms-drug-actions','ubc-pharmacology-student-association-problem-sets','mit-703-genetics-department-archive','physio-mcq-physiotherapy','lucan-med-sba','mockdocs-arcom','medschoolatlas-georgetown-notes','nptel-iiser-human-physiology','nptel-iitm-biochemistry','nptel-kharagpur-immunology','ghana-emergency-medicine-collaborative','pharmaceutical-calculations-hub','studystore-mcat-practice','medshake-french-pharmacy-internat']
+rank=['open-michigan-medical-curriculum','mit-20201-mechanisms-drug-actions','wvu-chem233234-organic-exams','uwec-chem352-biochemistry-exams','ubc-pharmacology-student-association-problem-sets','mit-703-genetics-department-archive','physio-mcq-physiotherapy','tebscribe-mcat-practice','openmcat-github-question-banks','lucan-med-sba','mockdocs-arcom','nptel-iiser-human-physiology','nptel-iitm-biochemistry','ghana-emergency-medicine-collaborative','pharmaceutical-calculations-hub']
 by_id={row['id']:row for row in rows}
 rank=[x for x in rank if x in by_id]
 out=['# Phase II Discoveries','','[[00 - Master Index|Master Index]]','','These entries were discovered after the original 86-resource investigation. They were added to the existing subject pages and the canonical registry. Rankings reflect observed depth and independent learning value, with access limits stated on each entry.','','## Fifteen strongest additions','']
