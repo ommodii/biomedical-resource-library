@@ -4,6 +4,23 @@
 
 ## Verified resources
 
+### abeerlearns USMLE Step 1 question bank
+
+- **Tier A · Level 5** · Interactive exam bank with short clinical lessons
+- **Creator** · abeerlearns · Independent
+- **Subjects** · Pharmacology, Pathology, Clinical cases, Organ systems
+- **Contents** · Site lists 2,000 questions across Step 1 systems, including image-based items, with accompanying lessons and case pages.
+- **Answers** · Answer explanations for every option, with source links on the inspected autonomic pharmacology and neurological case pages.
+- **Alignment** · USMLE Step 1, unofficial
+- **Access** · Public
+- **Limitations** · The main bank uses JavaScript. The claimed bank-wide review process was not independently audited.
+- **Verified** · 2026-12-22; opened question bank overview and two substantive lesson-linked questions, one on autonomic receptor signalling and one on facial weakness localization, with distractor explanations.
+- **Links** · [Main resource](<https://abeerlearns.com/qbank/>) · [Autonomic pharmacology question](<https://abeerlearns.com/lessons/auto-01-ans-receptors/>) · [Neurology case and question](<https://abeerlearns.com/lessons/sign-02-facial-droop/>)
+- #usmle-step-1 #interactive #notes
+
+^abeerlearns-step1
+
+
 ### Cohort Open USMLE Step 1 Bank
 
 - **Tier A · Level 5–6** · Open-source exam practice application

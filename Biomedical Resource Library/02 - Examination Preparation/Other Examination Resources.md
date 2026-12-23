@@ -4,6 +4,55 @@
 
 ## Verified resources
 
+### SimpleMed+ free preclinical quizzes
+
+- **Tier A · Level 5** · Free tier of preclinical medical question bank
+- **Creator** · SimpleMed · United Kingdom
+- **Subjects** · Metabolism, Pharmacology, Immunology, Anatomy, OSCE
+- **Contents** · Site lists 1,853 free questions across 21 subjects, including 75 free metabolism and 273 free OSCE questions.
+- **Answers** · Topic previews show worked answer and option-by-option explanations. Free account opens five items per topic, or seven on OSCE topics.
+- **Alignment** · UK preclinical medical exams and OSCE
+- **Access** · Free registration
+- **Limitations** · The larger bank, timed exams and review features require payment. Free sets need an account, though individual preview questions are public.
+- **Verified** · 2026-12-22; opened main topic index, metabolism topic list and acute coronary syndrome topic preview with full stem, five choices and answer analysis.
+- **Links** · [Main resource](<https://plus.simplemed.co.uk/quizzes>) · [Metabolism quizzes](<https://plus.simplemed.co.uk/quizzes/metabolism>) · [Acute coronary syndrome preview](<https://plus.simplemed.co.uk/quizzes/cardiovascular-system/140>)
+- #other-examination-resources #interactive
+
+^simplemed-plus-free
+
+### Lucan medical SBA bank
+
+- **Tier A · Level 5–6** · Interactive clinical SBA bank
+- **Creator** · Lucan · Australia
+- **Subjects** · Cardiology, Respiratory medicine, Neurology, Gastroenterology, Endocrinology, Renal medicine, Obstetrics and gynaecology, Psychiatry
+- **Contents** · Public site shows 2,761 questions with exam mode, configurable timing and system topic sets; cardiology 146, renal 157, neurology 306 and gastroenterology 312 items among listed categories.
+- **Answers** · Answer explanation and options included in the deployed question data.
+- **Alignment** · Australian medical student and AMC-style clinical SBAs, unofficial
+- **Access** · Public
+- **Limitations** · Optional imaging and ECG modules are locked. The displayed source label on the sampled feedback was abbreviated, and the site’s guideline-grounding claim was not independently audited.
+- **Verified** · 2026-12-22; launched the deployed bank in Brave, configured a one-item exam, selected an option, reviewed the submission screen, submitted the paper and read the full case-specific rationale and option analysis. Also inspected separate ACS and appendicitis question records in deployed app data.
+- **Links** · [Main resource](<https://lucanmed.com/>)
+- #other-examination-resources #interactive
+
+^lucan-med-sba
+
+### MedShake French Pharmacy Internat Annales
+
+- **Tier A · Level 5** · Historical pharmacy residency exam question archive
+- **Creator** · MedShake · France
+- **Subjects** · Pharmacology, Toxicology, Pharmaceutical Calculations, Medicinal Chemistry, Pharmacy Examinations
+- **Contents** · Public consultation of annual French pharmacy internat multiple-choice papers dating back to 1991. A separate application-exercise archive provides quantitative problems and proposed worked responses. The site reports 2,640 QCM in its current statistics.
+- **Answers** · Year and individual question pages have a show-correct-answers control; individual questions show scored correct options and response distributions. Exercise PDFs include proposed responses.
+- **Alignment** · French concours d'internat en pharmacie
+- **Access** · Public viewing; free registration for eligible French students to use interactive exam training
+- **Limitations** · French language. Interactive attempt history and weekly mock exam require membership. Historic bank may contain changes in current practice standards.
+- **Verified** · 2026-12-23. Opened the archive, full 2025 paper, a 2021 individual QCM with scored correct option, and a 23-page exercise PDF with proposed responses.
+- **Links** · [Main resource](<https://www.medshake.net/pharmacie/concours-internat/annales/qcm/>) · [2025 QCM paper](<https://www.medshake.net/pharmacie/concours-internat/annales/qcm/voir/2025/>) · [2021 application exercises and responses](<https://www.medshake.net/pharmacie/concours-internat/annales/pdf/exercices2021.pdf>)
+- #other-examination-resources #exams #static #interactive
+
+^medshake-french-pharmacy-internat
+
+
 ### Vinayaka Mission’s MBBS Past Papers
 
 - **Tier A · Level 5–6** · Official university professional examination archive

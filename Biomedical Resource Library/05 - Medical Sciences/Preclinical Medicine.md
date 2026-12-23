@@ -4,6 +4,39 @@
 
 ## Verified resources
 
+### MedSchoolAtlas medical school notes
+
+- **Tier A · Level 5** · Student-authored Obsidian notes repository
+- **Creator** · Georgetown medical student, bjamturley · United States
+- **Subjects** · Biochemistry, Immunology, Pathology, Genetics, Physiology, Pharmacology
+- **Contents** · Open Markdown notes across anatomy, biochemistry, embryology, genetics, histology, immunology, microbiology, neuroscience, pathology, pharmacology and physiology. Repository lists 18 biochemistry notes, 13 immunology notes, 11 pathology notes, and more.
+- **Answers** · No assessment bank found in representative sections.
+- **Alignment** · Creator describes notes as following Georgetown medical curriculum.
+- **Access** · Partially accessible
+- **Limitations** · The README's deployed medschoolatlas.xyz link currently redirects to /lander. Use the GitHub repository. Some short notes benefit from pairing with a course or question bank.
+- **Verified** · 2026-12-22. Inspected GitHub folder trees for five subjects and read raw Markdown notes on anaerobic metabolism and fluid compartments. Tested deployed URL and found redirect to /lander.
+- **Links** · [Main resource](<https://github.com/bjamturley/MedSchoolAtlas>) · [Biochemistry](<https://github.com/bjamturley/MedSchoolAtlas/tree/main/Biochemistry>) · [Immunology](<https://github.com/bjamturley/MedSchoolAtlas/tree/main/Immunology>) · [Pathology](<https://github.com/bjamturley/MedSchoolAtlas/tree/main/Pathology>)
+- #preclinical-medicine #notes
+
+^medschoolatlas-georgetown-notes
+
+### Open Michigan M1 and M2 Medical Curriculum Archive
+
+- **Tier S · Level 4–6** · Multi-sequence open medical curriculum
+- **Creator** · University of Michigan Medical School and Open Michigan contributors · United States
+- **Subjects** · Preclinical medicine, Endocrinology, Renal physiology, Gastrointestinal physiology, Immunology, Pathology, Pharmacology
+- **Contents** · Official medical index links 12 M1 and 11 M2 sequence pages. Subject sequences publish syllabi and dated lectures, handouts, cases and some student notes; the GI and endocrine courses alone index dozens of substantive files.
+- **Answers** · GI case study and sample questions are linked; the old official sequence exams are described in syllabi but not independently verified as public. Do not count those exam descriptions as accessible assessment banks.
+- **Alignment** · University of Michigan Medical School M1 and M2 curriculum, principally 2008–10 releases.
+- **Access** · Public university OER pages with working sampled PDFs.
+- **Limitations** · Historical curriculum and clinical specifics need current references. Download links vary by file type; sampled PDFs worked while some DOC/PPT files could not be previewed in the web reader. The entry links to originals only.
+- **Verified** · 2026-12-22. Counted M1 and M2 sequence links on the university medical index, read GI and renal course outlines, opened and read 16-page GI introductory slides and 45-page endocrine pituitary slides plus a 6-page water-balance handout.
+- **Links** · [Main resource](<https://open.umich.edu/find/open-educational-resources/medical-resources>) · [M1 renal sequence](<https://open.umich.edu/find/open-educational-resources/medical/renal-m1>) · [M1 GI and liver sequence](<https://open.umich.edu/find/open-educational-resources/medical/gastrointestinal-liver-m1>) · [M2 endocrine sequence](<https://open.umich.edu/find/open-educational-resources/medical/endocrine-m2>) · [Sample GI slides](<https://open.umich.edu/sites/default/files/downloads/01.05.09-intro-velkey.pdf>) · [Sample pituitary slides](<https://open.umich.edu/sites/default/files/downloads/022509.akumagai.introductionpituitaryphysiology.pdf>)
+- #preclinical-medicine #courses #notes #static
+
+^open-michigan-medical-curriculum
+
+
 ### JLim’s Med School Notes
 
 - **Tier S · Level 5–6** · Student-authored public Drive archive

@@ -1,7 +1,7 @@
 # Biomedical Resource Library
 
-**90 verified resources** · 8 Tier S · 68 Tier A · 14 Tier B  
-[[01 - Start Here|Start Here]] · [[12 - Hidden Gems|Hidden Gems]] · [[Checkpoint|Search status and audit]]
+**115 verified resources** · 10 Tier S · 87 Tier A · 18 Tier B  
+[[01 - Start Here|Start Here]] · [[12 - Hidden Gems|Hidden Gems]] · [[12 - Phase II Discoveries|Phase II Discoveries]] · [[Checkpoint|Search status and audit]]
 
 ## Strong starting points
 

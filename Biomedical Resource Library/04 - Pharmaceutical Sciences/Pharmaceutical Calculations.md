@@ -4,6 +4,23 @@
 
 ## Verified resources
 
+### Pharmaceutical Calculations Hub
+
+- **Tier A · Level 4** · Interactive pharmacy calculations practice
+- **Creator** · Veeren Chauhan · United Kingdom
+- **Subjects** · Pharmaceutical Calculations, Dose Calculations, Dilutions
+- **Contents** · Practice, timed exam and unlimited streak modes with topic and difficulty selection, feedback, hints, worked steps, a calculator and device-local progress. A sampled dilution question was generated and marked through the public interface's API.
+- **Answers** · Immediate marking and worked calculation steps in practice mode; exam mode releases results at the end.
+- **Alignment** · MPharm coursework, UK registration examination and Foundation Training Numeracy Assessment
+- **Access** · Public
+- **Limitations** · Beta resource. Progress is saved only on the device used. Questions are generated, so an exact fixed question count is unavailable.
+- **Verified** · 2026-12-23. Opened live application and creator page; generated a dilution question via its public API and submitted a sample answer, receiving a numeric result and C1V1=C2V2 worked solution.
+- **Links** · [Main resource](<https://www.pharmaceuticalcalculations.com/>) · [Creator and University of Nottingham affiliation](<https://www.veerenchauhan.com/>)
+- #pharmaceutical-calculations #interactive #exams
+
+^pharmaceutical-calculations-hub
+
+
 ### RxMath Lab
 
 - **Tier A · Level 5–6** · Interactive pharmacy calculations generator

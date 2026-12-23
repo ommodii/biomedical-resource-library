@@ -4,6 +4,23 @@
 
 ## Verified resources
 
+### MockDocs osteopathic student question bank
+
+- **Tier A · Level 5** · Student question bank and exam archive
+- **Creator** · Arkansas College of Osteopathic Medicine students · United States
+- **Subjects** · Physiology, Biochemistry, Anatomy, Preclinical medicine
+- **Contents** · Student site reports more than 2,700 questions; exam-organized BECOM blocks plus anatomy and four biomedical concept sections.
+- **Answers** · Interactive exam form with answer feedback; results require login.
+- **Alignment** · OMS-I/OMS-II preparatory study and COMLEX transition, unofficial
+- **Access** · Partially accessible
+- **Limitations** · Result tracking requires login. Student authors explicitly say the material was not reviewed by their college or NBOME. Item quality varies.
+- **Verified** · 2026-12-22; opened homepage, detailed author and contributor statement, and BECOM-1 Exam 2 page with case and basic science questions on neurotransmission, metabolism and physiology.
+- **Links** · [Main resource](<https://www.mockdocs.org/>) · [Exam question bank](<https://www.mockdocs.org/questions-by-test-block>)
+- #comlex #interactive #exams #notes
+
+^mockdocs-arcom
+
+
 ### Bone Wizardry free OMM question bank
 
 - **Tier A · Level 5** · Board-style osteopathic practice bank

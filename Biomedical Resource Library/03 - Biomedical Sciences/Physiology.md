@@ -4,6 +4,39 @@
 
 ## Verified resources
 
+### NPTEL Human Physiology, IISER Pune
+
+- **Tier A · Level 3–5** · Downloadable physiology lecture course
+- **Creator** · IISER Pune / NPTEL · India
+- **Subjects** · Human physiology, Cardiovascular physiology, Renal physiology, Neurophysiology
+- **Contents** · Twelve-week, 60-lesson course across muscle, cardiovascular, renal, gastrointestinal, and endocrine physiology. Official page exposes 60 MP4 video-file links.
+- **Answers** · Course reports 11 assignments. Auditing is free, while submission requires free enrolment.
+- **Alignment** · Undergraduate through preclinical physiology
+- **Access** · Public
+- **Limitations** · Assessments require enrolment for submission. Course archive offers MP4 links.
+- **Verified** · 2026-12-22. Opened official hemodynamics and kidney lessons, and the 60-item downloads index. Direct MP4 links were visible on the official page.
+- **Links** · [Main resource](<https://nptel.ac.in/courses/102106340>) · [MP4 downloads](<https://nptel.ac.in/courses/102106340/downloads>) · [Hemodynamics lesson](<https://nptel.ac.in/courses/102106340/lesson/6764>) · [Kidney lesson](<https://nptel.ac.in/courses/102106340/lesson/6773>)
+- #physiology #courses #recordings
+
+^nptel-iiser-human-physiology
+
+### Physio MCQ physiotherapy question bank
+
+- **Tier A · Level 3–6** · Student-oriented GitHub Pages MCQ app
+- **Creator** · Neetika Codes · India
+- **Subjects** · Anatomy, Physiology, Pathology, Neurology, Physiotherapy
+- **Contents** · App states 8,965 MCQs across 11 subjects and 92 topics. Source data confirms 8,965 records including 1,605 anatomy, 1,000 physiology, 800 pathology and 778 neurology items.
+- **Answers** · Every sampled source item has a keyed answer and short explanation.
+- **Alignment** · MPT, AIIMS and physiotherapy entrance practice.
+- **Access** · Public
+- **Limitations** · Physiotherapy emphasis, and some questions are elementary or duplicate phrasing. Direct source check found 8,894 unique question texts among 8,965 records. The full bank's accuracy was not independently audited.
+- **Verified** · 2026-12-22. Opened deployed app and repository, checked source JavaScript data with records from anatomy, pathology and clinical subjects, and counted subjects/topics/unique question strings.
+- **Links** · [Main resource](<https://neetikacodes.github.io/physio-mcq/>) · [Source and question data](<https://github.com/neetikacodes/physio-mcq>) · [Question data](<https://github.com/neetikacodes/physio-mcq/blob/main/data.js>)
+- #physiology #interactive
+
+^physio-mcq-physiotherapy
+
+
 ### Monash Physiology Multiple Choice Quizzes
 
 - **Tier A · Level 2–5** · University interactive question bank

@@ -4,6 +4,23 @@
 
 ## Verified resources
 
+### NPTEL Biochemistry, IIT Madras
+
+- **Tier A · Level 3–4** · University biochemistry course with official MP4 downloads
+- **Creator** · Subramaniam K, IIT Madras / NPTEL · India
+- **Subjects** · Biochemistry, Metabolism, Enzymology
+- **Contents** · Twelve-week, 34-lesson course with a contiguous pathway sequence from glycolysis through citric acid cycle and oxidative phosphorylation, plus protein chemistry and enzymes.
+- **Answers** · Course assignments listed; free enrolment may be needed to submit them.
+- **Alignment** · Undergraduate biochemistry
+- **Access** · Public
+- **Limitations** · Official MP4 links worked for sampled lessons; assignment solution access was not confirmed.
+- **Verified** · 2026-12-22. Opened official course, biomolecules and metabolism lessons, and downloads page. Direct HEAD checks returned 200 video/mp4 for glycolysis and oxidative-phosphorylation files.
+- **Links** · [Main resource](<https://nptel.ac.in/courses/102106087>) · [Official MP4 index](<https://nptel.ac.in/courses/102106087/downloads>) · [Glycolysis MP4](<https://media.dev.nptel.ac.in/content/mp4/102/106/102106087/MP4/mod07lec19.mp4>) · [Oxidative phosphorylation MP4](<https://media.dev.nptel.ac.in/content/mp4/102/106/102106087/MP4/mod08lec23.mp4>)
+- #metabolism-and-enzymology #courses #recordings
+
+^nptel-iitm-biochemistry
+
+
 ### BCHM 3300 Bioenergetics and Metabolism
 
 - **Tier A · Level 3** · University course and assessment archive

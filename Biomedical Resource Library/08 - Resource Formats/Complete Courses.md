@@ -30,4 +30,20 @@ Includes full courses and sequenced modules. Each entry describes its actual cov
 - [[Pharmacogenomics#^ucsd-pharmgened|UC San Diego PharmGenEd]] · Tier A · Level 5–7
 - [[Medicinal Chemistry#^zeanium-medicinal-chemistry|Zeanium Medicinal Chemistry Course]] · Tier A · Level 3–5
 
+- [[Biochemistry#^cmu-rule-biochem-03231|CMU 03-231 Biochemistry I Archive]] · Tier A · Level 3
+
+- [[Physiology#^nptel-iiser-human-physiology|NPTEL Human Physiology, IISER Pune]] · Tier A · Level 3–5
+
+- [[Immunology#^nptel-kharagpur-immunology|NPTEL Immunology, IIT Kharagpur]] · Tier A · Level 3–5
+
+- [[Biochemistry#^nagoya-biochem-i-2018|Nagoya University Biochemistry I]] · Tier A · Level 3
+
+- [[Metabolism and Enzymology#^nptel-iitm-biochemistry|NPTEL Biochemistry, IIT Madras]] · Tier A · Level 3–4
+
+- [[Preclinical Medicine#^open-michigan-medical-curriculum|Open Michigan M1 and M2 Medical Curriculum Archive]] · Tier S · Level 4–6
+
+- [[Pharmacokinetics#^paris-saclay-ue91-pk-exercises|Paris-Saclay UE91 Pharmacokinetics Exercises]] · Tier B · Level 4
+
+- [[Pharmacology#^mit-20201-mechanisms-drug-actions|MIT 20.201 Mechanisms of Drug Actions]] · Tier S · Level 5
+
 [[00 - Master Index|Master Index]]

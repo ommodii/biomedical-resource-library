@@ -4,6 +4,23 @@
 
 ## Verified resources
 
+### Paris-Saclay UE91 Pharmacokinetics Exercises
+
+- **Tier B · Level 4** · University pharmacokinetics worksheet
+- **Creator** · Université Paris-Saclay · France
+- **Subjects** · Pharmacokinetics, Pharmaceutical Calculations, Biopharmaceutics
+- **Contents** · Five-page 2024 worksheet for two two-hour tutorial sessions, with seven original quantitative problems on IV bolus, concentration–time equations, distribution, infusion and related pharmacokinetic parameters.
+- **Answers** · No accessible complete answer key confirmed for the linked 2024 worksheet.
+- **Alignment** · UE91 French pharmacy course
+- **Access** · Public guest access
+- **Limitations** · French language; compact single worksheet. A separate correction-file lead did not open through the browser and should not be assumed accessible.
+- **Verified** · 2026-12-23. Opened guest-access course section and inspected the five-page original 2024 worksheet, including the first concentration–time problem and later questions.
+- **Links** · [Main resource](<https://ecampus.paris-saclay.fr/pluginfile.php/2905592/mod_resource/content/0/UE91_PK_enonce_2024.pdf>) · [Course section](<https://ecampus.paris-saclay.fr/course/section.php?id=433660>)
+- #pharmacokinetics #static #courses
+
+^paris-saclay-ue91-pk-exercises
+
+
 ### E-Pharmacokinetics
 
 - **Tier A · Level 5** · Interactive course and self-assessment

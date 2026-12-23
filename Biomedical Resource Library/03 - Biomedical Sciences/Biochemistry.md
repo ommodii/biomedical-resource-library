@@ -4,6 +4,55 @@
 
 ## Verified resources
 
+### CMU 03-231 Biochemistry I Archive
+
+- **Tier A · Level 3** · Course, practice questions and past examinations
+- **Creator** · Gordon Rule, Carnegie Mellon University · United States
+- **Subjects** · Biochemistry, Metabolism, Enzymology
+- **Contents** · Course lectures, extensive topic quizzes, six linked problem sets with solutions, supplementary instruction worksheets, and prior exams with keys.
+- **Answers** · Problem sets and exams have worked keys. Topic quizzes give feedback in the legacy interface.
+- **Alignment** · CMU undergraduate 03-231
+- **Access** · Partially accessible
+- **Limitations** · Archive is from 2005. Later problem-set links appear blank and some legacy quiz pages did not render in the web tool, so use the accessible PDFs and sections first.
+- **Verified** · 2026-12-22. Opened the quiz and problem-set indexes, Problem Set 2, and Exam 1 key.
+- **Links** · [Main resource](<https://www.andrew.cmu.edu/course/03-231/psetF05/pset.htm>) · [Topic quizzes](<https://www.andrew.cmu.edu/course/03-231/MCQF05/QIndex.htm>) · [Problem Set 2](<https://www.andrew.cmu.edu/course/03-231/psetF05/PSET02/PS02.pdf>) · [Exam 1 key](<https://www.andrew.cmu.edu/course/03-231/psetF05/Fall05Exams/Exam1ans.pdf>)
+- #biochemistry #courses #notes #interactive #static #exams
+
+^cmu-rule-biochem-03231
+
+### Nagoya University Biochemistry I
+
+- **Tier A · Level 3** · English-language university biochemistry course
+- **Creator** · Young-Jai You, Nagoya University · Japan
+- **Subjects** · Protein structure, Enzymes, Molecular biology
+- **Contents** · Lecture slide sequence covering amino acids, proteins, enzymes, nucleic acids, sequencing, and molecular genetics, plus an answer PDF for homework.
+- **Answers** · Homework answer PDF is publicly served.
+- **Alignment** · Nagoya University Biochemistry I, 2018
+- **Access** · Public
+- **Limitations** · English-language course from 2018. The current official Nagoya OCW domain is accessible, and some linked PDFs contain legacy formatting.
+- **Verified** · 2026-12-22. Opened direct 19-page Enzymes I slide PDF and two-page homework answers on the official Nagoya OCW file host.
+- **Links** · [Main resource](<https://ocw.nagoya-u.jp/en/courses/0689-Biochemistry-I-2018/>) · [Enzymes I slides](<https://ocw.nagoya-u.jp/files/689/9_enzymes%20I.pdf>) · [Homework answers](<https://ocw.nagoya-u.jp/files/689/answers%20for%20HW.pdf>)
+- #biochemistry #courses #notes #static
+
+^nagoya-biochem-i-2018
+
+### IGNOU BSc Biochemistry Past Papers
+
+- **Tier A · Level 2–3** · University examination and assignment archive
+- **Creator** · Indira Gandhi National Open University · India
+- **Subjects** · Biochemistry, Metabolism, Cell biology
+- **Contents** · Official term-end paper catalogs across years contain BSc Biochemistry course codes such as BBCCT-101, BBCCT-103, and BBCCT-109. Separate annual BBCCT-109 metabolism assignment papers supplement timed practice.
+- **Answers** · No worked keys found for sampled past papers.
+- **Alignment** · IGNOU BSc Honors Biochemistry
+- **Access** · Public
+- **Limitations** · Learners should cross-check course-code changes by year. No answer archive verified.
+- **Verified** · 2026-12-22. Opened 2022 and 2023 BBCCT-109 six-page metabolism papers, 2026 BBCCT-109 assignment, and official 2024/2025 past-paper catalog pages.
+- **Links** · [Main resource](<https://www.ignou.ac.in/studentService/download/questionPapers/June2025>) · [2023 metabolism past paper](<https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202023/CBCS/BAG-BCOMG-BSCG/BBCCT-109.pdf>) · [2022 metabolism past paper](<https://webservices.ignou.ac.in/pre-question/Question%20Paper%20June%202022/CBCS/BAG-BCOMG-BSCG/BBCCT-109.pdf>) · [2026 metabolism assignment](<https://www.ignou.ac.in/viewFile/sos/assignments/BBCCT-109-English-2026.pdf>)
+- #biochemistry #exams #static
+
+^ignou-biochem-exam-archive
+
+
 ### Baylor Biochemistry Tutoring Guides
 
 - **Tier A · Level 3** · Tutorial worksheet collection

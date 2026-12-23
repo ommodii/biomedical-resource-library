@@ -1,5 +1,11 @@
 # Hidden Gems
 
+- [[Preclinical Medicine#^open-michigan-medical-curriculum|Open Michigan M1 and M2 Medical Curriculum Archive]] · One original university index connects 23 course sequences, with working lecture PDFs, handouts and student notes in sampled subjects.
+- [[Pharmacology#^mit-20201-mechanisms-drug-actions|MIT 20.201 Mechanisms of Drug Actions]] · A full graduate drug-action course has lecture slides, recitations, PK problem sets and worked solutions.
+- [[Physiology#^physio-mcq-physiotherapy|Physio MCQ physiotherapy question bank]] · The source holds 8,965 question records across anatomy, physiology, pathology, neurology and more, with keyed answers and explanations.
+- [[Other Examination Resources#^lucan-med-sba|Lucan medical SBA bank]] · A public Australian single-best-answer bank lets you assemble an exam and review an answer-specific rationale; the sampled submission flow worked.
+- [[COMLEX#^mockdocs-arcom|MockDocs osteopathic student question bank]] · ARCOM students organized more than 2,700 practice questions by BECOM block and biomedical concept, with sampled questions available signed out.
+
 - [[Clinical Medicine#^auckland-mbchb-scenarios|Auckland MBChB Clinical Scenarios]] · The public visitor path opens a full medical-school case curriculum and graded progress-test practice.
 - [[Preclinical Medicine#^sheffield-pts|Sheffield Peer Teaching Society]] · A long-running student archive pairing phase-specific slides with substantial mocks and reasoned answer papers.
 - [[Preclinical Medicine#^jlim-toronto|JLim’s Med School Notes]] · University of Toronto student notes cover both weekly pre-clerkship blocks and full clinical rotations, with public PDF previews.

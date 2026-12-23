@@ -12,4 +12,16 @@
 - [[Other Examination Resources#^vmrf-mbbs-papers|Vinayaka Mission’s MBBS Past Papers]] · Tier A · Level 5–6
 - [[Developmental Biology#^saturn-embryology|Saturn Medic Embryology Public Practice]] · Tier B · Level 4–5
 
+- [[Physiology#^nptel-iiser-human-physiology|NPTEL Human Physiology, IISER Pune]] · Tier A · Level 3–5
+
+- [[Immunology#^nptel-kharagpur-immunology|NPTEL Immunology, IIT Kharagpur]] · Tier A · Level 3–5
+
+- [[Physiology#^physio-mcq-physiotherapy|Physio MCQ physiotherapy question bank]] · Tier A · Level 3–6
+
+- [[Metabolism and Enzymology#^nptel-iitm-biochemistry|NPTEL Biochemistry, IIT Madras]] · Tier A · Level 3–4
+
+- [[Biochemistry#^ignou-biochem-exam-archive|IGNOU BSc Biochemistry Past Papers]] · Tier A · Level 2–3
+
+- [[PharmD Resources#^recnotes-pharmd-question-banks|RecNotes PharmD Subject Question Banks]] · Tier B · Level 4
+
 [[00 - Master Index|Master Index]]

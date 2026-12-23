@@ -4,6 +4,23 @@
 
 ## Verified resources
 
+### AMSA Med Ed Public OSCE Stations
+
+- **Tier B · Level 5–6** · Student-developed public OSCE station collection
+- **Creator** · Australian Medical Students' Association Med Ed · Australia
+- **Subjects** · Clinical history, Physical examination, Counselling, OSCE
+- **Contents** · Eight publicly indexed stations across paediatrics, cardiovascular, dermatology, gastrointestinal and musculoskeletal topics. Sampled stations include candidate tasks, patient scripts, marked rubrics, examiner questions and explanatory notes.
+- **Answers** · Visible scoring items and model findings in sampled chest-pain and cervical-spine stations. These are role-play stations rather than an automatically graded bank.
+- **Alignment** · Australian medical student clinical-skills practice; distinct from the institutional-email Moodle question bank.
+- **Access** · Public website, signed-out access to the sampled stations.
+- **Limitations** · Small collection and clinical guidance may date. The larger AMSA national MCQ bank remains gated in Moodle.
+- **Verified** · 2026-12-22. Opened the public category index and read full chest-pain and cervical-spine stations including instructions, patient details and marked rubrics.
+- **Links** · [Main resource](<https://amsa.org.au/category/meded-osce/>) · [Chest pain history station](<https://amsa.org.au/meded-osce/cardio-chest-pain-hx-3/>) · [Cervical spine station](<https://amsa.org.au/meded-osce/cervical-spine-examination-1/>)
+- #clinical-medicine #static #exams
+
+^amsa-public-osce-stations
+
+
 ### Toronto FitzGerald Academy Year 1 OSCE Notes
 
 - **Tier A · Level 5** · Student-compiled clinical skills guide

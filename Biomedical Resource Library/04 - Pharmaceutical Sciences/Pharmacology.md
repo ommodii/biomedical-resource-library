@@ -4,6 +4,55 @@
 
 ## Verified resources
 
+### MIT 20.201 Mechanisms of Drug Actions
+
+- **Tier S · Level 5** · Graduate course with worked assessments
+- **Creator** · Peter Dedon, Steven Tannenbaum, Mark Murcko and Charles Knutson; MIT OpenCourseWare · United States
+- **Subjects** · Pharmacology, Pharmacokinetics, Drug Metabolism, Drug Development
+- **Contents** · Full graduate course with lecture and recitation slides on drug discovery, uptake, metabolism and pharmacokinetics; problem sets, worked solutions, exams with solutions and drug-development case studies.
+- **Answers** · Worked solutions for fundamentals, drug-metabolism and pharmacokinetics problem sets; exam solutions are indexed. Some case studies have no solutions.
+- **Alignment** · MIT graduate biological engineering 20.201
+- **Access** · Public
+- **Limitations** · As taught in 2013; pharmacotherapy and regulatory specifics may have changed.
+- **Verified** · 2026-12-23. Opened MIT course, lecture, assignments and exams indexes; inspected the pharmacokinetics answer-key PDF with concentration-time, clearance and volume problems.
+- **Links** · [Main resource](<https://ocw.mit.edu/courses/20-201-mechanisms-of-drug-actions-fall-2013/>) · [Problem sets and solutions](<https://ocw.mit.edu/courses/20-201-mechanisms-of-drug-actions-fall-2013/pages/assignments/>) · [Lecture and recitation slides](<https://ocw.mit.edu/courses/20-201-mechanisms-of-drug-actions-fall-2013/pages/lecture-and-recitation-slides/>) · [Pharmacokinetics worked solutions](<https://ocw.mit.edu/courses/20-201-mechanisms-of-drug-actions-fall-2013/d414191b6fed8ca17fa8d614ada28719_MIT20_201F13_Phamcknts_Sol.pdf>)
+- #pharmacology #courses #notes #static #exams
+
+^mit-20201-mechanisms-drug-actions
+
+### Tbilisi State Medical University Pharmacy Pharmacology Test Bank
+
+- **Tier A · Level 4** · University pharmacy MCQ bank
+- **Creator** · Department of Medical Pharmacology, Tbilisi State Medical University · Georgia
+- **Subjects** · Pharmacology, Pharmacokinetics, Pharmacotherapy, Toxicology
+- **Contents** · Three faculty-hosted English-language test PDFs: Pharmacology I (69 pages), Pharmacology II (45 pages) and Pharmacotherapy (30 pages). Sampled questions cover PK, CNS drugs, toxicity and patient-vignette therapeutics. The same department index links matching learning objectives.
+- **Answers** · Correct options appear marked in the PDFs, but there are no detailed explanations.
+- **Alignment** · Tbilisi State Medical University Faculty of Pharmacy
+- **Access** · Public
+- **Limitations** · Some legacy questions and treatment framing may be outdated; check modern sources for clinical application. PDF typography is uneven.
+- **Verified** · 2026-12-23. Opened university department index and all three original PDF tests; read early PK, CNS-drug and pharmacotherapy sections.
+- **Links** · [Main resource](<https://tsmu.edu/ts/content.php?aid=202&bid=204&cid=0&did=0&eid=0&id=3&lang=en>) · [Pharmacology I tests](<https://tsmu.edu/ts/images/file/1591876771Pharmacy_pharmacology1tests.pdf>) · [Pharmacology II tests](<https://tsmu.edu/ts/images/file/1591876933Pharmacy_pharmacology2tests.pdf>) · [Pharmacotherapy tests](<https://tsmu.edu/ts/images/file/1591877064Pharmacy_pharmacotherapytests.pdf>)
+- #pharmacology #exams #static
+
+^tsmu-pharmacy-pharmacology-test-bank
+
+### University of Basrah Problems in Medical Pharmacology
+
+- **Tier B · Level 4** · Case-based pharmacology problem collection
+- **Creator** · Department of Pharmacology, University of Basrah College of Medicine · Iraq
+- **Subjects** · Pharmacology, Pharmacokinetics, Drug Interactions, Toxicology, Therapeutics
+- **Contents** · An 18-page faculty-created set of at least 64 problems spanning toxicity assessment, PK calculations, drug interactions, autonomic and CNS pharmacology, cardiovascular agents and antimicrobials. Problem 8 supplies IV and oral concentration-time datasets for half-life, volume, bioavailability and clearance calculations.
+- **Answers** · Most cases give learning prompts rather than worked answers; PK problem 8 gives formulas and plotting guidance.
+- **Alignment** · University of Basrah medical pharmacology course; useful supplementary pharmacy practice
+- **Access** · Public
+- **Limitations** · Prepared in 2013; clinical treatment cases are historical and must be checked against current guidance. Short collection without a full answer key.
+- **Verified** · 2026-12-23. Opened original university PDF and inspected toxicity problems, the quantitative PK dataset and later antimicrobial cases.
+- **Links** · [Main resource](<https://faculty.uobasrah.edu.iq/uploads/teaching/1687894157.pdf>)
+- #pharmacology #static
+
+^basrah-medical-pharmacology-problems
+
+
 ### Leiden Teaching Resource Centre Pharmacology
 
 - **Tier A · Level 5–6** · Clinical pharmacology lessons and case-based practice

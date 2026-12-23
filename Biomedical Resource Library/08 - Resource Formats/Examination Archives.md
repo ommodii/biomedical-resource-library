@@ -25,4 +25,26 @@ Includes institution-released past papers and official exam sample collections.
 - [[PEBC#^pebc-evaluating-official|PEBC Pharmacist Evaluating Examination samples]] · Tier B · Level 5–6
 - [[NAPLEX#^rxboardprep-naplex-free|RxBoardPrep Free NAPLEX Mocks]] · Tier B · Level 6
 
+- [[COMLEX#^mockdocs-arcom|MockDocs osteopathic student question bank]] · Tier A · Level 5
+
+- [[MCAT#^premier-mcat-free-bank|Premier MCAT Prep free question bank]] · Tier A · Level 4
+
+- [[Biochemistry#^cmu-rule-biochem-03231|CMU 03-231 Biochemistry I Archive]] · Tier A · Level 3
+
+- [[Immunology#^davidson-immunology-exams|Davidson College Immunology Past Examinations]] · Tier A · Level 3–5
+
+- [[Biochemistry#^ignou-biochem-exam-archive|IGNOU BSc Biochemistry Past Papers]] · Tier A · Level 2–3
+
+- [[Clinical Medicine#^amsa-public-osce-stations|AMSA Med Ed Public OSCE Stations]] · Tier B · Level 5–6
+
+- [[Pharmaceutical Calculations#^pharmaceutical-calculations-hub|Pharmaceutical Calculations Hub]] · Tier A · Level 4
+
+- [[Other Examination Resources#^medshake-french-pharmacy-internat|MedShake French Pharmacy Internat Annales]] · Tier A · Level 5
+
+- [[PharmD Resources#^lyon1-pharmacy-exam-annals|Lyon 1 Pharmacy Examination Annals]] · Tier A · Level 4
+
+- [[Pharmacology#^mit-20201-mechanisms-drug-actions|MIT 20.201 Mechanisms of Drug Actions]] · Tier S · Level 5
+
+- [[Pharmacology#^tsmu-pharmacy-pharmacology-test-bank|Tbilisi State Medical University Pharmacy Pharmacology Test Bank]] · Tier A · Level 4
+
 [[00 - Master Index|Master Index]]

@@ -4,6 +4,8 @@
 
 **Follow-up:** Toronto student OSCE guides, Loyola pulmonary cases with linked answers and Semmelweis's two-semester public pathology slide index were added after this snapshot. The thinner subjects and examinations identified below remain the current priority; see [[Checkpoint]].
 
+**Phase II update:** [[12 - Phase II Discoveries|Twenty-five additions]] improve COMLEX, MCAT, Step 1, physiology, biochemistry, immunology, PK and pharmacy examination coverage. The strongest structural gain is Open Michigan's 23-sequence M1/M2 curriculum. Free registration limits apply to some large advertised question banks, and the new Indian and French past-paper archives are static practice. PEBC and NAPLEX remain priority gaps.
+
 | Area | Verified coverage and thinner areas |
 | --- | --- |
 | MCAT | Kentucky M-CATS peer seminars, MCAT Study's live all-section bank and a 465-page author-shared OpenReview book. Six Bio/Biochem passages appeared in the selector. The app credits AI authorship. OpenReview's separate online bank remains unverified. |

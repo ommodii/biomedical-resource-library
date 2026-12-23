@@ -27,6 +27,16 @@ Includes selectable, reveal-answer and generated problem collections. The final 
 - [[NAPLEX#^rxboardprep-naplex-free|RxBoardPrep Free NAPLEX Mocks]] · Tier B · Level 6
 - [[PLAB and UKMLA#^ukmedpractice-public-plab|UKMedPractice public PLAB 1 topics]] · Tier B · Level 6
 
+- [[COMLEX#^mockdocs-arcom|MockDocs osteopathic student question bank]] · Tier A · Level 5
+- [[Other Examination Resources#^simplemed-plus-free|SimpleMed+ free preclinical quizzes]] · Tier A · Level 5
+- [[USMLE Step 1#^abeerlearns-step1|abeerlearns USMLE Step 1 question bank]] · Tier A · Level 5
+- [[Other Examination Resources#^lucan-med-sba|Lucan medical SBA bank]] · Tier A · Level 5–6
+- [[MCAT#^premier-mcat-free-bank|Premier MCAT Prep free question bank]] · Tier A · Level 4
+- [[Biochemistry#^cmu-rule-biochem-03231|CMU 03-231 Biochemistry I Archive]] · Tier A · Level 3
+- [[Physiology#^physio-mcq-physiotherapy|Physio MCQ physiotherapy question bank]] · Tier A · Level 3–6
+- [[Pharmaceutical Calculations#^pharmaceutical-calculations-hub|Pharmaceutical Calculations Hub]] · Tier A · Level 4
+- [[Other Examination Resources#^medshake-french-pharmacy-internat|MedShake French Pharmacy Internat Annales]] · Tier A · Level 5
+
 ## Interactive lessons with checkpoints
 
 - [[Anatomy and Histology#^ou-histology-course|Histology, Microscopy, Anatomy and Disease]] · Tier A · Level 2–4

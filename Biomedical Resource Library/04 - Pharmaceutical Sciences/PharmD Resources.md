@@ -4,6 +4,39 @@
 
 ## Verified resources
 
+### Lyon 1 Pharmacy Examination Annals
+
+- **Tier A · Level 4** · University pharmacy past-examination archive
+- **Creator** · Université Claude Bernard Lyon 1 Library · France
+- **Subjects** · Pharmacology, Pharmacokinetics, Medicinal Chemistry, Pharmaceutics, Pharmacy Examinations
+- **Contents** · Multi-year pharmacy examination compilations spanning DFGSP and DFASP years. Sampled 2022–23 DFGSP2 compilation includes a quantitative pharmacokinetics problem, and 2024–25 DFGSP2 and 2023–24 DFASP1 compilations are available as large original PDFs.
+- **Answers** · Exam questions are available; systematic answer keys were not confirmed.
+- **Alignment** · French university pharmacy curriculum, DFGSP and DFASP
+- **Access** · Public
+- **Limitations** · French language. Large PDFs, approximately 30–33 MB in sampled years. Some subjects may be absent when papers were not deposited.
+- **Verified** · 2026-12-23. Opened university library exam index; confirmed three original pharmacy PDF endpoints return HTTP 200 application/pdf and inspected a pharmacokinetics question in the 2022–23 DFGSP2 volume.
+- **Links** · [Main resource](<https://portaildoc.univ-lyon1.fr/les-collections/bibliotheque-en-ligne/sujets-dexamen>) · [DFGSP2 2024–25 PDF](<https://bibnum.univ-lyon1.fr/nuxeo/nxfile/default/532e8aab-008f-451f-8d5b-9800ae1ecdc6/file%3Acontent/Annales_Pharmacie_2024-2025_DFGSP2.pdf>) · [DFASP1 2023–24 PDF](<https://bibnum.univ-lyon1.fr/nuxeo/nxfile/default/96f9904e-8eeb-4c01-bc79-f39fe5f44bd0/file%3Acontent/Annales_Pharmacie_2023-2024_DFASP1.pdf>) · [DFGSP2 2022–23 PDF](<https://bibnum.univ-lyon1.fr/nuxeo/nxfile/default/ad7ec74a-0d8c-4ee3-9c77-bd12042f1974/file%3Acontent/Annales_Pharmacie_2022-2023_DFGSP2.pdf>)
+- #pharmd-resources #exams #static
+
+^lyon1-pharmacy-exam-annals
+
+### RecNotes PharmD Subject Question Banks
+
+- **Tier B · Level 4** · Student-contributed subject question collections
+- **Creator** · RecNotes contributors · India
+- **Subjects** · Pharmacology, Pharmacokinetics, Biopharmaceutics, Therapeutics
+- **Contents** · Long, freely readable question lists aligned to Indian PharmD years and subjects. Sampled Pharmacology I bank spans general pharmacology, autonomic drugs, cardiovascular drugs, CNS drugs, respiratory drugs, hormones and autacoids. Sampled biopharmaceutics and pharmacokinetics bank spans absorption, distribution, elimination, compartment models and nonlinear PK.
+- **Answers** · Sampled subject banks list prompts without answer keys or explanations.
+- **Alignment** · Indian PharmD subject examinations
+- **Access** · Public
+- **Limitations** · The broader site contains empty category pages and an ebook library with unclear rights; use the direct original question-bank pages only. Quality of submitted material varies.
+- **Verified** · 2026-12-23. Opened and read substantial sections of the Pharmacology I and Biopharmaceutics and Pharmacokinetics question-bank pages, including numbered topic questions.
+- **Links** · [Main resource](<https://recnotes.com/pharmacology-i-question-bankcomplete-syllabus/>) · [Biopharmaceutics and pharmacokinetics question bank](<https://recnotes.com/biopharmaceuticspharmacokinetics-question-bank/>)
+- #pharmd-resources #static
+
+^recnotes-pharmd-question-banks
+
+
 ### Carewell Pharma B.Pharm Notes
 
 - **Tier A · Level 3–5** · Independent semester-organized pharmacy notes

@@ -6,6 +6,39 @@ Use verified sources for review and experimental practice. Kentucky M-CATS has p
 
 ## Verified resources
 
+### Premier MCAT Prep free question bank
+
+- **Tier A · Level 4** · Free registration MCAT passage and discrete question bank
+- **Creator** · Premier MCAT Prep · United States
+- **Subjects** · Biology and biochemistry, Chemistry and physics, Psychology and sociology, CARS
+- **Contents** · The provider lists 3,889 questions in 589 sets, including 339 passages. Its breakdown reports 1,295 Biology/Biochemistry questions. A free half-length diagnostic and one 230-question full-length exam are also advertised.
+- **Answers** · Four public samples show full reasoning, choice-by-choice explanations and figures for science answers.
+- **Alignment** · MCAT, unofficial
+- **Access** · Free registration
+- **Limitations** · The full bank requires a free account, which was not created. Volume and free access are provider claims confirmed only by its own public pages. Additional full-length exams and AI tutor cost money.
+- **Verified** · 2026-12-22; opened question-bank landing page and inspected its Biology/Biochemistry population-genetics item, choices, detailed answer reasoning and explanatory figure. Followed launch link to the JavaScript app landing page.
+- **Links** · [Main resource](<https://premierexamprep.com/mcat/question-bank>) · [Biology and biochemistry selection](<https://premierexamprep.com/mcat/question-bank?book=biochemistry>) · [QBank app](<https://mcat.premierexamprep.com/>)
+- #mcat #interactive #exams
+
+^premier-mcat-free-bank
+
+### StudyStore MCAT topic question collection
+
+- **Tier A · Level 4** · Static MCAT topic practice with concept primers
+- **Creator** · StudyStore · Independent
+- **Subjects** · Biochemistry, Metabolism, Genetics, Physiology, MCAT
+- **Contents** · 797 free original questions across 91 topic pages; the Bio/Biochem index includes enzyme inhibition, amino-acid titration, metabolism, molecular biology, genetics, immunity and physiology.
+- **Answers** · Each inspected topic question has a key and an explanation, with calculations and explicit reasoning in the enzyme-inhibition set.
+- **Alignment** · MCAT content categories, unofficial
+- **Access** · Public
+- **Limitations** · The inspected free sets are small topic drills, mostly discrete questions. Separate packs and bundles are paid. MCAT passage practice is limited compared with dedicated passage banks.
+- **Verified** · 2026-12-22; opened full 91-topic index and the eight-question enzyme inhibition set, checking multiple kinetics calculations, choices, answer keys and explanations.
+- **Links** · [Main resource](<https://www.studystore.co/practice/>) · [Enzyme inhibition and allostery](<https://www.studystore.co/practice/1a-enzyme-inhibition-allosteric-regulation>)
+- #mcat #static #notes
+
+^studystore-mcat-practice
+
+
 ### MCAT Study by TAziz05
 
 - **Tier A · Level 4** · Open-source interactive question bank on GitHub Pages
