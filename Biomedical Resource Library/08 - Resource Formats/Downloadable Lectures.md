@@ -11,4 +11,6 @@ These collections provide legitimate video file downloads. Verification method a
 
 - [[Metabolism and Enzymology#^nptel-iitm-biochemistry|NPTEL Biochemistry, IIT Madras]] · Tier A · Level 3–4
 
+- [[Biology#^mit-701sc-fundamentals-biology-practice|MIT 7.01SC Fundamentals of Biology Practice Course]] · Tier S · Level 2–5
+
 [[00 - Master Index|Master Index]]

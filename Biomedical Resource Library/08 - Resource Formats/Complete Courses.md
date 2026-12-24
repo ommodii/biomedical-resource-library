@@ -54,4 +54,6 @@ Includes full courses and sequenced modules. Each entry describes its actual cov
 
 - [[Clinical Medicine#^ghana-emergency-medicine-collaborative|Ghana Emergency Medicine Collaborative Open Curriculum]] · Tier A · Level 5–7
 
+- [[Biology#^mit-701sc-fundamentals-biology-practice|MIT 7.01SC Fundamentals of Biology Practice Course]] · Tier S · Level 2–5
+
 [[00 - Master Index|Master Index]]

@@ -26,4 +26,6 @@
 
 - [[Microbiology#^calicut-bsc-medical-microbiology-exams|University of Calicut BSc Medical Microbiology Exam Scans]] · Tier B · Level 3–4
 
+- [[Biology#^practise-ground-biology-weekly-quizzes|The Practise Ground Biology Weekly Recall Quizzes]] · Tier A · Level 2–3
+
 [[00 - Master Index|Master Index]]
