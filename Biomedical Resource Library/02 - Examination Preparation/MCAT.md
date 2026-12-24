@@ -6,6 +6,23 @@ Use verified sources for review and experimental practice. Kentucky M-CATS has p
 
 ## Verified resources
 
+### Tutor STEM Free MCAT Biology, Biochemistry and General Chemistry PDFs
+
+- **Tier A · Level 2–5** · Publisher-written downloadable MCAT science question PDFs
+- **Creator** · Tutor STEM Canada · Canada
+- **Subjects** · Biology, Biochemistry, General Chemistry, Cell biology, Molecular biology, Metabolism
+- **Contents** · Three distinct original public PDFs, each with exactly 100 numbered multiple-choice questions and answers: Biology (46 pages), Biochemistry (43) and General Chemistry (53), for 300 numbered items total. Primarily discrete factual and conceptual practice transferable to DAT biology/general chemistry; not a substitute for MCAT passage reasoning.
+- **Answers** · Sampled questions have answer labels and explanatory paragraphs. Updated full walkthroughs are advertised with paid packages and are excluded.
+- **Alignment** · MCAT B/B and C/P foundations; DAT Biology and General Chemistry transfer.
+- **Access** · Public publisher PDFs without registration via MCAT page.
+- **Limitations** · The publisher DAT page mislabeled download links: its purported DAT Biology 100 PDF leads to MCAT General Chemistry, and other DAT science links repeat MCAT files. Use the MCAT page originals. No organic chemistry PDF was verified. 300 numbered items are not an audited cross-PDF unique-stem count.
+- **Verified** · 2026-12-23. Opened three distinct original publisher PDFs; programmatically extracted all pages and found labels 1–100 in each. Sampled questions and answer paragraphs in Biology and General Chemistry.
+- **Links** · [Main resource](<https://tutorstem.ca/mcat>) · [100 Biology questions PDF](<https://img1.wsimg.com/blobby/go/e8a2f392-649c-4c2d-8055-c57328a63ece/downloads/Free%20MCAT%20Biology%20Questions%20and%20Answers.pdf>) · [100 Biochemistry questions PDF](<https://img1.wsimg.com/blobby/go/e8a2f392-649c-4c2d-8055-c57328a63ece/downloads/Free%20MCAT%20Biochemistry%20Questions%20and%20Answers.pdf>) · [100 General Chemistry questions PDF](<https://img1.wsimg.com/blobby/go/e8a2f392-649c-4c2d-8055-c57328a63ece/downloads/Free%20MCAT%20General%20Chemistry%20Questions%20and%20Answ.pdf>)
+- #mcat #static #exams
+
+^tutorstem-mcat-bio-biochem-genchem-pdfs
+
+
 ### OpenMCAT GitHub Question Banks
 
 - **Tier A · Level 5** · Open-source MCAT practice app with bundled original banks

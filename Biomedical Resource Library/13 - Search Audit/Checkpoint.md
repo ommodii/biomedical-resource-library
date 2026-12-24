@@ -1,30 +1,30 @@
 # Checkpoint
 
-**Status:** Phase II intensive examination discovery active
+**Status:** Intensive examination and DAT/cDAT discovery active
 **Updated:** 2026-12-23
 
 ## Anti-premature-completion audit for the current phase
 
-**Current verified unique resources:** 138: **16 Tier S, 103 Tier A, 19 Tier B**; **119 Tier S/A**. The original 86 and four pending-lead follow-ups are preserved. Extended Phase II has added 48; this examination-focused phase has added **17** (4 Tier S, 12 Tier A, 1 Tier B). The new intensive-phase targets of 60–100 practice resources, 25 interactive collections, 15 MCAT-relevant, 15 Step 1/COMLEX-relevant, 20 undergraduate archives and five new Tier S candidates remain **open**. No target has been treated as an inclusion quota. The earlier broad Phase II target of 50–100 additions remains open at 48; its five-S target is met at eight.
+**Current verified unique resources:** 147: **18 Tier S, 109 Tier A, 20 Tier B**; **127 Tier S/A**. The original 86 and four pending-lead follow-ups are preserved. Extended Phase II has added **57**, meeting its earlier 50-resource minimum; the examination-focused phase has added **26** since the 121-resource start (six Tier S). The current 60–100 new examination resources and 25 new interactive collections targets remain **open**. The five-new-S investigation target is met. DAT/cDAT is newly prioritized: **five** directly verified DAT collections plus transferred foundational science resources; its 15–25 substantial DAT-relevant discovery aim remains open. No quota has lowered inclusion standards.
 
 | Audit point | Verified state |
 | --- | --- |
-| Coverage across subjects and exams | All named areas have been investigated. This pass improves MCAT B/B and C/P, Step 1, COMLEX/OMM, biochemistry, organic and general chemistry, and human physiology. MCAT P/S and full-length public exams, foundational immunology practice, PEBC and NAPLEX remain thin. New physics and chemistry exam archives improve MCAT C/P transfer. [[Coverage Matrix]] |
-| Discovery strategies attempted | Direct exam searches; course-code university archives; original GitHub datasets and deployed apps; student society links; international and historical course pages; adjacent-course recursion from UW PBIO 376 to PBIO 375. Full stems/keys were sampled for retained entries. [[Phase II Intensive MCAT Search]], [[Phase II Intensive Step1 Search]], [[Phase II Intensive Undergrad Search]], [[Phase II Intensive Root Search]] |
-| Mandatory obscure-resource second pass | Completed for the original investigation. The current phase also completed a distinct GitHub/student/legacy pass, with additional possible leads still open. |
-| Promising indirect leads | ZNU Med Recall exposes 1,139 distinct exact texts but authorship of exam-style items is unclear; FMU quiz exposes 3,112 distinct texts yet its past-paper permissions are unresolved; Pagine lists 1,840 MCAT slots but only 877 unique stems and weak question depth; FlashTrack and IvyMed advertise larger MCAT banks behind unverified access; Rxpid quizzes lack a surfaced question page; Just Another Exam and WozPrep need full practice verification. [[Pending Investigation]] |
-| Underrepresented platforms | Legitimate public cloud question sets, openly licensed interactive datasets, direct mobile question apps and university archive file stability. |
-| Practice volume | Exact source-audited item slots: TebScribe 902, OpenMCAT 300, QLearn Step 1 48 and QLearn COMLEX 42. Texas A&M general chemistry lists 32 exam forms, UW PBIO has 18 exams/keys, WVU organic 28 indexed exam forms, UW–Eau Claire biochemistry 13 old plus three current exams, CCBC physics 11 exam/solution pairs, and Syracuse physics five exam/solution pairs. Cross-site question overlap and other unique totals are not audited. [[15 - Top 25 Examination Practice Resources]] |
+| Coverage across every major subject and exam | MCAT B/B and C/P, DAT Biology/General Chemistry/Organic Chemistry, cDAT Biology/General Chemistry, Step 1, COMLEX Level 1, prerequisite biochemistry, physiology, genetics, organic/general chemistry and physics now have direct practice. MCAT P/S, full-length passage-based MCAT exams, DAT comprehensive science forms with independently audited whole banks, foundational immunology and microbiology, PEBC and NAPLEX remain thinner. [[Coverage Matrix]] |
+| Discovery strategies attempted | Pending-lead recursion; exam-specific queries; original university course-code archives; original student and GitHub apps; public social/student-society links; international and historical university servers; direct PDF and JSON question counts; DAT/cDAT site-specific and transferable biology/chemistry searches; browser testing of actual DAT forms and answer feedback. Source-level audits record each route. |
+| Mandatory obscure-resource second pass | Completed for the original investigation. Distinct current passes also followed GitHub projects, student DAT posts, old department sites and mislabeled publisher downloads. Additional DAT creator-linked and Canadian predental society searches remain useful. |
+| Promising indirect leads | ZNU Med Recall and FMU quiz have rich but unresolved exam-question provenance; FlashTrack, IvyMed, Just Another Exam and DAT QVault need full free-access verification; DAT TRAIN's 1,144-item science-bank claim and WPE's cross-set uniqueness need dataset review. [[Pending Investigation]] |
+| Underrepresented subjects and platforms | DAT/cDAT student-created original mocks, MCAT experimental passages and P/S, biology immunology/microbiology question depth, public cloud banks with clear rights, and independent full exam simulations remain scarce. |
+| Practice volume | Exact source-audited records: Master Student DAT 790 slots/778 distinct exact stems; TebScribe MCAT 902, OpenMCAT 300, QLearn Step 1 48 and COMLEX 42. EnterMedSchool advertises 73 decks and 3,357 questions, but five subject subtotals sum to 3,147; one 39-question deck and its keyed printable guide were opened. Other scope and publisher-count boundaries appear in [[15 - Top 25 Examination Practice Resources]]. |
 
-The next five search actions are:
+The next five investigation actions are:
 
-1. Verify MCAT full-length exam sessions at Just Another Exam and FlashTrack without assuming the advertised bank is open.
-2. Audit MCAT P/S and experimental passage sources through premedical societies and original GitHub datasets.
-3. Seek additional university microbiology, immunology, cell biology and general chemistry exam archives, opening actual files and keys.
-4. Trace Step 1 and COMLEX formative assessments through medical student societies and official school sites; record item counts and access gates.
-5. Investigate pharmacy calculations, PEBC and NAPLEX original practice collections, and recheck the provenance-limited ZNU/FMU leads only through lawful publisher evidence.
+1. Search Canadian predental societies and original student repositories for full cDAT Biology and General Chemistry mocks, opening actual questions.
+2. Audit independent DAT Biology banks and full Natural Sciences forms for answer feedback, unique stems, and no-account access.
+3. Pursue DAT-relevant introductory biology, cell biology, genetics and chemistry university assessments with original exam/key files.
+4. Resume MCAT passage-based B/B and C/P, Step 1/COMLEX preclinical, and PEBC/NAPLEX original practice searches according to the revised 25/25/25/20/5 allocation.
+5. Recheck open DAT leads and provenance-limited ZNU/FMU questions only with publisher evidence; then refresh counts, crosslinks and GitHub Pages after the next verified batch.
 
-[[14 - Examination Practice Index|Examination Practice Index]], [[15 - Top 25 Examination Practice Resources|Top 25 Examination Practice Resources]] and [[16 - Undergraduate to MCAT to Step 1 — Practice Progression|Practice Progression]] are available as working views. They do not close the discovery phase.
+[[14 - Examination Practice Index|Examination Practice Index]], [[DAT and cDAT]], [[15 - Top 25 Examination Practice Resources|Top 25 Examination Practice Resources]] and [[16 - Undergraduate to MCAT to Step 1 — Practice Progression|Practice Progression]] are active views. They do not close discovery.
 
 ## Pending-lead follow-up audit
 

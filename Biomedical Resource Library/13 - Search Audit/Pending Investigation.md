@@ -49,3 +49,10 @@ Observed 2026-12-22. This is a follow-up ledger. Its verified additions are now 
 
 - [Pagine MCAT](https://www.pagineapp.com/mcat) advertises eight 230-question full exams. A direct audit of its eight public data files found 1,840 slots but only 877 distinct stems, mostly elementary standalone science. Excluded for question quality and duplication.
 - AIIMS Kalyani NDLI MBBS archive lists papers but sampled PDF.js did not expose full paper text; KUHS host timed out. They remain uncounted.
+
+## DAT and cDAT leads
+
+- [DAT QVault](https://www.datqvault.com/home) says Biology Test 1 is free, but its section drill repeats those trial questions. Check complete signed-out test and answer review before counting; paid broader bank excluded.
+- [DAT TRAIN](https://www.dattrain.com/biology) public beta has a working 40-question form; publisher claims 1,144 science items including 600 Biology. Both the 40-question Biology and 100-question timed Natural Sciences forms opened with actual items, but the full bank and cross-form uniqueness remain unaudited.
+- [Williams Physics Education](https://www.williamsphysics.co.uk/prof/dat/assessments) has 360 science question slots across 15 sets; actual cross-set unique count and end-of-test explanation flow remain to be audited.
+- [Tutor STEM DAT page](https://tutorstem.ca/dat) mislabels science downloads, sending its DAT Biology and General Chemistry labels to MCAT General Chemistry and Biochemistry PDFs. Those three distinct MCAT PDFs are counted once under MCAT, not as DAT publications.

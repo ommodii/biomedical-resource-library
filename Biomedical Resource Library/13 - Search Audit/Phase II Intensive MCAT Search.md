@@ -38,3 +38,9 @@ Checked 2026-12-23. Compared candidates with canonical MCAT entries (TAziz05, M-
 - MIT OpenCourseWare introductory biology exams were excluded under original instructions despite accessible keys.
 
 - [University of Delaware Sametz CHE 321](https://www1.udel.edu/chem/sametz/321Fall09/321-09.html) adds a distinct Organic I archive: seven linked 2007–08 old exams, six 2009 exam-key versions, and two original problem packets with separate keys. Opened 4-page 2007 Exam 1 and 6-page Exam 2 scans and a 4-page practice packet; visually checked first and marked-answer pages of Exam 1. Retained A for MCAT C/P prerequisite transfer.
+
+## Fifth pass: peer mock and experimental biology assessment
+
+- Premedical society searches found external prep links, paid partnerships, campus mock-test events using bring-your-own commercial exam, and advice. None exposed an original full MCAT mock with signed-out question access.
+- [Davidson Bio 304 Molecular Biology](https://bio.davidson.edu/courses/molbio/) indexes exams across eight cohorts from 1997 to 2010. Opened original [2005 Exam 1](https://bio.davidson.edu/molecular/Exams/2005/MolExam1_05.PDF) and [key](https://bio.davidson.edu/molecular/Exams/2005/MolExam1_key05.PDF), plus [Exam 2 key](https://bio.davidson.edu/courses/molbio/Exams/2005/MolExam2_Key_005.pdf). Verified real Northern-blot evidence interpretation, protein-gel molecular-weight graphing and experimental-control prompts with instructor answers. Some figure-bearing PDFs are explicitly access-restricted and several historic links are uneven; only verified public files support the Tier A entry. Exact full accessible-exam count remains unknown.
+- [Maryland Kahn biochemistry prior exams](https://www.biochem.umd.edu/kahn/previous_exams/) surfaced in enzyme-kinetics searches but is already canonical and was not duplicated.

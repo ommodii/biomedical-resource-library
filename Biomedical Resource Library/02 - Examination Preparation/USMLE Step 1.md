@@ -4,6 +4,23 @@
 
 ## Verified resources
 
+### Argonaut Free Step 1 Questions and Practice Test
+
+- **Tier A · Level 6** · Original Step 1 vignette collection with practice simulator
+- **Creator** · Argonaut QBanks editorial team · United Kingdom
+- **Subjects** · Biochemistry, Microbiology, Pathology, Physiology, Pharmacology, Genetics, Organ systems
+- **Contents** · 98 publicly readable Step 1 questions across 18 organ systems, including 58 past daily challenges. Each has a stand-alone answer page; a free test interface offers 5, 10 or 20-question mixed or subject blocks in tutor or timed mode. The paid 1,090-question bank is separate and not counted.
+- **Answers** · Sampled full explanation explains the correct biochemical mechanism and each distractor, plus an educational objective.
+- **Alignment** · USMLE Step 1 mechanism and clinical-vignette practice.
+- **Access** · No account for free questions or sample test. Optional paid full bank and account features are excluded.
+- **Limitations** · The 98 free questions are a limited subset of a commercial bank; test scoring was not completed in sampled access. Question totals and clinician review are publisher-reported; representative complete items were independently opened.
+- **Verified** · 2026-12-23. Opened free index listing 98 questions, original-writing statement and test controls; read full fat-soluble-vitamin clinical vignette with answer and option-by-option rationale.
+- **Links** · [Main resource](<https://argonautusmle.com/free-usmle-step-1-questions>) · [Sample question and explanation](<https://argonautusmle.com/practice-questions/step-1/aq-1055-fat-soluble-vitamins>) · [Free practice test](<https://argonautusmle.com/free-usmle-step-1-practice-test>)
+- #usmle-step-1 #interactive #static
+
+^argonaut-step1-free-questions
+
+
 ### ChoiceHub Medical-School Foundations Practice
 
 - **Tier A · Level 3–6** · Student-written preclinical MCQ collection

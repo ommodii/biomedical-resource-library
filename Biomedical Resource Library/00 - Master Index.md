@@ -1,6 +1,6 @@
 # Biomedical Resource Library
 
-**138 verified resources** · 16 Tier S · 103 Tier A · 19 Tier B
+**147 verified resources** · 18 Tier S · 109 Tier A · 20 Tier B
 [[01 - Start Here|Start Here]] · [[12 - Hidden Gems|Hidden Gems]] · [[12 - Phase II Discoveries|Phase II Discoveries]] · [[14 - Examination Practice Index|Examination Practice Index]] · [[15 - Top 25 Examination Practice Resources|Top 25 Practice]] · [[16 - Undergraduate to MCAT to Step 1 — Practice Progression|Practice Progression]] · [[Checkpoint|Search status and audit]]
 
 ## Strong starting points
@@ -19,7 +19,7 @@
 
 | Area | Pages |
 | --- | --- |
-| Examination preparation | [[MCAT]], [[USMLE Step 1]], [[USMLE Step 2]], [[COMLEX]], [[PEBC]], [[NAPLEX]], [[PLAB and UKMLA]], [[Other Examination Resources]] |
+| Examination preparation | [[MCAT]], [[DAT and cDAT]], [[USMLE Step 1]], [[USMLE Step 2]], [[COMLEX]], [[PEBC]], [[NAPLEX]], [[PLAB and UKMLA]], [[Other Examination Resources]] |
 | Biomedical sciences | [[Biology]], [[Cell and Molecular Biology]], [[Genetics]], [[Biochemistry]], [[Metabolism and Enzymology]], [[Immunology]], [[Microbiology]], [[Physiology]], [[Anatomy and Histology]], [[Neuroscience]], [[Developmental Biology]] |
 | Pharmaceutical sciences | [[PharmD Resources]], [[Pharmacology]], [[Pharmacokinetics]], [[Pharmacodynamics]], [[Medicinal Chemistry]], [[Pharmaceutical Calculations]], [[Pharmaceutics and Therapeutics]], [[Pharmacogenomics]] |
 | Medical sciences | [[Preclinical Medicine]], [[Pathology and Pathophysiology]], [[Organ Systems]], [[Clinical Medicine]] |
