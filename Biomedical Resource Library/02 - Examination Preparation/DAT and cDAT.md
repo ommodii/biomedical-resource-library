@@ -6,6 +6,23 @@ American DAT biology, general chemistry and organic chemistry practice, with Can
 
 ## Verified resources
 
+### Kenz Test Prep DAT Science Chapter Quizzes
+
+- **Tier S · Level 2–5** · DAT and OAT science chapter quiz and study-summary ecosystem
+- **Creator** · Kenz Test Prep independent education team · United States
+- **Subjects** · DAT Biology, DAT General Chemistry, DAT Organic Chemistry, Canadian DAT Biology, Canadian DAT General Chemistry, Cell biology, Genetics, Human physiology, Immunology, Organic reaction mechanisms
+- **Contents** · Thirty public science question chapters and corresponding review-summary chapters: ten Biology, ten General Chemistry, ten Organic Chemistry. Direct browser DOM audit of all 30 question pages found 61 timed quiz forms and 1,078 question positions (394 Biology, 284 General Chemistry, 400 Organic Chemistry). Sampled five-choice Biology and Organic Chemistry items. The linked study summaries include substantial diagrams and detailed concept explanations.
+- **Answers** · Quiz pages state that See Result marks answers and shows explanations. Opened and started the 16-item Nervous System form and read its five-choice first item; the end-of-form scoring/review route was not completed. The sampled Organic Chemistry page embeds full solution text and distractor explanations.
+- **Alignment** · American DAT Biology, General Chemistry and Organic Chemistry; Biology and General Chemistry also transfer to cDAT and foundational MCAT B/B and C/P.
+- **Access** · All 30 question pages fetched in a normal browser without signup; the separate lab subdomain hosts open chapter summaries. Some automated text clients encounter an anti-bot interstitial on the quiz domain.
+- **Limitations** · Question positions are exact DOM counts, not audited unique items: 19 image-only question elements have no extractable prompt text and some generic stems recur with potentially different figures. Test quality and complete score-review flow were sampled, not comprehensively graded. The AI Tutor is optional and daily-limited.
+- **Verified** · 2026-12-23. Browser opened and parsed all 30 public chapter quiz pages (HTTP 200), counted 61 actual forms and 1,078 question elements, opened a five-choice Nervous System form, and inspected solution-bearing Organic Chemistry pages. Opened linked Biology, General Chemistry and Organic Chemistry review summaries and creator About page.
+- **Links** · [Main resource](<https://kenztestprep.com/i-cellq-2/>) · [Biology quiz index](<https://kenztestprep.com/biology-questions/>) · [General Chemistry quiz index](<https://kenztestprep.com/chemistry-questions/>) · [Organic Chemistry quiz index](<https://kenztestprep.com/organic-chemistry-questions/>) · [Study summaries](<https://lab.kenztestprep.com/i-cells/>)
+- #dat-and-cdat #interactive #exams #notes
+
+^kenz-dat-science-chapter-quizzes
+
+
 ### Williams Physics Education DAT Science Assessments
 
 - **Tier A · Level 2–5** · Independent DAT topic test and worked-solution hub

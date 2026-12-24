@@ -69,6 +69,8 @@ Includes selectable, reveal-answer and generated problem collections. The final 
 
 - [[Biology#^practise-ground-biology-weekly-quizzes|The Practise Ground Biology Weekly Recall Quizzes]] · Tier A · Level 2–3
 
+- [[DAT and cDAT#^kenz-dat-science-chapter-quizzes|Kenz Test Prep DAT Science Chapter Quizzes]] · Tier S · Level 2–5
+
 ## Interactive lessons with checkpoints
 
 - [[Anatomy and Histology#^ou-histology-course|Histology, Microscopy, Anatomy and Disease]] · Tier A · Level 2–4

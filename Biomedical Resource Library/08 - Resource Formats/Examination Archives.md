@@ -100,4 +100,6 @@ Includes institution-released past papers and official exam sample collections.
 
 - [[Biology#^practise-ground-biology-weekly-quizzes|The Practise Ground Biology Weekly Recall Quizzes]] · Tier A · Level 2–3
 
+- [[DAT and cDAT#^kenz-dat-science-chapter-quizzes|Kenz Test Prep DAT Science Chapter Quizzes]] · Tier S · Level 2–5
+
 [[00 - Master Index|Master Index]]

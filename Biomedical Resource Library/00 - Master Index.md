@@ -1,6 +1,6 @@
 # Biomedical Resource Library
 
-**151 verified resources** · 19 Tier S · 112 Tier A · 20 Tier B
+**152 verified resources** · 20 Tier S · 112 Tier A · 20 Tier B
 [[01 - Start Here|Start Here]] · [[12 - Hidden Gems|Hidden Gems]] · [[12 - Phase II Discoveries|Phase II Discoveries]] · [[14 - Examination Practice Index|Examination Practice Index]] · [[15 - Top 25 Examination Practice Resources|Top 25 Practice]] · [[16 - Undergraduate to MCAT to Step 1 — Practice Progression|Practice Progression]] · [[Checkpoint|Search status and audit]]
 
 ## Strong starting points

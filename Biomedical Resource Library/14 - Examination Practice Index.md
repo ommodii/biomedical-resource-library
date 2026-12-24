@@ -42,6 +42,7 @@ These are crosslinks to verified canonical entries. Categories overlap; they do 
 ## DAT Biology
 
 - [[DAT and cDAT#^masterstudent-dat-science-tests|Master Student Free DAT Science Practice Tests]] · Tier S
+- [[DAT and cDAT#^kenz-dat-science-chapter-quizzes|Kenz Test Prep DAT Science Chapter Quizzes]] · Tier S
 - [[DAT and cDAT#^dattrain-open-science-practice|DAT TRAIN Open Biology and Natural Sciences Practice]] · Tier A
 - [[DAT and cDAT#^wpe-dat-science-assessments|Williams Physics Education DAT Science Assessments]] · Tier A
 - [[DAT and cDAT#^testpreppal-dat-science-questions|TestPrepPal Free DAT Biology and Chemistry Questions]] · Tier A
@@ -61,6 +62,7 @@ These are crosslinks to verified canonical entries. Categories overlap; they do 
 ## DAT General Chemistry
 
 - [[DAT and cDAT#^masterstudent-dat-science-tests|Master Student Free DAT Science Practice Tests]] · Tier S
+- [[DAT and cDAT#^kenz-dat-science-chapter-quizzes|Kenz Test Prep DAT Science Chapter Quizzes]] · Tier S
 - [[DAT and cDAT#^dattrain-open-science-practice|DAT TRAIN Open Biology and Natural Sciences Practice]] · Tier A
 - [[DAT and cDAT#^wpe-dat-science-assessments|Williams Physics Education DAT Science Assessments]] · Tier A
 - [[DAT and cDAT#^testpreppal-dat-science-questions|TestPrepPal Free DAT Biology and Chemistry Questions]] · Tier A
@@ -72,6 +74,7 @@ These are crosslinks to verified canonical entries. Categories overlap; they do 
 ## DAT Organic Chemistry
 
 - [[DAT and cDAT#^masterstudent-dat-science-tests|Master Student Free DAT Science Practice Tests]] · Tier S
+- [[DAT and cDAT#^kenz-dat-science-chapter-quizzes|Kenz Test Prep DAT Science Chapter Quizzes]] · Tier S
 - [[DAT and cDAT#^dattrain-open-science-practice|DAT TRAIN Open Biology and Natural Sciences Practice]] · Tier A
 - [[DAT and cDAT#^wpe-dat-science-assessments|Williams Physics Education DAT Science Assessments]] · Tier A
 - [[DAT and cDAT#^testpreppal-dat-science-questions|TestPrepPal Free DAT Biology and Chemistry Questions]] · Tier A
@@ -85,6 +88,7 @@ These are crosslinks to verified canonical entries. Categories overlap; they do 
 ## Canadian DAT
 
 - [[DAT and cDAT#^masterstudent-dat-science-tests|Master Student Free DAT Science Practice Tests]] · Tier S
+- [[DAT and cDAT#^kenz-dat-science-chapter-quizzes|Kenz Test Prep DAT Science Chapter Quizzes]] · Tier S
 - [[DAT and cDAT#^dattrain-open-science-practice|DAT TRAIN Open Biology and Natural Sciences Practice]] · Tier A
 - [[DAT and cDAT#^wpe-dat-science-assessments|Williams Physics Education DAT Science Assessments]] · Tier A
 - [[DAT and cDAT#^testpreppal-dat-science-questions|TestPrepPal Free DAT Biology and Chemistry Questions]] · Tier A
@@ -102,6 +106,7 @@ These are crosslinks to verified canonical entries. Categories overlap; they do 
 
 - [[Biology#^entermedschool-open-question-decks|EnterMedSchool Open Question Deck Library]] · Tier S
 - [[DAT and cDAT#^masterstudent-dat-science-tests|Master Student Free DAT Science Practice Tests]] · Tier S
+- [[DAT and cDAT#^kenz-dat-science-chapter-quizzes|Kenz Test Prep DAT Science Chapter Quizzes]] · Tier S
 - [[DAT and cDAT#^dattrain-open-science-practice|DAT TRAIN Open Biology and Natural Sciences Practice]] · Tier A
 - [[DAT and cDAT#^wpe-dat-science-assessments|Williams Physics Education DAT Science Assessments]] · Tier A
 - [[DAT and cDAT#^testpreppal-dat-science-questions|TestPrepPal Free DAT Biology and Chemistry Questions]] · Tier A
@@ -150,6 +155,7 @@ These are crosslinks to verified canonical entries. Categories overlap; they do 
 
 - [[Biology#^entermedschool-open-question-decks|EnterMedSchool Open Question Deck Library]] · Tier S
 - [[DAT and cDAT#^masterstudent-dat-science-tests|Master Student Free DAT Science Practice Tests]] · Tier S
+- [[DAT and cDAT#^kenz-dat-science-chapter-quizzes|Kenz Test Prep DAT Science Chapter Quizzes]] · Tier S
 - [[DAT and cDAT#^wpe-dat-science-assessments|Williams Physics Education DAT Science Assessments]] · Tier A
 - [[Biomedical Chemistry#^tamu-keeney-chem101102-exams|Texas A&M CHEM 101/102 Keeney-Kennicutt Exam Archive]] · Tier S
 - [[Biomedical Chemistry#^utaustin-laude-ch302-practice|UT Austin Laude CH302 Practice Exams and Quizzes]] · Tier A
@@ -199,6 +205,7 @@ These are crosslinks to verified canonical entries. Categories overlap; they do 
 ## Interactive Question Banks
 
 - [[DAT and cDAT#^masterstudent-dat-science-tests|Master Student Free DAT Science Practice Tests]] · Tier S
+- [[DAT and cDAT#^kenz-dat-science-chapter-quizzes|Kenz Test Prep DAT Science Chapter Quizzes]] · Tier S
 - [[DAT and cDAT#^dattrain-open-science-practice|DAT TRAIN Open Biology and Natural Sciences Practice]] · Tier A
 - [[Biology#^entermedschool-open-question-decks|EnterMedSchool Open Question Deck Library]] · Tier S
 - [[Biology#^practise-ground-biology-weekly-quizzes|The Practise Ground Biology Weekly Recall Quizzes]] · Tier A

@@ -4,6 +4,8 @@ Use the levels shown on each entry to choose a starting point. Resources spannin
 
 ## Level 2
 
+- [[DAT and cDAT#^kenz-dat-science-chapter-quizzes|Kenz Test Prep DAT Science Chapter Quizzes]] · Tier S · Level 2–5
+
 - [[Biology#^arizona-biology-project-problem-sets|University of Arizona Biology Project Problem Sets]] · Tier A · Level 2–5
 - [[Biology#^mit-701sc-fundamentals-biology-practice|MIT 7.01SC Fundamentals of Biology Practice Course]] · Tier S · Level 2–5
 - [[Biology#^mit-intro-biology-exam-archives|MIT Introductory Biology Released Exam Archives]] · Tier A · Level 2–5
@@ -43,6 +45,8 @@ Use the levels shown on each entry to choose a starting point. Resources spannin
 - [[Anatomy and Histology#^siu-histology-saq|SIU Histology Self-Assessment Questions]] · Tier A · Level 2–5
 
 ## Level 3
+
+- [[DAT and cDAT#^kenz-dat-science-chapter-quizzes|Kenz Test Prep DAT Science Chapter Quizzes]] · Tier S · Level 2–5
 
 - [[Biology#^arizona-biology-project-problem-sets|University of Arizona Biology Project Problem Sets]] · Tier A · Level 2–5
 - [[Biology#^mit-701sc-fundamentals-biology-practice|MIT 7.01SC Fundamentals of Biology Practice Course]] · Tier S · Level 2–5
@@ -128,6 +132,8 @@ Use the levels shown on each entry to choose a starting point. Resources spannin
 
 ## Level 4
 
+- [[DAT and cDAT#^kenz-dat-science-chapter-quizzes|Kenz Test Prep DAT Science Chapter Quizzes]] · Tier S · Level 2–5
+
 - [[Biology#^arizona-biology-project-problem-sets|University of Arizona Biology Project Problem Sets]] · Tier A · Level 2–5
 - [[Biology#^mit-701sc-fundamentals-biology-practice|MIT 7.01SC Fundamentals of Biology Practice Course]] · Tier S · Level 2–5
 - [[Biology#^mit-intro-biology-exam-archives|MIT Introductory Biology Released Exam Archives]] · Tier A · Level 2–5
@@ -212,6 +218,8 @@ Use the levels shown on each entry to choose a starting point. Resources spannin
 - [[Developmental Biology#^saturn-embryology|Saturn Medic Embryology Public Practice]] · Tier B · Level 4–5
 
 ## Level 5
+
+- [[DAT and cDAT#^kenz-dat-science-chapter-quizzes|Kenz Test Prep DAT Science Chapter Quizzes]] · Tier S · Level 2–5
 
 - [[Biology#^arizona-biology-project-problem-sets|University of Arizona Biology Project Problem Sets]] · Tier A · Level 2–5
 - [[Biology#^mit-701sc-fundamentals-biology-practice|MIT 7.01SC Fundamentals of Biology Practice Course]] · Tier S · Level 2–5

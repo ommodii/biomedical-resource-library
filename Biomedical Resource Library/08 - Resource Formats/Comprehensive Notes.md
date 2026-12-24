@@ -82,4 +82,6 @@ Course notes, structured review and peer-teaching archives.
 
 - [[Biology#^mit-701sc-fundamentals-biology-practice|MIT 7.01SC Fundamentals of Biology Practice Course]] · Tier S · Level 2–5
 
+- [[DAT and cDAT#^kenz-dat-science-chapter-quizzes|Kenz Test Prep DAT Science Chapter Quizzes]] · Tier S · Level 2–5
+
 [[00 - Master Index|Master Index]]

@@ -33,6 +33,7 @@ These entries were discovered after the original 86-resource investigation. They
 - [[Biology#^mit-701sc-fundamentals-biology-practice|MIT 7.01SC Fundamentals of Biology Practice Course]] · Tier S · Level 2–5
 - [[Biology#^mit-intro-biology-exam-archives|MIT Introductory Biology Released Exam Archives]] · Tier A · Level 2–5
 - [[Biology#^practise-ground-biology-weekly-quizzes|The Practise Ground Biology Weekly Recall Quizzes]] · Tier A · Level 2–3
+- [[DAT and cDAT#^kenz-dat-science-chapter-quizzes|Kenz Test Prep DAT Science Chapter Quizzes]] · Tier S · Level 2–5
 - [[COMLEX#^mockdocs-arcom|MockDocs osteopathic student question bank]] · Tier A · Level 5
 - [[Other Examination Resources#^simplemed-plus-free|SimpleMed+ free preclinical quizzes]] · Tier A · Level 5
 - [[USMLE Step 1#^abeerlearns-step1|abeerlearns USMLE Step 1 question bank]] · Tier A · Level 5
